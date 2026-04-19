@@ -23,3 +23,7 @@ htmlcov/
 .vscode/
 *.swp
 *.swo
+
+# Exclude presentation and walkthrough from repo
+presentation.html
+code-walkthrough.html
