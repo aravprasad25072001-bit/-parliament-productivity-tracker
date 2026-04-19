@@ -31,7 +31,21 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-DB_PATH = 'data/parliament.db'
+DB_PATH = Path(__file__).parent.parent / 'data' / 'parliament.db'
+
+# Auto-initialize database if missing (needed for Streamlit Cloud)
+if not DB_PATH.exists():
+    DB_PATH.parent.mkdir(parents=True, exist_ok=True)
+    _db = DatabaseManager(str(DB_PATH))
+    _db.reset_database()
+    from src.collection.data_compiler import ParliamentDataCompiler
+    from src.pipeline.etl import ETLPipeline
+    compiler = ParliamentDataCompiler(_db)
+    compiler.compile_all()
+    ETLPipeline(_db).export_all()
+    del _db, compiler
+
+DB_PATH = str(DB_PATH)
 
 # Data methodology disclosure
 st.sidebar.markdown("""
