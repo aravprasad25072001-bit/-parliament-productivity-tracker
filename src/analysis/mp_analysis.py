@@ -125,7 +125,14 @@ class MPAnalysis:
             LEFT JOIN questions q ON q.member_id = m.id
             WHERE m.lok_sabha_number = ?
             GROUP BY age_group
-            ORDER BY age_group
+            ORDER BY
+                CASE age_group
+                    WHEN 'Under 35' THEN 1
+                    WHEN '35-44' THEN 2
+                    WHEN '45-54' THEN 3
+                    WHEN '55-64' THEN 4
+                    WHEN '65+' THEN 5
+                END
         """, (lok_sabha,))
 
     def test_gender_attendance_gap(self, lok_sabha: int = 17) -> dict:

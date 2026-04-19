@@ -18,9 +18,9 @@ def main():
 
     db = DatabaseManager('data/parliament.db')
 
-    print('\n--- Phase 1: Schema Initialization ---')
-    db.init_schema()
-    print('Schema initialized.\n')
+    print('\n--- Phase 1: Schema Initialization (clean rebuild) ---')
+    db.reset_database()
+    print('Schema initialized (previous data cleared).\n')
 
     print('--- Phase 2: Data Compilation ---')
     compiler = ParliamentDataCompiler(db)

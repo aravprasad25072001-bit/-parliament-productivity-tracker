@@ -33,7 +33,7 @@ class PartyAnalysis:
         """, (lok_sabha,))
 
     def get_disruption_by_party(self, lok_sabha: int = 17) -> pd.DataFrame:
-        """Which parties cause the most disruptions?"""
+        """Which parties cause the most disruptions? (Lok Sabha only)"""
         return self.db.query_df("""
             SELECT
                 p.abbreviation AS party,
@@ -44,13 +44,13 @@ class PartyAnalysis:
             FROM disruptions d
             JOIN parties p ON d.initiated_by_party_id = p.id
             JOIN sessions s ON d.session_id = s.id
-            WHERE s.lok_sabha_number = ?
+            WHERE s.lok_sabha_number = ? AND d.house IN ('Lok Sabha', 'Both')
             GROUP BY p.id
             ORDER BY total_minutes DESC
         """, (lok_sabha,))
 
     def get_disruption_reasons(self, lok_sabha: int = 17) -> pd.DataFrame:
-        """Most common reasons for disruptions."""
+        """Most common reasons for disruptions (Lok Sabha only)."""
         return self.db.query_df("""
             SELECT
                 d.reason,
@@ -59,7 +59,7 @@ class PartyAnalysis:
                 ROUND(AVG(d.duration_minutes), 1) AS avg_duration_minutes
             FROM disruptions d
             JOIN sessions s ON d.session_id = s.id
-            WHERE s.lok_sabha_number = ?
+            WHERE s.lok_sabha_number = ? AND d.house IN ('Lok Sabha', 'Both')
             GROUP BY d.reason
             ORDER BY total_minutes DESC
         """, (lok_sabha,))

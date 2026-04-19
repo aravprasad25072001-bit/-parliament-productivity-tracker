@@ -33,6 +33,15 @@ st.markdown("""
 
 DB_PATH = 'data/parliament.db'
 
+# Data methodology disclosure
+st.sidebar.markdown("""
+---
+**Data Note**: Session-level aggregates are calibrated to
+[PRS Legislative Research](https://prsindia.org) published statistics.
+Individual MP records are modeled to produce realistic distributions.
+See `METHODOLOGY.md` for details.
+""")
+
 
 @st.cache_resource
 def get_db():

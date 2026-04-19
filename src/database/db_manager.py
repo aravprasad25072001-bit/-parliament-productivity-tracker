@@ -42,9 +42,11 @@ class DatabaseManager:
         with self.get_connection() as conn:
             conn.executescript(schema_sql)
 
-    def execute(self, sql: str, params: tuple = ()) -> sqlite3.Cursor:
+    def execute(self, sql: str, params: tuple = ()) -> list:
+        """Execute SQL and return fetched rows (list of sqlite3.Row)."""
         with self.get_connection() as conn:
-            return conn.execute(sql, params)
+            cursor = conn.execute(sql, params)
+            return cursor.fetchall()
 
     def executemany(self, sql: str, params_list: list) -> None:
         with self.get_connection() as conn:
