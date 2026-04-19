@@ -1,0 +1,913 @@
+id,session_id,date,house,duration_minutes,reason,initiated_by_party_id,lok_sabha_number,session_type,initiating_party,cost_crores
+6,1,2004-06-02,Both,91,Sloganeering in well,1,14,Budget,BJP,2.275
+7,1,2004-06-07,Both,67,Opposition walkout,8,14,Budget,BJD,1.675
+12,1,2004-06-07,Rajya Sabha,34,Adjournment demand,1,14,Budget,BJP,0.85
+8,1,2004-06-08,Lok Sabha,117,Demand for discussion,8,14,Budget,BJD,2.925
+15,1,2004-06-12,Rajya Sabha,38,Suspension of members,1,14,Budget,BJP,0.95
+16,1,2004-06-13,Rajya Sabha,20,Suspension of members,8,14,Budget,BJD,0.5
+10,1,2004-06-14,Both,96,Opposition walkout,8,14,Budget,BJD,2.4
+1,1,2004-06-16,Rajya Sabha,61,Suspension of members,1,14,Budget,BJP,1.525
+5,1,2004-06-16,Rajya Sabha,81,Paper throwing,8,14,Budget,BJD,2.025
+13,1,2004-06-22,Rajya Sabha,50,Paper throwing,8,14,Budget,BJD,1.25
+2,1,2004-06-24,Lok Sabha,119,Suspension of members,15,14,Budget,AIADMK,2.975
+14,1,2004-06-24,Rajya Sabha,119,Opposition walkout,15,14,Budget,AIADMK,2.975
+9,1,2004-06-26,Rajya Sabha,30,Demand for discussion,1,14,Budget,BJP,0.75
+3,1,2004-07-03,Rajya Sabha,103,Sloganeering in well,1,14,Budget,BJP,2.575
+11,1,2004-07-03,Lok Sabha,19,Suspension of members,8,14,Budget,BJD,0.475
+4,1,2004-07-05,Lok Sabha,35,Sloganeering in well,15,14,Budget,AIADMK,0.875
+19,2,2004-11-24,Rajya Sabha,120,Suspension of members,15,14,Winter,AIADMK,3.0
+22,2,2004-11-25,Both,53,Suspension of members,8,14,Winter,BJD,1.325
+20,2,2004-11-26,Lok Sabha,67,Opposition walkout,1,14,Winter,BJP,1.675
+18,2,2004-11-27,Lok Sabha,68,Sloganeering in well,15,14,Winter,AIADMK,1.7
+25,2,2004-11-29,Lok Sabha,67,Protest over policy,1,14,Winter,BJP,1.675
+27,2,2004-11-29,Lok Sabha,108,Opposition walkout,8,14,Winter,BJD,2.7
+17,2,2004-11-30,Rajya Sabha,38,Sloganeering in well,8,14,Winter,BJD,0.95
+26,2,2004-11-30,Lok Sabha,59,Opposition walkout,1,14,Winter,BJP,1.475
+28,2,2004-12-01,Rajya Sabha,69,Demand for discussion,8,14,Winter,BJD,1.725
+24,2,2004-12-05,Both,29,Sloganeering in well,15,14,Winter,AIADMK,0.725
+23,2,2004-12-11,Both,62,Protest over policy,15,14,Winter,AIADMK,1.55
+21,2,2004-12-12,Lok Sabha,100,Adjournment demand,1,14,Winter,BJP,2.5
+45,3,2005-02-26,Rajya Sabha,33,Suspension of members,1,14,Budget,BJP,0.825
+36,3,2005-02-28,Both,102,Adjournment demand,15,14,Budget,AIADMK,2.55
+43,3,2005-02-28,Rajya Sabha,24,Paper throwing,15,14,Budget,AIADMK,0.6
+33,3,2005-03-02,Rajya Sabha,34,Demand for discussion,1,14,Budget,BJP,0.85
+42,3,2005-03-04,Rajya Sabha,77,Demand for discussion,8,14,Budget,BJD,1.925
+47,3,2005-03-05,Rajya Sabha,23,Protest over policy,1,14,Budget,BJP,0.575
+35,3,2005-03-06,Lok Sabha,116,Opposition walkout,1,14,Budget,BJP,2.9
+37,3,2005-03-08,Both,81,Paper throwing,15,14,Budget,AIADMK,2.025
+41,3,2005-03-12,Lok Sabha,24,Sloganeering in well,1,14,Budget,BJP,0.6
+29,3,2005-03-13,Lok Sabha,104,Adjournment demand,8,14,Budget,BJD,2.6
+44,3,2005-03-13,Lok Sabha,98,Protest over policy,1,14,Budget,BJP,2.45
+30,3,2005-03-14,Lok Sabha,61,Paper throwing,8,14,Budget,BJD,1.525
+34,3,2005-03-16,Both,45,Suspension of members,8,14,Budget,BJD,1.125
+50,3,2005-03-16,Rajya Sabha,15,Adjournment demand,1,14,Budget,BJP,0.375
+32,3,2005-03-17,Lok Sabha,67,Demand for discussion,8,14,Budget,BJD,1.675
+31,3,2005-03-19,Lok Sabha,54,Demand for discussion,1,14,Budget,BJP,1.35
+38,3,2005-03-20,Rajya Sabha,79,Demand for discussion,1,14,Budget,BJP,1.975
+48,3,2005-03-23,Lok Sabha,53,Opposition walkout,1,14,Budget,BJP,1.325
+39,3,2005-03-24,Both,109,Adjournment demand,8,14,Budget,BJD,2.725
+46,3,2005-03-28,Lok Sabha,36,Protest over policy,15,14,Budget,AIADMK,0.9
+40,3,2005-03-30,Both,24,Suspension of members,15,14,Budget,AIADMK,0.6
+49,3,2005-03-30,Lok Sabha,47,Sloganeering in well,15,14,Budget,AIADMK,1.175
+60,4,2005-07-26,Both,65,Adjournment demand,1,14,Monsoon,BJP,1.625
+54,4,2005-07-29,Rajya Sabha,38,Suspension of members,15,14,Monsoon,AIADMK,0.95
+56,4,2005-07-29,Both,23,Paper throwing,1,14,Monsoon,BJP,0.575
+55,4,2005-07-30,Both,80,Protest over policy,15,14,Monsoon,AIADMK,2.0
+59,4,2005-07-30,Rajya Sabha,27,Demand for discussion,1,14,Monsoon,BJP,0.675
+65,4,2005-07-30,Lok Sabha,118,Opposition walkout,15,14,Monsoon,AIADMK,2.95
+62,4,2005-08-01,Lok Sabha,86,Adjournment demand,15,14,Monsoon,AIADMK,2.15
+52,4,2005-08-05,Both,88,Suspension of members,8,14,Monsoon,BJD,2.2
+63,4,2005-08-05,Rajya Sabha,45,Demand for discussion,1,14,Monsoon,BJP,1.125
+58,4,2005-08-07,Both,108,Opposition walkout,8,14,Monsoon,BJD,2.7
+51,4,2005-08-09,Both,99,Suspension of members,8,14,Monsoon,BJD,2.475
+66,4,2005-08-09,Lok Sabha,19,Opposition walkout,8,14,Monsoon,BJD,0.475
+64,4,2005-08-13,Both,91,Opposition walkout,8,14,Monsoon,BJD,2.275
+61,4,2005-08-14,Lok Sabha,71,Sloganeering in well,1,14,Monsoon,BJP,1.775
+53,4,2005-08-15,Both,117,Demand for discussion,1,14,Monsoon,BJP,2.925
+57,4,2005-08-15,Both,65,Sloganeering in well,8,14,Monsoon,BJD,1.625
+71,5,2005-11-21,Both,43,Suspension of members,15,14,Winter,AIADMK,1.075
+72,5,2005-11-21,Both,77,Opposition walkout,8,14,Winter,BJD,1.925
+84,5,2005-11-21,Both,22,Demand for discussion,1,14,Winter,BJP,0.55
+81,5,2005-11-23,Rajya Sabha,57,Adjournment demand,1,14,Winter,BJP,1.425
+88,5,2005-11-24,Both,17,Demand for discussion,1,14,Winter,BJP,0.425
+69,5,2005-11-25,Rajya Sabha,46,Opposition walkout,8,14,Winter,BJD,1.15
+78,5,2005-11-25,Both,22,Adjournment demand,15,14,Winter,AIADMK,0.55
+80,5,2005-11-25,Both,24,Adjournment demand,15,14,Winter,AIADMK,0.6
+82,5,2005-11-25,Both,81,Sloganeering in well,8,14,Winter,BJD,2.025
+74,5,2005-11-26,Lok Sabha,88,Adjournment demand,15,14,Winter,AIADMK,2.2
+70,5,2005-11-27,Lok Sabha,98,Suspension of members,15,14,Winter,AIADMK,2.45
+83,5,2005-11-27,Lok Sabha,53,Opposition walkout,1,14,Winter,BJP,1.325
+85,5,2005-11-27,Lok Sabha,47,Sloganeering in well,15,14,Winter,AIADMK,1.175
+75,5,2005-11-28,Lok Sabha,90,Suspension of members,8,14,Winter,BJD,2.25
+86,5,2005-11-28,Both,35,Suspension of members,15,14,Winter,AIADMK,0.875
+76,5,2005-11-29,Both,31,Demand for discussion,8,14,Winter,BJD,0.775
+87,5,2005-11-29,Lok Sabha,50,Protest over policy,1,14,Winter,BJP,1.25
+68,5,2005-12-01,Both,61,Suspension of members,8,14,Winter,BJD,1.525
+77,5,2005-12-02,Rajya Sabha,103,Protest over policy,1,14,Winter,BJP,2.575
+73,5,2005-12-04,Rajya Sabha,75,Opposition walkout,15,14,Winter,AIADMK,1.875
+67,5,2005-12-08,Both,77,Suspension of members,8,14,Winter,BJD,1.925
+79,5,2005-12-10,Rajya Sabha,63,Paper throwing,1,14,Winter,BJP,1.575
+114,6,2006-02-16,Lok Sabha,32,Adjournment demand,15,14,Budget,AIADMK,0.8
+89,6,2006-02-17,Both,26,Paper throwing,1,14,Budget,BJP,0.65
+97,6,2006-02-21,Both,49,Sloganeering in well,15,14,Budget,AIADMK,1.225
+91,6,2006-02-22,Rajya Sabha,48,Sloganeering in well,15,14,Budget,AIADMK,1.2
+99,6,2006-02-22,Lok Sabha,104,Protest over policy,8,14,Budget,BJD,2.6
+101,6,2006-02-23,Lok Sabha,83,Suspension of members,8,14,Budget,BJD,2.075
+103,6,2006-02-23,Lok Sabha,90,Demand for discussion,15,14,Budget,AIADMK,2.25
+104,6,2006-02-26,Lok Sabha,44,Demand for discussion,15,14,Budget,AIADMK,1.1
+110,6,2006-02-28,Both,75,Paper throwing,8,14,Budget,BJD,1.875
+96,6,2006-03-02,Rajya Sabha,56,Suspension of members,15,14,Budget,AIADMK,1.4
+112,6,2006-03-03,Both,67,Adjournment demand,8,14,Budget,BJD,1.675
+102,6,2006-03-04,Both,112,Demand for discussion,15,14,Budget,AIADMK,2.8
+105,6,2006-03-06,Rajya Sabha,101,Paper throwing,8,14,Budget,BJD,2.525
+95,6,2006-03-07,Both,113,Adjournment demand,8,14,Budget,BJD,2.825
+98,6,2006-03-07,Both,59,Suspension of members,8,14,Budget,BJD,1.475
+107,6,2006-03-12,Lok Sabha,31,Paper throwing,1,14,Budget,BJP,0.775
+108,6,2006-03-14,Both,26,Suspension of members,15,14,Budget,AIADMK,0.65
+113,6,2006-03-14,Both,18,Paper throwing,8,14,Budget,BJD,0.45
+94,6,2006-03-15,Rajya Sabha,55,Protest over policy,8,14,Budget,BJD,1.375
+93,6,2006-03-16,Rajya Sabha,111,Protest over policy,8,14,Budget,BJD,2.775
+90,6,2006-03-17,Both,47,Paper throwing,1,14,Budget,BJP,1.175
+106,6,2006-03-18,Rajya Sabha,50,Sloganeering in well,1,14,Budget,BJP,1.25
+92,6,2006-03-19,Both,66,Paper throwing,1,14,Budget,BJP,1.65
+111,6,2006-03-23,Both,97,Suspension of members,1,14,Budget,BJP,2.425
+100,6,2006-03-24,Rajya Sabha,16,Sloganeering in well,1,14,Budget,BJP,0.4
+109,6,2006-03-24,Lok Sabha,104,Demand for discussion,15,14,Budget,AIADMK,2.6
+123,7,2006-07-24,Both,21,Demand for discussion,1,14,Monsoon,BJP,0.525
+125,7,2006-07-24,Both,40,Suspension of members,1,14,Monsoon,BJP,1.0
+128,7,2006-07-24,Rajya Sabha,59,Paper throwing,15,14,Monsoon,AIADMK,1.475
+127,7,2006-07-25,Lok Sabha,37,Paper throwing,1,14,Monsoon,BJP,0.925
+116,7,2006-07-27,Rajya Sabha,92,Adjournment demand,15,14,Monsoon,AIADMK,2.3
+126,7,2006-07-27,Rajya Sabha,110,Protest over policy,8,14,Monsoon,BJD,2.75
+117,7,2006-07-31,Both,96,Protest over policy,15,14,Monsoon,AIADMK,2.4
+119,7,2006-08-01,Lok Sabha,104,Protest over policy,1,14,Monsoon,BJP,2.6
+124,7,2006-08-04,Lok Sabha,42,Demand for discussion,1,14,Monsoon,BJP,1.05
+121,7,2006-08-07,Lok Sabha,40,Paper throwing,1,14,Monsoon,BJP,1.0
+120,7,2006-08-09,Both,56,Protest over policy,8,14,Monsoon,BJD,1.4
+118,7,2006-08-11,Lok Sabha,95,Opposition walkout,15,14,Monsoon,AIADMK,2.375
+115,7,2006-08-13,Lok Sabha,74,Paper throwing,8,14,Monsoon,BJD,1.85
+122,7,2006-08-13,Rajya Sabha,87,Adjournment demand,1,14,Monsoon,BJP,2.175
+133,8,2006-11-22,Rajya Sabha,118,Protest over policy,15,14,Winter,AIADMK,2.95
+137,8,2006-11-26,Rajya Sabha,116,Suspension of members,1,14,Winter,BJP,2.9
+141,8,2006-11-26,Both,43,Opposition walkout,1,14,Winter,BJP,1.075
+131,8,2006-11-27,Rajya Sabha,98,Demand for discussion,1,14,Winter,BJP,2.45
+134,8,2006-11-27,Both,62,Opposition walkout,1,14,Winter,BJP,1.55
+136,8,2006-11-28,Both,20,Protest over policy,1,14,Winter,BJP,0.5
+135,8,2006-11-29,Lok Sabha,117,Protest over policy,15,14,Winter,AIADMK,2.925
+130,8,2006-12-01,Rajya Sabha,23,Adjournment demand,1,14,Winter,BJP,0.575
+142,8,2006-12-01,Rajya Sabha,113,Adjournment demand,1,14,Winter,BJP,2.825
+132,8,2006-12-02,Lok Sabha,51,Protest over policy,15,14,Winter,AIADMK,1.275
+138,8,2006-12-03,Both,73,Suspension of members,8,14,Winter,BJD,1.825
+139,8,2006-12-03,Lok Sabha,82,Opposition walkout,15,14,Winter,AIADMK,2.05
+129,8,2006-12-04,Rajya Sabha,99,Opposition walkout,1,14,Winter,BJP,2.475
+143,8,2006-12-05,Both,15,Suspension of members,15,14,Winter,AIADMK,0.375
+140,8,2006-12-08,Lok Sabha,48,Suspension of members,8,14,Winter,BJD,1.2
+155,9,2007-02-24,Both,95,Demand for discussion,15,14,Budget,AIADMK,2.375
+163,9,2007-02-25,Lok Sabha,92,Paper throwing,1,14,Budget,BJP,2.3
+164,9,2007-02-27,Rajya Sabha,87,Paper throwing,15,14,Budget,AIADMK,2.175
+167,9,2007-02-27,Rajya Sabha,43,Suspension of members,8,14,Budget,BJD,1.075
+150,9,2007-03-01,Lok Sabha,16,Adjournment demand,1,14,Budget,BJP,0.4
+162,9,2007-03-01,Lok Sabha,47,Adjournment demand,8,14,Budget,BJD,1.175
+146,9,2007-03-09,Rajya Sabha,103,Protest over policy,15,14,Budget,AIADMK,2.575
+157,9,2007-03-09,Rajya Sabha,34,Demand for discussion,15,14,Budget,AIADMK,0.85
+144,9,2007-03-13,Rajya Sabha,47,Sloganeering in well,8,14,Budget,BJD,1.175
+165,9,2007-03-13,Both,49,Adjournment demand,8,14,Budget,BJD,1.225
+154,9,2007-03-15,Lok Sabha,63,Sloganeering in well,1,14,Budget,BJP,1.575
+151,9,2007-03-16,Lok Sabha,23,Protest over policy,1,14,Budget,BJP,0.575
+147,9,2007-03-18,Rajya Sabha,40,Protest over policy,1,14,Budget,BJP,1.0
+156,9,2007-03-18,Both,15,Paper throwing,1,14,Budget,BJP,0.375
+149,9,2007-03-20,Rajya Sabha,116,Suspension of members,8,14,Budget,BJD,2.9
+153,9,2007-03-20,Lok Sabha,23,Sloganeering in well,8,14,Budget,BJD,0.575
+161,9,2007-03-20,Rajya Sabha,40,Paper throwing,15,14,Budget,AIADMK,1.0
+148,9,2007-03-25,Lok Sabha,27,Demand for discussion,8,14,Budget,BJD,0.675
+145,9,2007-03-27,Both,113,Opposition walkout,8,14,Budget,BJD,2.825
+159,9,2007-03-27,Both,111,Paper throwing,15,14,Budget,AIADMK,2.775
+152,9,2007-03-29,Lok Sabha,44,Sloganeering in well,1,14,Budget,BJP,1.1
+166,9,2007-03-29,Rajya Sabha,36,Opposition walkout,15,14,Budget,AIADMK,0.9
+158,9,2007-04-01,Lok Sabha,92,Opposition walkout,1,14,Budget,BJP,2.3
+160,9,2007-04-02,Lok Sabha,84,Paper throwing,1,14,Budget,BJP,2.1
+173,10,2007-08-10,Rajya Sabha,115,Adjournment demand,15,14,Monsoon,AIADMK,2.875
+176,10,2007-08-10,Both,35,Demand for discussion,8,14,Monsoon,BJD,0.875
+179,10,2007-08-12,Rajya Sabha,58,Sloganeering in well,1,14,Monsoon,BJP,1.45
+175,10,2007-08-13,Rajya Sabha,87,Paper throwing,15,14,Monsoon,AIADMK,2.175
+169,10,2007-08-15,Lok Sabha,80,Demand for discussion,15,14,Monsoon,AIADMK,2.0
+177,10,2007-08-17,Both,105,Protest over policy,8,14,Monsoon,BJD,2.625
+181,10,2007-08-19,Both,100,Opposition walkout,8,14,Monsoon,BJD,2.5
+174,10,2007-08-21,Rajya Sabha,117,Paper throwing,15,14,Monsoon,AIADMK,2.925
+178,10,2007-08-22,Rajya Sabha,96,Demand for discussion,15,14,Monsoon,AIADMK,2.4
+168,10,2007-08-25,Both,54,Paper throwing,8,14,Monsoon,BJD,1.35
+171,10,2007-08-25,Lok Sabha,100,Protest over policy,8,14,Monsoon,BJD,2.5
+172,10,2007-08-26,Lok Sabha,65,Paper throwing,15,14,Monsoon,AIADMK,1.625
+180,10,2007-08-26,Lok Sabha,111,Sloganeering in well,15,14,Monsoon,AIADMK,2.775
+170,10,2007-08-27,Both,71,Adjournment demand,8,14,Monsoon,BJD,1.775
+188,11,2007-11-15,Rajya Sabha,55,Protest over policy,8,14,Winter,BJD,1.375
+191,11,2007-11-15,Rajya Sabha,61,Protest over policy,8,14,Winter,BJD,1.525
+190,11,2007-11-17,Rajya Sabha,51,Protest over policy,1,14,Winter,BJP,1.275
+189,11,2007-11-18,Rajya Sabha,72,Opposition walkout,1,14,Winter,BJP,1.8
+185,11,2007-11-19,Both,113,Demand for discussion,1,14,Winter,BJP,2.825
+186,11,2007-11-20,Rajya Sabha,113,Paper throwing,8,14,Winter,BJD,2.825
+193,11,2007-11-21,Both,89,Suspension of members,8,14,Winter,BJD,2.225
+184,11,2007-11-24,Lok Sabha,42,Suspension of members,8,14,Winter,BJD,1.05
+187,11,2007-11-24,Lok Sabha,32,Protest over policy,15,14,Winter,AIADMK,0.8
+183,11,2007-11-27,Both,112,Paper throwing,8,14,Winter,BJD,2.8
+182,11,2007-11-28,Both,65,Demand for discussion,8,14,Winter,BJD,1.625
+192,11,2007-11-28,Both,83,Demand for discussion,15,14,Winter,AIADMK,2.075
+194,12,2008-02-26,Rajya Sabha,50,Protest over policy,8,14,Budget,BJD,1.25
+203,12,2008-02-26,Both,29,Opposition walkout,15,14,Budget,AIADMK,0.725
+200,12,2008-02-29,Both,69,Suspension of members,1,14,Budget,BJP,1.725
+213,12,2008-02-29,Rajya Sabha,62,Suspension of members,1,14,Budget,BJP,1.55
+196,12,2008-03-02,Rajya Sabha,76,Opposition walkout,8,14,Budget,BJD,1.9
+205,12,2008-03-07,Rajya Sabha,96,Protest over policy,15,14,Budget,AIADMK,2.4
+206,12,2008-03-09,Both,90,Demand for discussion,8,14,Budget,BJD,2.25
+207,12,2008-03-09,Both,109,Paper throwing,15,14,Budget,AIADMK,2.725
+214,12,2008-03-09,Rajya Sabha,37,Suspension of members,15,14,Budget,AIADMK,0.925
+204,12,2008-03-12,Rajya Sabha,70,Paper throwing,1,14,Budget,BJP,1.75
+208,12,2008-03-13,Lok Sabha,80,Sloganeering in well,1,14,Budget,BJP,2.0
+210,12,2008-03-17,Rajya Sabha,61,Protest over policy,8,14,Budget,BJD,1.525
+215,12,2008-03-18,Both,22,Opposition walkout,1,14,Budget,BJP,0.55
+197,12,2008-03-19,Lok Sabha,105,Opposition walkout,15,14,Budget,AIADMK,2.625
+198,12,2008-03-20,Both,79,Opposition walkout,1,14,Budget,BJP,1.975
+199,12,2008-03-20,Both,113,Adjournment demand,8,14,Budget,BJD,2.825
+202,12,2008-03-20,Rajya Sabha,19,Protest over policy,8,14,Budget,BJD,0.475
+195,12,2008-03-21,Both,48,Paper throwing,8,14,Budget,BJD,1.2
+201,12,2008-03-23,Lok Sabha,28,Sloganeering in well,1,14,Budget,BJP,0.7
+211,12,2008-03-25,Both,118,Suspension of members,1,14,Budget,BJP,2.95
+212,12,2008-03-25,Both,116,Protest over policy,1,14,Budget,BJP,2.9
+209,12,2008-03-28,Both,83,Opposition walkout,1,14,Budget,BJP,2.075
+221,13,2008-07-21,Both,17,Suspension of members,15,14,Monsoon,AIADMK,0.425
+223,13,2008-07-22,Both,105,Protest over policy,15,14,Monsoon,AIADMK,2.625
+218,13,2008-07-23,Both,61,Demand for discussion,15,14,Monsoon,AIADMK,1.525
+224,13,2008-07-23,Rajya Sabha,100,Demand for discussion,15,14,Monsoon,AIADMK,2.5
+217,13,2008-07-25,Rajya Sabha,79,Protest over policy,8,14,Monsoon,BJD,1.975
+216,13,2008-07-26,Lok Sabha,51,Protest over policy,8,14,Monsoon,BJD,1.275
+222,13,2008-07-27,Lok Sabha,30,Sloganeering in well,1,14,Monsoon,BJP,0.75
+219,13,2008-07-29,Lok Sabha,50,Suspension of members,8,14,Monsoon,BJD,1.25
+226,13,2008-07-29,Lok Sabha,38,Adjournment demand,15,14,Monsoon,AIADMK,0.95
+220,13,2008-07-30,Rajya Sabha,94,Sloganeering in well,8,14,Monsoon,BJD,2.35
+225,13,2008-07-31,Rajya Sabha,82,Protest over policy,15,14,Monsoon,AIADMK,2.05
+230,14,2008-12-10,Lok Sabha,29,Adjournment demand,8,14,Winter,BJD,0.725
+234,14,2008-12-10,Both,70,Paper throwing,1,14,Winter,BJP,1.75
+228,14,2008-12-11,Both,43,Adjournment demand,8,14,Winter,BJD,1.075
+231,14,2008-12-12,Both,47,Suspension of members,1,14,Winter,BJP,1.175
+227,14,2008-12-13,Both,53,Protest over policy,8,14,Winter,BJD,1.325
+232,14,2008-12-13,Lok Sabha,104,Suspension of members,8,14,Winter,BJD,2.6
+229,14,2008-12-16,Lok Sabha,38,Adjournment demand,15,14,Winter,AIADMK,0.95
+233,14,2008-12-16,Lok Sabha,96,Opposition walkout,15,14,Winter,AIADMK,2.4
+239,15,2009-02-14,Rajya Sabha,42,Demand for discussion,8,14,Budget,BJD,1.05
+237,15,2009-02-15,Both,111,Sloganeering in well,8,14,Budget,BJD,2.775
+238,15,2009-02-15,Rajya Sabha,66,Demand for discussion,8,14,Budget,BJD,1.65
+236,15,2009-02-18,Rajya Sabha,79,Suspension of members,15,14,Budget,AIADMK,1.975
+235,15,2009-02-19,Lok Sabha,62,Protest over policy,1,14,Budget,BJP,1.55
+242,16,2009-06-02,Lok Sabha,65,Sloganeering in well,8,15,Budget,BJD,1.625
+245,16,2009-06-03,Lok Sabha,89,Suspension of members,8,15,Budget,BJD,2.225
+241,16,2009-06-04,Both,18,Sloganeering in well,3,15,Budget,TMC,0.45
+252,16,2009-06-04,Rajya Sabha,40,Adjournment demand,1,15,Budget,BJP,1.0
+248,16,2009-06-07,Both,53,Opposition walkout,1,15,Budget,BJP,1.325
+253,16,2009-06-10,Rajya Sabha,97,Adjournment demand,15,15,Budget,AIADMK,2.425
+240,16,2009-06-11,Both,38,Paper throwing,15,15,Budget,AIADMK,0.95
+246,16,2009-06-13,Both,71,Adjournment demand,8,15,Budget,BJD,1.775
+249,16,2009-06-14,Lok Sabha,93,Paper throwing,1,15,Budget,BJP,2.325
+244,16,2009-06-19,Both,34,Demand for discussion,3,15,Budget,TMC,0.85
+255,16,2009-06-22,Lok Sabha,85,Protest over policy,8,15,Budget,BJD,2.125
+257,16,2009-06-22,Both,24,Paper throwing,3,15,Budget,TMC,0.6
+256,16,2009-06-23,Both,106,Paper throwing,1,15,Budget,BJP,2.65
+247,16,2009-06-27,Lok Sabha,94,Demand for discussion,15,15,Budget,AIADMK,2.35
+250,16,2009-06-27,Lok Sabha,61,Sloganeering in well,1,15,Budget,BJP,1.525
+243,16,2009-06-30,Lok Sabha,60,Protest over policy,3,15,Budget,TMC,1.5
+251,16,2009-07-01,Both,107,Opposition walkout,8,15,Budget,BJD,2.675
+254,16,2009-07-05,Rajya Sabha,65,Suspension of members,15,15,Budget,AIADMK,1.625
+263,17,2009-11-19,Both,104,Demand for discussion,8,15,Winter,BJD,2.6
+259,17,2009-11-22,Rajya Sabha,69,Paper throwing,8,15,Winter,BJD,1.725
+266,17,2009-11-25,Lok Sabha,57,Protest over policy,8,15,Winter,BJD,1.425
+268,17,2009-11-25,Rajya Sabha,114,Protest over policy,3,15,Winter,TMC,2.85
+262,17,2009-11-28,Both,40,Opposition walkout,15,15,Winter,AIADMK,1.0
+264,17,2009-11-28,Lok Sabha,91,Paper throwing,1,15,Winter,BJP,2.275
+269,17,2009-11-29,Lok Sabha,68,Demand for discussion,1,15,Winter,BJP,1.7
+265,17,2009-12-01,Both,89,Adjournment demand,8,15,Winter,BJD,2.225
+258,17,2009-12-07,Lok Sabha,78,Paper throwing,1,15,Winter,BJP,1.95
+267,17,2009-12-07,Lok Sabha,110,Sloganeering in well,1,15,Winter,BJP,2.75
+261,17,2009-12-08,Both,72,Demand for discussion,3,15,Winter,TMC,1.8
+260,17,2009-12-10,Both,68,Adjournment demand,1,15,Winter,BJP,1.7
+272,18,2010-02-23,Lok Sabha,112,Protest over policy,1,15,Budget,BJP,2.8
+289,18,2010-02-24,Both,19,Adjournment demand,1,15,Budget,BJP,0.475
+274,18,2010-02-25,Both,103,Paper throwing,1,15,Budget,BJP,2.575
+286,18,2010-02-25,Lok Sabha,52,Sloganeering in well,3,15,Budget,TMC,1.3
+292,18,2010-02-25,Lok Sabha,18,Opposition walkout,15,15,Budget,AIADMK,0.45
+280,18,2010-02-27,Rajya Sabha,62,Paper throwing,1,15,Budget,BJP,1.55
+284,18,2010-02-27,Lok Sabha,112,Adjournment demand,15,15,Budget,AIADMK,2.8
+277,18,2010-03-04,Both,41,Suspension of members,15,15,Budget,AIADMK,1.025
+290,18,2010-03-04,Rajya Sabha,37,Suspension of members,15,15,Budget,AIADMK,0.925
+279,18,2010-03-05,Both,16,Protest over policy,8,15,Budget,BJD,0.4
+273,18,2010-03-06,Rajya Sabha,34,Demand for discussion,1,15,Budget,BJP,0.85
+287,18,2010-03-07,Lok Sabha,55,Protest over policy,8,15,Budget,BJD,1.375
+270,18,2010-03-08,Rajya Sabha,30,Protest over policy,8,15,Budget,BJD,0.75
+281,18,2010-03-08,Lok Sabha,83,Suspension of members,8,15,Budget,BJD,2.075
+285,18,2010-03-11,Rajya Sabha,50,Adjournment demand,3,15,Budget,TMC,1.25
+288,18,2010-03-12,Lok Sabha,45,Suspension of members,3,15,Budget,TMC,1.125
+276,18,2010-03-15,Rajya Sabha,58,Sloganeering in well,15,15,Budget,AIADMK,1.45
+282,18,2010-03-16,Both,80,Opposition walkout,3,15,Budget,TMC,2.0
+291,18,2010-03-18,Lok Sabha,84,Sloganeering in well,3,15,Budget,TMC,2.1
+283,18,2010-03-19,Rajya Sabha,75,Sloganeering in well,1,15,Budget,BJP,1.875
+271,18,2010-03-20,Lok Sabha,17,Demand for discussion,1,15,Budget,BJP,0.425
+294,18,2010-03-20,Both,46,Suspension of members,1,15,Budget,BJP,1.15
+275,18,2010-03-21,Lok Sabha,112,Suspension of members,3,15,Budget,TMC,2.8
+293,18,2010-03-22,Rajya Sabha,113,Demand for discussion,1,15,Budget,BJP,2.825
+278,18,2010-03-27,Lok Sabha,46,Paper throwing,8,15,Budget,BJD,1.15
+305,19,2010-07-26,Lok Sabha,89,Suspension of members,15,15,Monsoon,AIADMK,2.225
+309,19,2010-07-27,Rajya Sabha,50,Protest over policy,3,15,Monsoon,TMC,1.25
+312,19,2010-07-28,Lok Sabha,48,Adjournment demand,15,15,Monsoon,AIADMK,1.2
+302,19,2010-07-29,Both,64,Adjournment demand,3,15,Monsoon,TMC,1.6
+306,19,2010-07-30,Rajya Sabha,47,Opposition walkout,1,15,Monsoon,BJP,1.175
+308,19,2010-07-30,Lok Sabha,47,Opposition walkout,8,15,Monsoon,BJD,1.175
+303,19,2010-08-03,Lok Sabha,36,Demand for discussion,8,15,Monsoon,BJD,0.9
+301,19,2010-08-04,Both,73,Sloganeering in well,15,15,Monsoon,AIADMK,1.825
+295,19,2010-08-06,Both,112,Suspension of members,8,15,Monsoon,BJD,2.8
+296,19,2010-08-07,Rajya Sabha,52,Paper throwing,15,15,Monsoon,AIADMK,1.3
+313,19,2010-08-07,Both,77,Sloganeering in well,1,15,Monsoon,BJP,1.925
+298,19,2010-08-08,Both,48,Protest over policy,15,15,Monsoon,AIADMK,1.2
+300,19,2010-08-08,Lok Sabha,42,Opposition walkout,8,15,Monsoon,BJD,1.05
+299,19,2010-08-09,Rajya Sabha,90,Adjournment demand,15,15,Monsoon,AIADMK,2.25
+304,19,2010-08-10,Both,70,Opposition walkout,1,15,Monsoon,BJP,1.75
+297,19,2010-08-11,Lok Sabha,57,Demand for discussion,15,15,Monsoon,AIADMK,1.425
+310,19,2010-08-13,Lok Sabha,112,Demand for discussion,1,15,Monsoon,BJP,2.8
+311,19,2010-08-14,Both,70,Demand for discussion,3,15,Monsoon,TMC,1.75
+314,19,2010-08-15,Both,37,Opposition walkout,8,15,Monsoon,BJD,0.925
+307,19,2010-08-17,Both,99,Protest over policy,15,15,Monsoon,AIADMK,2.475
+315,20,2010-11-09,Rajya Sabha,57,Sloganeering in well,15,15,Winter,AIADMK,1.425
+322,20,2010-11-09,Rajya Sabha,68,Paper throwing,3,15,Winter,TMC,1.7
+324,20,2010-11-09,Lok Sabha,96,Protest over policy,1,15,Winter,BJP,2.4
+331,20,2010-11-09,Rajya Sabha,99,Paper throwing,3,15,Winter,TMC,2.475
+334,20,2010-11-09,Both,45,Protest over policy,3,15,Winter,TMC,1.125
+342,20,2010-11-09,Rajya Sabha,112,Demand for discussion,15,15,Winter,AIADMK,2.8
+323,20,2010-11-10,Both,68,Sloganeering in well,15,15,Winter,AIADMK,1.7
+337,20,2010-11-11,Rajya Sabha,120,Sloganeering in well,3,15,Winter,TMC,3.0
+347,20,2010-11-12,Both,115,Suspension of members,15,15,Winter,AIADMK,2.875
+317,20,2010-11-13,Rajya Sabha,42,Suspension of members,3,15,Winter,TMC,1.05
+336,20,2010-11-13,Lok Sabha,76,Opposition walkout,1,15,Winter,BJP,1.9
+326,20,2010-11-14,Lok Sabha,30,Suspension of members,15,15,Winter,AIADMK,0.75
+328,20,2010-11-14,Both,83,Adjournment demand,8,15,Winter,BJD,2.075
+329,20,2010-11-14,Both,87,Suspension of members,3,15,Winter,TMC,2.175
+346,20,2010-11-14,Rajya Sabha,78,Protest over policy,3,15,Winter,TMC,1.95
+327,20,2010-11-15,Rajya Sabha,34,Opposition walkout,3,15,Winter,TMC,0.85
+341,20,2010-11-15,Both,36,Opposition walkout,8,15,Winter,BJD,0.9
+316,20,2010-11-16,Lok Sabha,46,Opposition walkout,3,15,Winter,TMC,1.15
+325,20,2010-11-16,Lok Sabha,89,Adjournment demand,8,15,Winter,BJD,2.225
+332,20,2010-11-17,Lok Sabha,56,Paper throwing,15,15,Winter,AIADMK,1.4
+335,20,2010-11-17,Rajya Sabha,109,Demand for discussion,3,15,Winter,TMC,2.725
+318,20,2010-11-18,Both,72,Demand for discussion,15,15,Winter,AIADMK,1.8
+333,20,2010-11-18,Lok Sabha,81,Demand for discussion,1,15,Winter,BJP,2.025
+338,20,2010-11-18,Both,72,Opposition walkout,15,15,Winter,AIADMK,1.8
+340,20,2010-11-18,Rajya Sabha,96,Sloganeering in well,1,15,Winter,BJP,2.4
+339,20,2010-11-19,Both,18,Suspension of members,1,15,Winter,BJP,0.45
+319,20,2010-11-20,Both,34,Opposition walkout,15,15,Winter,AIADMK,0.85
+320,20,2010-11-20,Lok Sabha,34,Sloganeering in well,15,15,Winter,AIADMK,0.85
+344,20,2010-11-20,Lok Sabha,87,Adjournment demand,3,15,Winter,TMC,2.175
+343,20,2010-11-21,Lok Sabha,88,Sloganeering in well,3,15,Winter,TMC,2.2
+321,20,2010-11-22,Both,33,Opposition walkout,1,15,Winter,BJP,0.825
+330,20,2010-11-22,Both,89,Demand for discussion,1,15,Winter,BJP,2.225
+345,20,2010-11-22,Lok Sabha,26,Opposition walkout,15,15,Winter,AIADMK,0.65
+365,21,2011-02-21,Rajya Sabha,34,Suspension of members,3,15,Budget,TMC,0.85
+350,21,2011-02-22,Rajya Sabha,101,Protest over policy,3,15,Budget,TMC,2.525
+354,21,2011-02-23,Lok Sabha,73,Opposition walkout,1,15,Budget,BJP,1.825
+353,21,2011-02-26,Lok Sabha,68,Protest over policy,3,15,Budget,TMC,1.7
+366,21,2011-02-26,Rajya Sabha,43,Paper throwing,8,15,Budget,BJD,1.075
+360,21,2011-02-28,Both,17,Suspension of members,8,15,Budget,BJD,0.425
+362,21,2011-03-01,Both,33,Paper throwing,8,15,Budget,BJD,0.825
+348,21,2011-03-03,Rajya Sabha,31,Paper throwing,15,15,Budget,AIADMK,0.775
+352,21,2011-03-04,Rajya Sabha,35,Suspension of members,3,15,Budget,TMC,0.875
+358,21,2011-03-04,Both,70,Demand for discussion,15,15,Budget,AIADMK,1.75
+359,21,2011-03-04,Both,45,Protest over policy,1,15,Budget,BJP,1.125
+372,21,2011-03-04,Both,24,Adjournment demand,3,15,Budget,TMC,0.6
+376,21,2011-03-05,Both,56,Adjournment demand,3,15,Budget,TMC,1.4
+375,21,2011-03-06,Lok Sabha,92,Paper throwing,1,15,Budget,BJP,2.3
+373,21,2011-03-07,Rajya Sabha,84,Demand for discussion,3,15,Budget,TMC,2.1
+367,21,2011-03-08,Lok Sabha,114,Opposition walkout,8,15,Budget,BJD,2.85
+356,21,2011-03-09,Rajya Sabha,64,Paper throwing,3,15,Budget,TMC,1.6
+371,21,2011-03-09,Both,22,Paper throwing,8,15,Budget,BJD,0.55
+369,21,2011-03-10,Lok Sabha,36,Protest over policy,1,15,Budget,BJP,0.9
+361,21,2011-03-11,Lok Sabha,70,Protest over policy,3,15,Budget,TMC,1.75
+374,21,2011-03-14,Rajya Sabha,118,Opposition walkout,1,15,Budget,BJP,2.95
+357,21,2011-03-15,Both,75,Sloganeering in well,1,15,Budget,BJP,1.875
+349,21,2011-03-16,Lok Sabha,58,Adjournment demand,15,15,Budget,AIADMK,1.45
+355,21,2011-03-18,Lok Sabha,75,Opposition walkout,15,15,Budget,AIADMK,1.875
+368,21,2011-03-18,Both,72,Demand for discussion,8,15,Budget,BJD,1.8
+351,21,2011-03-20,Both,109,Demand for discussion,15,15,Budget,AIADMK,2.725
+377,21,2011-03-20,Both,69,Adjournment demand,3,15,Budget,TMC,1.725
+370,21,2011-03-21,Both,62,Suspension of members,1,15,Budget,BJP,1.55
+364,21,2011-03-23,Lok Sabha,33,Demand for discussion,3,15,Budget,TMC,0.825
+363,21,2011-03-25,Both,17,Sloganeering in well,8,15,Budget,BJD,0.425
+400,22,2011-08-02,Rajya Sabha,78,Opposition walkout,3,15,Monsoon,TMC,1.95
+388,22,2011-08-04,Rajya Sabha,101,Opposition walkout,1,15,Monsoon,BJP,2.525
+393,22,2011-08-04,Rajya Sabha,103,Suspension of members,3,15,Monsoon,TMC,2.575
+384,22,2011-08-05,Rajya Sabha,20,Opposition walkout,1,15,Monsoon,BJP,0.5
+385,22,2011-08-05,Rajya Sabha,83,Sloganeering in well,3,15,Monsoon,TMC,2.075
+390,22,2011-08-05,Both,17,Paper throwing,3,15,Monsoon,TMC,0.425
+394,22,2011-08-05,Both,45,Adjournment demand,3,15,Monsoon,TMC,1.125
+378,22,2011-08-06,Rajya Sabha,84,Opposition walkout,15,15,Monsoon,AIADMK,2.1
+380,22,2011-08-08,Lok Sabha,77,Opposition walkout,8,15,Monsoon,BJD,1.925
+382,22,2011-08-08,Both,105,Protest over policy,1,15,Monsoon,BJP,2.625
+401,22,2011-08-08,Lok Sabha,113,Sloganeering in well,1,15,Monsoon,BJP,2.825
+403,22,2011-08-08,Lok Sabha,21,Opposition walkout,15,15,Monsoon,AIADMK,0.525
+398,22,2011-08-09,Lok Sabha,105,Opposition walkout,8,15,Monsoon,BJD,2.625
+402,22,2011-08-09,Lok Sabha,31,Adjournment demand,1,15,Monsoon,BJP,0.775
+391,22,2011-08-10,Lok Sabha,23,Protest over policy,8,15,Monsoon,BJD,0.575
+396,22,2011-08-11,Lok Sabha,15,Opposition walkout,15,15,Monsoon,AIADMK,0.375
+399,22,2011-08-11,Lok Sabha,39,Protest over policy,8,15,Monsoon,BJD,0.975
+387,22,2011-08-13,Lok Sabha,91,Suspension of members,8,15,Monsoon,BJD,2.275
+386,22,2011-08-14,Lok Sabha,78,Sloganeering in well,8,15,Monsoon,BJD,1.95
+395,22,2011-08-14,Rajya Sabha,66,Adjournment demand,3,15,Monsoon,TMC,1.65
+404,22,2011-08-15,Both,63,Demand for discussion,15,15,Monsoon,AIADMK,1.575
+392,22,2011-08-16,Rajya Sabha,62,Sloganeering in well,8,15,Monsoon,BJD,1.55
+405,22,2011-08-16,Both,106,Sloganeering in well,15,15,Monsoon,AIADMK,2.65
+381,22,2011-08-17,Both,38,Paper throwing,1,15,Monsoon,BJP,0.95
+383,22,2011-08-17,Lok Sabha,37,Adjournment demand,8,15,Monsoon,BJD,0.925
+389,22,2011-08-17,Both,79,Sloganeering in well,15,15,Monsoon,AIADMK,1.975
+379,22,2011-08-18,Lok Sabha,111,Opposition walkout,1,15,Monsoon,BJP,2.775
+397,22,2011-08-18,Rajya Sabha,120,Suspension of members,15,15,Monsoon,AIADMK,3.0
+423,23,2011-11-22,Both,117,Demand for discussion,3,15,Winter,TMC,2.925
+429,23,2011-11-22,Both,94,Opposition walkout,15,15,Winter,AIADMK,2.35
+417,23,2011-11-23,Rajya Sabha,49,Sloganeering in well,15,15,Winter,AIADMK,1.225
+418,23,2011-11-25,Rajya Sabha,27,Suspension of members,15,15,Winter,AIADMK,0.675
+414,23,2011-11-27,Lok Sabha,114,Sloganeering in well,3,15,Winter,TMC,2.85
+421,23,2011-11-27,Both,89,Adjournment demand,1,15,Winter,BJP,2.225
+420,23,2011-11-28,Rajya Sabha,87,Sloganeering in well,8,15,Winter,BJD,2.175
+419,23,2011-11-29,Both,67,Suspension of members,3,15,Winter,TMC,1.675
+425,23,2011-11-29,Rajya Sabha,86,Demand for discussion,15,15,Winter,AIADMK,2.15
+411,23,2011-11-30,Lok Sabha,116,Protest over policy,8,15,Winter,BJD,2.9
+415,23,2011-11-30,Both,56,Protest over policy,1,15,Winter,BJP,1.4
+416,23,2011-11-30,Rajya Sabha,91,Protest over policy,15,15,Winter,AIADMK,2.275
+408,23,2011-12-01,Both,77,Paper throwing,3,15,Winter,TMC,1.925
+428,23,2011-12-01,Lok Sabha,56,Sloganeering in well,15,15,Winter,AIADMK,1.4
+424,23,2011-12-02,Rajya Sabha,81,Demand for discussion,3,15,Winter,TMC,2.025
+410,23,2011-12-03,Both,116,Opposition walkout,8,15,Winter,BJD,2.9
+422,23,2011-12-03,Both,104,Protest over policy,8,15,Winter,BJD,2.6
+427,23,2011-12-03,Rajya Sabha,116,Paper throwing,15,15,Winter,AIADMK,2.9
+407,23,2011-12-04,Lok Sabha,45,Protest over policy,8,15,Winter,BJD,1.125
+409,23,2011-12-06,Rajya Sabha,59,Sloganeering in well,15,15,Winter,AIADMK,1.475
+412,23,2011-12-06,Rajya Sabha,99,Suspension of members,8,15,Winter,BJD,2.475
+406,23,2011-12-07,Both,97,Opposition walkout,15,15,Winter,AIADMK,2.425
+413,23,2011-12-08,Both,92,Adjournment demand,8,15,Winter,BJD,2.3
+426,23,2011-12-08,Lok Sabha,105,Demand for discussion,1,15,Winter,BJP,2.625
+439,24,2012-03-05,Both,65,Demand for discussion,15,15,Budget,AIADMK,1.625
+442,24,2012-03-05,Rajya Sabha,80,Sloganeering in well,15,15,Budget,AIADMK,2.0
+433,24,2012-03-06,Lok Sabha,89,Protest over policy,15,15,Budget,AIADMK,2.225
+443,24,2012-03-07,Lok Sabha,107,Suspension of members,3,15,Budget,TMC,2.675
+438,24,2012-03-08,Rajya Sabha,19,Paper throwing,8,15,Budget,BJD,0.475
+440,24,2012-03-11,Rajya Sabha,115,Suspension of members,1,15,Budget,BJP,2.875
+430,24,2012-03-13,Lok Sabha,48,Paper throwing,1,15,Budget,BJP,1.2
+431,24,2012-03-15,Rajya Sabha,92,Protest over policy,8,15,Budget,BJD,2.3
+451,24,2012-03-15,Both,73,Paper throwing,15,15,Budget,AIADMK,1.825
+452,24,2012-03-15,Lok Sabha,73,Suspension of members,3,15,Budget,TMC,1.825
+444,24,2012-03-19,Both,72,Adjournment demand,3,15,Budget,TMC,1.8
+453,24,2012-03-19,Rajya Sabha,112,Suspension of members,8,15,Budget,BJD,2.8
+436,24,2012-03-20,Rajya Sabha,68,Paper throwing,8,15,Budget,BJD,1.7
+445,24,2012-03-22,Both,46,Opposition walkout,3,15,Budget,TMC,1.15
+447,24,2012-03-25,Lok Sabha,18,Adjournment demand,3,15,Budget,TMC,0.45
+434,24,2012-03-26,Lok Sabha,42,Protest over policy,1,15,Budget,BJP,1.05
+435,24,2012-03-26,Both,20,Protest over policy,8,15,Budget,BJD,0.5
+437,24,2012-03-26,Rajya Sabha,102,Paper throwing,15,15,Budget,AIADMK,2.55
+448,24,2012-03-26,Lok Sabha,118,Opposition walkout,1,15,Budget,BJP,2.95
+449,24,2012-04-02,Lok Sabha,62,Adjournment demand,3,15,Budget,TMC,1.55
+432,24,2012-04-03,Rajya Sabha,35,Demand for discussion,15,15,Budget,AIADMK,0.875
+441,24,2012-04-03,Rajya Sabha,42,Paper throwing,15,15,Budget,AIADMK,1.05
+454,24,2012-04-06,Both,106,Protest over policy,3,15,Budget,TMC,2.65
+446,24,2012-04-08,Lok Sabha,60,Adjournment demand,3,15,Budget,TMC,1.5
+450,24,2012-04-08,Both,16,Protest over policy,15,15,Budget,AIADMK,0.4
+462,25,2012-08-08,Lok Sabha,40,Suspension of members,8,15,Monsoon,BJD,1.0
+461,25,2012-08-09,Lok Sabha,106,Protest over policy,3,15,Monsoon,TMC,2.65
+470,25,2012-08-09,Rajya Sabha,48,Suspension of members,15,15,Monsoon,AIADMK,1.2
+473,25,2012-08-09,Rajya Sabha,48,Opposition walkout,8,15,Monsoon,BJD,1.2
+459,25,2012-08-10,Rajya Sabha,109,Sloganeering in well,15,15,Monsoon,AIADMK,2.725
+468,25,2012-08-11,Rajya Sabha,92,Protest over policy,8,15,Monsoon,BJD,2.3
+466,25,2012-08-12,Lok Sabha,91,Paper throwing,3,15,Monsoon,TMC,2.275
+455,25,2012-08-13,Both,59,Protest over policy,1,15,Monsoon,BJP,1.475
+467,25,2012-08-14,Lok Sabha,21,Opposition walkout,8,15,Monsoon,BJD,0.525
+474,25,2012-08-15,Both,81,Sloganeering in well,3,15,Monsoon,TMC,2.025
+456,25,2012-08-16,Both,90,Demand for discussion,15,15,Monsoon,AIADMK,2.25
+458,25,2012-08-16,Lok Sabha,100,Demand for discussion,8,15,Monsoon,BJD,2.5
+463,25,2012-08-16,Both,110,Protest over policy,1,15,Monsoon,BJP,2.75
+457,25,2012-08-17,Both,27,Paper throwing,1,15,Monsoon,BJP,0.675
+475,25,2012-08-17,Rajya Sabha,17,Paper throwing,15,15,Monsoon,AIADMK,0.425
+464,25,2012-08-18,Rajya Sabha,24,Protest over policy,8,15,Monsoon,BJD,0.6
+469,25,2012-08-18,Both,100,Opposition walkout,15,15,Monsoon,AIADMK,2.5
+471,25,2012-08-19,Lok Sabha,94,Sloganeering in well,3,15,Monsoon,TMC,2.35
+465,25,2012-08-21,Lok Sabha,20,Adjournment demand,3,15,Monsoon,TMC,0.5
+472,25,2012-08-21,Lok Sabha,111,Suspension of members,15,15,Monsoon,AIADMK,2.775
+460,25,2012-08-23,Rajya Sabha,47,Sloganeering in well,15,15,Monsoon,AIADMK,1.175
+482,26,2012-11-22,Rajya Sabha,69,Paper throwing,8,15,Winter,BJD,1.725
+494,26,2012-11-22,Rajya Sabha,15,Adjournment demand,15,15,Winter,AIADMK,0.375
+491,26,2012-11-23,Both,16,Opposition walkout,15,15,Winter,AIADMK,0.4
+485,26,2012-11-25,Lok Sabha,41,Adjournment demand,1,15,Winter,BJP,1.025
+487,26,2012-11-25,Rajya Sabha,115,Adjournment demand,8,15,Winter,BJD,2.875
+481,26,2012-11-26,Rajya Sabha,102,Sloganeering in well,8,15,Winter,BJD,2.55
+492,26,2012-11-26,Rajya Sabha,70,Opposition walkout,8,15,Winter,BJD,1.75
+489,26,2012-11-27,Rajya Sabha,115,Sloganeering in well,3,15,Winter,TMC,2.875
+479,26,2012-11-28,Rajya Sabha,65,Demand for discussion,1,15,Winter,BJP,1.625
+488,26,2012-11-28,Rajya Sabha,102,Paper throwing,8,15,Winter,BJD,2.55
+490,26,2012-11-28,Both,96,Protest over policy,8,15,Winter,BJD,2.4
+498,26,2012-11-29,Both,29,Demand for discussion,3,15,Winter,TMC,0.725
+493,26,2012-11-30,Lok Sabha,111,Sloganeering in well,3,15,Winter,TMC,2.775
+495,26,2012-11-30,Both,19,Protest over policy,3,15,Winter,TMC,0.475
+496,26,2012-11-30,Both,71,Adjournment demand,1,15,Winter,BJP,1.775
+480,26,2012-12-01,Rajya Sabha,16,Protest over policy,15,15,Winter,AIADMK,0.4
+476,26,2012-12-03,Rajya Sabha,30,Suspension of members,3,15,Winter,TMC,0.75
+477,26,2012-12-03,Both,116,Adjournment demand,15,15,Winter,AIADMK,2.9
+483,26,2012-12-03,Both,21,Suspension of members,1,15,Winter,BJP,0.525
+486,26,2012-12-03,Both,38,Demand for discussion,1,15,Winter,BJP,0.95
+497,26,2012-12-03,Rajya Sabha,105,Demand for discussion,1,15,Winter,BJP,2.625
+478,26,2012-12-05,Both,88,Opposition walkout,8,15,Winter,BJD,2.2
+484,26,2012-12-05,Both,110,Protest over policy,8,15,Winter,BJD,2.75
+513,27,2013-02-24,Lok Sabha,17,Sloganeering in well,15,15,Budget,AIADMK,0.425
+501,27,2013-02-25,Lok Sabha,120,Sloganeering in well,8,15,Budget,BJD,3.0
+525,27,2013-02-26,Both,25,Opposition walkout,8,15,Budget,BJD,0.625
+505,27,2013-02-27,Rajya Sabha,39,Adjournment demand,15,15,Budget,AIADMK,0.975
+508,27,2013-02-27,Lok Sabha,70,Protest over policy,3,15,Budget,TMC,1.75
+511,27,2013-02-27,Lok Sabha,81,Opposition walkout,8,15,Budget,BJD,2.025
+523,27,2013-02-28,Both,40,Protest over policy,1,15,Budget,BJP,1.0
+524,27,2013-02-28,Both,65,Suspension of members,15,15,Budget,AIADMK,1.625
+517,27,2013-03-01,Lok Sabha,74,Paper throwing,3,15,Budget,TMC,1.85
+521,27,2013-03-03,Both,37,Sloganeering in well,15,15,Budget,AIADMK,0.925
+526,27,2013-03-03,Lok Sabha,103,Adjournment demand,1,15,Budget,BJP,2.575
+509,27,2013-03-05,Rajya Sabha,53,Protest over policy,1,15,Budget,BJP,1.325
+507,27,2013-03-06,Both,60,Sloganeering in well,15,15,Budget,AIADMK,1.5
+504,27,2013-03-08,Both,23,Suspension of members,1,15,Budget,BJP,0.575
+510,27,2013-03-09,Lok Sabha,52,Adjournment demand,1,15,Budget,BJP,1.3
+502,27,2013-03-10,Both,81,Adjournment demand,3,15,Budget,TMC,2.025
+512,27,2013-03-10,Lok Sabha,87,Sloganeering in well,1,15,Budget,BJP,2.175
+516,27,2013-03-10,Lok Sabha,84,Opposition walkout,8,15,Budget,BJD,2.1
+506,27,2013-03-11,Lok Sabha,26,Opposition walkout,1,15,Budget,BJP,0.65
+522,27,2013-03-11,Both,75,Protest over policy,15,15,Budget,AIADMK,1.875
+499,27,2013-03-12,Rajya Sabha,64,Demand for discussion,1,15,Budget,BJP,1.6
+515,27,2013-03-12,Lok Sabha,51,Opposition walkout,1,15,Budget,BJP,1.275
+514,27,2013-03-14,Rajya Sabha,68,Suspension of members,1,15,Budget,BJP,1.7
+520,27,2013-03-15,Both,44,Adjournment demand,15,15,Budget,AIADMK,1.1
+528,27,2013-03-17,Both,22,Demand for discussion,8,15,Budget,BJD,0.55
+503,27,2013-03-18,Both,34,Opposition walkout,15,15,Budget,AIADMK,0.85
+518,27,2013-03-19,Lok Sabha,54,Protest over policy,3,15,Budget,TMC,1.35
+527,27,2013-03-20,Rajya Sabha,23,Suspension of members,3,15,Budget,TMC,0.575
+500,27,2013-03-24,Rajya Sabha,51,Adjournment demand,1,15,Budget,BJP,1.275
+519,27,2013-03-26,Both,77,Demand for discussion,1,15,Budget,BJP,1.925
+529,27,2013-03-26,Both,100,Opposition walkout,15,15,Budget,AIADMK,2.5
+531,28,2013-08-05,Rajya Sabha,26,Adjournment demand,3,15,Monsoon,TMC,0.65
+552,28,2013-08-05,Lok Sabha,57,Opposition walkout,3,15,Monsoon,TMC,1.425
+530,28,2013-08-06,Both,91,Adjournment demand,15,15,Monsoon,AIADMK,2.275
+543,28,2013-08-06,Both,102,Sloganeering in well,1,15,Monsoon,BJP,2.55
+535,28,2013-08-07,Lok Sabha,67,Opposition walkout,8,15,Monsoon,BJD,1.675
+538,28,2013-08-07,Rajya Sabha,77,Demand for discussion,15,15,Monsoon,AIADMK,1.925
+555,28,2013-08-07,Both,33,Protest over policy,15,15,Monsoon,AIADMK,0.825
+539,28,2013-08-08,Lok Sabha,16,Paper throwing,3,15,Monsoon,TMC,0.4
+544,28,2013-08-09,Lok Sabha,66,Demand for discussion,1,15,Monsoon,BJP,1.65
+547,28,2013-08-09,Both,111,Protest over policy,15,15,Monsoon,AIADMK,2.775
+541,28,2013-08-10,Lok Sabha,36,Protest over policy,3,15,Monsoon,TMC,0.9
+550,28,2013-08-10,Both,95,Protest over policy,8,15,Monsoon,BJD,2.375
+532,28,2013-08-11,Lok Sabha,49,Sloganeering in well,3,15,Monsoon,TMC,1.225
+534,28,2013-08-11,Lok Sabha,67,Adjournment demand,15,15,Monsoon,AIADMK,1.675
+551,28,2013-08-11,Lok Sabha,40,Suspension of members,1,15,Monsoon,BJP,1.0
+536,28,2013-08-12,Lok Sabha,55,Adjournment demand,15,15,Monsoon,AIADMK,1.375
+553,28,2013-08-13,Both,66,Sloganeering in well,15,15,Monsoon,AIADMK,1.65
+533,28,2013-08-15,Rajya Sabha,96,Demand for discussion,3,15,Monsoon,TMC,2.4
+542,28,2013-08-17,Rajya Sabha,65,Demand for discussion,8,15,Monsoon,BJD,1.625
+546,28,2013-08-17,Rajya Sabha,66,Suspension of members,15,15,Monsoon,AIADMK,1.65
+554,28,2013-08-18,Lok Sabha,116,Demand for discussion,8,15,Monsoon,BJD,2.9
+549,28,2013-08-21,Rajya Sabha,55,Demand for discussion,15,15,Monsoon,AIADMK,1.375
+537,28,2013-08-22,Rajya Sabha,82,Demand for discussion,8,15,Monsoon,BJD,2.05
+540,28,2013-08-23,Both,49,Paper throwing,15,15,Monsoon,AIADMK,1.225
+545,28,2013-08-23,Both,60,Suspension of members,8,15,Monsoon,BJD,1.5
+548,28,2013-08-23,Lok Sabha,37,Paper throwing,1,15,Monsoon,BJP,0.925
+564,29,2013-12-05,Rajya Sabha,35,Demand for discussion,1,15,Winter,BJP,0.875
+557,29,2013-12-06,Both,106,Protest over policy,8,15,Winter,BJD,2.65
+556,29,2013-12-07,Rajya Sabha,91,Opposition walkout,15,15,Winter,AIADMK,2.275
+559,29,2013-12-07,Lok Sabha,39,Sloganeering in well,8,15,Winter,BJD,0.975
+563,29,2013-12-08,Rajya Sabha,55,Adjournment demand,3,15,Winter,TMC,1.375
+560,29,2013-12-09,Lok Sabha,85,Adjournment demand,8,15,Winter,BJD,2.125
+561,29,2013-12-09,Rajya Sabha,47,Adjournment demand,3,15,Winter,TMC,1.175
+558,29,2013-12-10,Rajya Sabha,55,Suspension of members,3,15,Winter,TMC,1.375
+565,29,2013-12-10,Both,36,Demand for discussion,8,15,Winter,BJD,0.9
+562,29,2013-12-13,Both,42,Sloganeering in well,1,15,Winter,BJP,1.05
+566,30,2014-02-05,Both,61,Suspension of members,8,15,Budget,BJD,1.525
+571,30,2014-02-05,Both,38,Adjournment demand,3,15,Budget,TMC,0.95
+574,30,2014-02-06,Lok Sabha,40,Suspension of members,1,15,Budget,BJP,1.0
+567,30,2014-02-08,Rajya Sabha,68,Suspension of members,8,15,Budget,BJD,1.7
+570,30,2014-02-09,Lok Sabha,27,Sloganeering in well,8,15,Budget,BJD,0.675
+572,30,2014-02-11,Both,23,Paper throwing,15,15,Budget,AIADMK,0.575
+569,30,2014-02-12,Both,87,Demand for discussion,1,15,Budget,BJP,2.175
+568,30,2014-02-14,Lok Sabha,109,Paper throwing,15,15,Budget,AIADMK,2.725
+573,30,2014-02-15,Rajya Sabha,27,Adjournment demand,1,15,Budget,BJP,0.675
+582,31,2014-06-07,Rajya Sabha,119,Suspension of members,4,16,Budget,DMK,2.975
+575,31,2014-06-08,Rajya Sabha,39,Opposition walkout,13,16,Budget,SP,0.975
+580,31,2014-06-11,Rajya Sabha,49,Suspension of members,14,16,Budget,CPIM,1.225
+588,31,2014-06-12,Lok Sabha,19,Paper throwing,4,16,Budget,DMK,0.475
+578,31,2014-06-17,Rajya Sabha,32,Suspension of members,2,16,Budget,INC,0.8
+581,31,2014-06-19,Rajya Sabha,48,Suspension of members,4,16,Budget,DMK,1.2
+584,31,2014-06-28,Both,43,Sloganeering in well,14,16,Budget,CPIM,1.075
+576,31,2014-07-01,Rajya Sabha,47,Paper throwing,2,16,Budget,INC,1.175
+577,31,2014-07-02,Lok Sabha,41,Suspension of members,14,16,Budget,CPIM,1.025
+586,31,2014-07-06,Lok Sabha,27,Protest over policy,4,16,Budget,DMK,0.675
+579,31,2014-07-09,Lok Sabha,19,Adjournment demand,2,16,Budget,INC,0.475
+587,31,2014-07-10,Both,95,Protest over policy,3,16,Budget,TMC,2.375
+583,31,2014-07-11,Both,52,Protest over policy,2,16,Budget,INC,1.3
+585,31,2014-07-11,Lok Sabha,90,Protest over policy,13,16,Budget,SP,2.25
+593,32,2014-11-25,Rajya Sabha,79,Sloganeering in well,14,16,Winter,CPIM,1.975
+592,32,2014-11-29,Lok Sabha,108,Demand for discussion,2,16,Winter,INC,2.7
+595,32,2014-12-01,Rajya Sabha,115,Sloganeering in well,3,16,Winter,TMC,2.875
+590,32,2014-12-07,Both,51,Sloganeering in well,13,16,Winter,SP,1.275
+596,32,2014-12-08,Both,25,Protest over policy,13,16,Winter,SP,0.625
+591,32,2014-12-10,Rajya Sabha,50,Suspension of members,14,16,Winter,CPIM,1.25
+597,32,2014-12-10,Rajya Sabha,16,Demand for discussion,4,16,Winter,DMK,0.4
+589,32,2014-12-11,Lok Sabha,59,Sloganeering in well,2,16,Winter,INC,1.475
+594,32,2014-12-11,Both,97,Suspension of members,4,16,Winter,DMK,2.425
+607,33,2015-02-23,Rajya Sabha,72,Suspension of members,2,16,Budget,INC,1.8
+613,33,2015-02-23,Both,41,Protest over policy,3,16,Budget,TMC,1.025
+599,33,2015-02-27,Rajya Sabha,33,Demand for discussion,13,16,Budget,SP,0.825
+611,33,2015-02-27,Both,101,Sloganeering in well,13,16,Budget,SP,2.525
+598,33,2015-03-01,Both,42,Demand for discussion,13,16,Budget,SP,1.05
+605,33,2015-03-03,Lok Sabha,65,Adjournment demand,14,16,Budget,CPIM,1.625
+609,33,2015-03-03,Rajya Sabha,74,Opposition walkout,2,16,Budget,INC,1.85
+612,33,2015-03-05,Lok Sabha,86,Paper throwing,3,16,Budget,TMC,2.15
+606,33,2015-03-12,Lok Sabha,89,Suspension of members,2,16,Budget,INC,2.225
+601,33,2015-03-13,Lok Sabha,61,Sloganeering in well,14,16,Budget,CPIM,1.525
+602,33,2015-03-13,Rajya Sabha,65,Protest over policy,13,16,Budget,SP,1.625
+608,33,2015-03-14,Lok Sabha,95,Suspension of members,3,16,Budget,TMC,2.375
+610,33,2015-03-15,Rajya Sabha,95,Opposition walkout,14,16,Budget,CPIM,2.375
+604,33,2015-03-20,Lok Sabha,118,Paper throwing,14,16,Budget,CPIM,2.95
+600,33,2015-03-27,Rajya Sabha,27,Paper throwing,14,16,Budget,CPIM,0.675
+603,33,2015-03-29,Both,16,Paper throwing,4,16,Budget,DMK,0.4
+615,34,2015-07-21,Both,83,Paper throwing,14,16,Monsoon,CPIM,2.075
+626,34,2015-07-21,Lok Sabha,28,Paper throwing,4,16,Monsoon,DMK,0.7
+627,34,2015-07-21,Both,52,Paper throwing,4,16,Monsoon,DMK,1.3
+619,34,2015-07-22,Rajya Sabha,38,Paper throwing,13,16,Monsoon,SP,0.95
+623,34,2015-07-22,Both,56,Suspension of members,3,16,Monsoon,TMC,1.4
+631,34,2015-07-23,Rajya Sabha,75,Protest over policy,2,16,Monsoon,INC,1.875
+618,34,2015-07-25,Rajya Sabha,21,Adjournment demand,13,16,Monsoon,SP,0.525
+620,34,2015-07-25,Rajya Sabha,53,Sloganeering in well,3,16,Monsoon,TMC,1.325
+616,34,2015-07-27,Both,25,Sloganeering in well,3,16,Monsoon,TMC,0.625
+614,34,2015-07-29,Rajya Sabha,58,Opposition walkout,13,16,Monsoon,SP,1.45
+621,34,2015-07-29,Lok Sabha,25,Paper throwing,14,16,Monsoon,CPIM,0.625
+622,34,2015-07-29,Both,97,Suspension of members,3,16,Monsoon,TMC,2.425
+630,34,2015-07-29,Both,24,Paper throwing,2,16,Monsoon,INC,0.6
+625,34,2015-08-01,Rajya Sabha,38,Paper throwing,14,16,Monsoon,CPIM,0.95
+617,34,2015-08-02,Lok Sabha,113,Sloganeering in well,3,16,Monsoon,TMC,2.825
+628,34,2015-08-02,Lok Sabha,18,Demand for discussion,14,16,Monsoon,CPIM,0.45
+624,34,2015-08-03,Both,39,Suspension of members,13,16,Monsoon,SP,0.975
+629,34,2015-08-03,Rajya Sabha,110,Opposition walkout,13,16,Monsoon,SP,2.75
+632,35,2015-11-26,Lok Sabha,58,Protest over policy,14,16,Winter,CPIM,1.45
+638,35,2015-11-27,Both,53,Demand for discussion,14,16,Winter,CPIM,1.325
+639,35,2015-11-28,Rajya Sabha,36,Paper throwing,14,16,Winter,CPIM,0.9
+641,35,2015-11-28,Rajya Sabha,48,Paper throwing,13,16,Winter,SP,1.2
+635,35,2015-11-30,Lok Sabha,102,Protest over policy,13,16,Winter,SP,2.55
+643,35,2015-12-03,Rajya Sabha,32,Adjournment demand,4,16,Winter,DMK,0.8
+642,35,2015-12-04,Lok Sabha,73,Suspension of members,14,16,Winter,CPIM,1.825
+637,35,2015-12-06,Lok Sabha,69,Adjournment demand,14,16,Winter,CPIM,1.725
+633,35,2015-12-07,Rajya Sabha,117,Paper throwing,13,16,Winter,SP,2.925
+634,35,2015-12-10,Rajya Sabha,120,Adjournment demand,3,16,Winter,TMC,3.0
+636,35,2015-12-13,Both,61,Suspension of members,3,16,Winter,TMC,1.525
+640,35,2015-12-13,Lok Sabha,71,Adjournment demand,13,16,Winter,SP,1.775
+648,36,2016-02-26,Rajya Sabha,61,Paper throwing,4,16,Budget,DMK,1.525
+651,36,2016-02-26,Lok Sabha,68,Demand for discussion,4,16,Budget,DMK,1.7
+649,36,2016-03-02,Both,120,Demand for discussion,3,16,Budget,TMC,3.0
+644,36,2016-03-03,Both,48,Paper throwing,13,16,Budget,SP,1.2
+656,36,2016-03-06,Lok Sabha,26,Suspension of members,4,16,Budget,DMK,0.65
+652,36,2016-03-07,Both,35,Suspension of members,14,16,Budget,CPIM,0.875
+655,36,2016-03-12,Rajya Sabha,83,Sloganeering in well,2,16,Budget,INC,2.075
+654,36,2016-03-13,Lok Sabha,120,Demand for discussion,13,16,Budget,SP,3.0
+645,36,2016-03-18,Lok Sabha,98,Protest over policy,4,16,Budget,DMK,2.45
+646,36,2016-03-18,Both,58,Sloganeering in well,14,16,Budget,CPIM,1.45
+647,36,2016-03-29,Lok Sabha,63,Paper throwing,4,16,Budget,DMK,1.575
+650,36,2016-03-30,Rajya Sabha,107,Suspension of members,2,16,Budget,INC,2.675
+653,36,2016-03-30,Lok Sabha,73,Demand for discussion,4,16,Budget,DMK,1.825
+663,37,2016-07-18,Both,119,Demand for discussion,2,16,Monsoon,INC,2.975
+657,37,2016-07-19,Both,78,Protest over policy,13,16,Monsoon,SP,1.95
+667,37,2016-07-19,Rajya Sabha,21,Suspension of members,4,16,Monsoon,DMK,0.525
+665,37,2016-07-20,Lok Sabha,21,Suspension of members,14,16,Monsoon,CPIM,0.525
+661,37,2016-07-21,Lok Sabha,58,Protest over policy,4,16,Monsoon,DMK,1.45
+666,37,2016-07-24,Lok Sabha,110,Opposition walkout,14,16,Monsoon,CPIM,2.75
+662,37,2016-07-25,Both,37,Adjournment demand,2,16,Monsoon,INC,0.925
+658,37,2016-07-26,Lok Sabha,72,Protest over policy,14,16,Monsoon,CPIM,1.8
+659,37,2016-08-02,Lok Sabha,111,Opposition walkout,3,16,Monsoon,TMC,2.775
+660,37,2016-08-02,Both,55,Demand for discussion,14,16,Monsoon,CPIM,1.375
+664,37,2016-08-02,Lok Sabha,38,Demand for discussion,14,16,Monsoon,CPIM,0.95
+675,38,2016-11-17,Both,33,Suspension of members,3,16,Winter,TMC,0.825
+678,38,2016-11-21,Both,23,Suspension of members,14,16,Winter,CPIM,0.575
+669,38,2016-11-22,Lok Sabha,32,Suspension of members,4,16,Winter,DMK,0.8
+672,38,2016-11-22,Both,92,Opposition walkout,14,16,Winter,CPIM,2.3
+674,38,2016-11-22,Lok Sabha,120,Adjournment demand,4,16,Winter,DMK,3.0
+676,38,2016-11-22,Lok Sabha,89,Adjournment demand,4,16,Winter,DMK,2.225
+680,38,2016-11-22,Both,39,Demand for discussion,14,16,Winter,CPIM,0.975
+681,38,2016-11-24,Both,55,Demand for discussion,3,16,Winter,TMC,1.375
+668,38,2016-11-25,Lok Sabha,84,Adjournment demand,13,16,Winter,SP,2.1
+677,38,2016-11-25,Rajya Sabha,53,Opposition walkout,14,16,Winter,CPIM,1.325
+683,38,2016-11-26,Both,86,Suspension of members,2,16,Winter,INC,2.15
+670,38,2016-11-27,Lok Sabha,24,Suspension of members,3,16,Winter,TMC,0.6
+685,38,2016-11-27,Both,110,Suspension of members,13,16,Winter,SP,2.75
+673,38,2016-11-29,Lok Sabha,23,Sloganeering in well,14,16,Winter,CPIM,0.575
+686,38,2016-11-30,Rajya Sabha,60,Paper throwing,2,16,Winter,INC,1.5
+671,38,2016-12-01,Rajya Sabha,20,Opposition walkout,4,16,Winter,DMK,0.5
+679,38,2016-12-01,Lok Sabha,49,Demand for discussion,13,16,Winter,SP,1.225
+682,38,2016-12-02,Both,65,Suspension of members,13,16,Winter,SP,1.625
+684,38,2016-12-02,Rajya Sabha,17,Protest over policy,2,16,Winter,INC,0.425
+696,39,2017-02-03,Rajya Sabha,21,Paper throwing,2,16,Budget,INC,0.525
+687,39,2017-02-06,Both,30,Protest over policy,3,16,Budget,TMC,0.75
+689,39,2017-02-06,Lok Sabha,52,Protest over policy,3,16,Budget,TMC,1.3
+694,39,2017-02-06,Lok Sabha,37,Protest over policy,3,16,Budget,TMC,0.925
+697,39,2017-02-08,Rajya Sabha,35,Demand for discussion,14,16,Budget,CPIM,0.875
+698,39,2017-02-08,Both,29,Adjournment demand,4,16,Budget,DMK,0.725
+691,39,2017-02-13,Lok Sabha,82,Protest over policy,4,16,Budget,DMK,2.05
+693,39,2017-02-13,Rajya Sabha,68,Suspension of members,4,16,Budget,DMK,1.7
+690,39,2017-02-15,Lok Sabha,113,Sloganeering in well,14,16,Budget,CPIM,2.825
+688,39,2017-02-23,Rajya Sabha,70,Paper throwing,4,16,Budget,DMK,1.75
+699,39,2017-02-24,Rajya Sabha,68,Suspension of members,14,16,Budget,CPIM,1.7
+695,39,2017-02-27,Lok Sabha,57,Opposition walkout,14,16,Budget,CPIM,1.425
+692,39,2017-03-01,Both,106,Adjournment demand,13,16,Budget,SP,2.65
+700,39,2017-03-03,Both,72,Opposition walkout,2,16,Budget,INC,1.8
+703,40,2017-07-20,Both,103,Opposition walkout,13,16,Monsoon,SP,2.575
+709,40,2017-07-20,Both,58,Suspension of members,4,16,Monsoon,DMK,1.45
+710,40,2017-07-20,Lok Sabha,79,Demand for discussion,14,16,Monsoon,CPIM,1.975
+712,40,2017-07-21,Lok Sabha,30,Demand for discussion,13,16,Monsoon,SP,0.75
+711,40,2017-07-22,Both,62,Demand for discussion,3,16,Monsoon,TMC,1.55
+702,40,2017-07-23,Rajya Sabha,22,Demand for discussion,13,16,Monsoon,SP,0.55
+706,40,2017-07-23,Rajya Sabha,31,Paper throwing,13,16,Monsoon,SP,0.775
+704,40,2017-07-24,Lok Sabha,24,Suspension of members,4,16,Monsoon,DMK,0.6
+701,40,2017-07-25,Lok Sabha,40,Sloganeering in well,2,16,Monsoon,INC,1.0
+705,40,2017-07-25,Lok Sabha,26,Protest over policy,14,16,Monsoon,CPIM,0.65
+707,40,2017-07-26,Lok Sabha,78,Suspension of members,4,16,Monsoon,DMK,1.95
+713,40,2017-07-26,Lok Sabha,34,Sloganeering in well,2,16,Monsoon,INC,0.85
+708,40,2017-07-30,Both,67,Opposition walkout,4,16,Monsoon,DMK,1.675
+715,41,2017-12-16,Rajya Sabha,56,Demand for discussion,3,16,Winter,TMC,1.4
+716,41,2017-12-20,Lok Sabha,46,Adjournment demand,4,16,Winter,DMK,1.15
+720,41,2017-12-22,Rajya Sabha,120,Adjournment demand,4,16,Winter,DMK,3.0
+717,41,2017-12-24,Both,36,Sloganeering in well,4,16,Winter,DMK,0.9
+722,41,2017-12-24,Lok Sabha,34,Protest over policy,13,16,Winter,SP,0.85
+719,41,2017-12-25,Rajya Sabha,80,Demand for discussion,2,16,Winter,INC,2.0
+714,41,2017-12-26,Both,70,Opposition walkout,4,16,Winter,DMK,1.75
+718,41,2017-12-28,Lok Sabha,69,Adjournment demand,14,16,Winter,CPIM,1.725
+721,41,2017-12-28,Both,89,Opposition walkout,4,16,Winter,DMK,2.225
+725,42,2018-01-29,Lok Sabha,90,Suspension of members,4,16,Budget,DMK,2.25
+734,42,2018-01-29,Rajya Sabha,38,Adjournment demand,3,16,Budget,TMC,0.95
+728,42,2018-02-01,Rajya Sabha,115,Paper throwing,4,16,Budget,DMK,2.875
+737,42,2018-02-03,Lok Sabha,63,Sloganeering in well,2,16,Budget,INC,1.575
+732,42,2018-02-04,Both,36,Paper throwing,13,16,Budget,SP,0.9
+729,42,2018-02-05,Both,33,Sloganeering in well,4,16,Budget,DMK,0.825
+730,42,2018-02-06,Both,54,Demand for discussion,4,16,Budget,DMK,1.35
+723,42,2018-02-08,Lok Sabha,71,Opposition walkout,3,16,Budget,TMC,1.775
+724,42,2018-02-09,Lok Sabha,36,Demand for discussion,2,16,Budget,INC,0.9
+738,42,2018-02-17,Rajya Sabha,22,Suspension of members,13,16,Budget,SP,0.55
+726,42,2018-02-20,Rajya Sabha,120,Adjournment demand,14,16,Budget,CPIM,3.0
+736,42,2018-02-24,Rajya Sabha,109,Protest over policy,3,16,Budget,TMC,2.725
+735,42,2018-02-25,Lok Sabha,104,Suspension of members,13,16,Budget,SP,2.6
+731,42,2018-02-26,Both,33,Demand for discussion,14,16,Budget,CPIM,0.825
+733,42,2018-02-26,Lok Sabha,58,Paper throwing,13,16,Budget,SP,1.45
+727,42,2018-02-27,Both,98,Sloganeering in well,3,16,Budget,TMC,2.45
+739,43,2018-07-18,Both,92,Protest over policy,13,16,Monsoon,SP,2.3
+742,43,2018-07-20,Lok Sabha,97,Demand for discussion,4,16,Monsoon,DMK,2.425
+740,43,2018-07-21,Both,109,Sloganeering in well,3,16,Monsoon,TMC,2.725
+746,43,2018-07-21,Lok Sabha,38,Opposition walkout,2,16,Monsoon,INC,0.95
+745,43,2018-07-27,Both,87,Suspension of members,14,16,Monsoon,CPIM,2.175
+741,43,2018-07-29,Rajya Sabha,69,Protest over policy,3,16,Monsoon,TMC,1.725
+744,43,2018-07-30,Both,85,Sloganeering in well,14,16,Monsoon,CPIM,2.125
+743,43,2018-08-01,Lok Sabha,23,Demand for discussion,3,16,Monsoon,TMC,0.575
+754,44,2018-12-11,Rajya Sabha,73,Protest over policy,13,16,Winter,SP,1.825
+751,44,2018-12-12,Rajya Sabha,110,Opposition walkout,3,16,Winter,TMC,2.75
+752,44,2018-12-14,Both,43,Protest over policy,2,16,Winter,INC,1.075
+750,44,2018-12-17,Both,74,Demand for discussion,4,16,Winter,DMK,1.85
+756,44,2018-12-18,Both,70,Paper throwing,13,16,Winter,SP,1.75
+757,44,2018-12-19,Both,52,Adjournment demand,4,16,Winter,DMK,1.3
+749,44,2018-12-21,Lok Sabha,85,Adjournment demand,14,16,Winter,CPIM,2.125
+753,44,2018-12-21,Rajya Sabha,56,Demand for discussion,2,16,Winter,INC,1.4
+747,44,2018-12-22,Rajya Sabha,23,Paper throwing,13,16,Winter,SP,0.575
+755,44,2018-12-24,Lok Sabha,31,Opposition walkout,3,16,Winter,TMC,0.775
+748,44,2018-12-25,Both,103,Adjournment demand,4,16,Winter,DMK,2.575
+760,45,2019-02-01,Rajya Sabha,111,Protest over policy,14,16,Budget,CPIM,2.775
+759,45,2019-02-04,Both,17,Sloganeering in well,4,16,Budget,DMK,0.425
+761,45,2019-02-06,Rajya Sabha,36,Paper throwing,2,16,Budget,INC,0.9
+758,45,2019-02-07,Lok Sabha,76,Suspension of members,13,16,Budget,SP,1.9
+762,46,2019-06-26,Both,72,Paper throwing,4,17,Budget,DMK,1.8
+768,46,2019-07-03,Both,21,Paper throwing,14,17,Budget,CPIM,0.525
+770,46,2019-07-03,Rajya Sabha,52,Demand for discussion,2,17,Budget,INC,1.3
+769,46,2019-07-05,Both,86,Demand for discussion,2,17,Budget,INC,2.15
+763,46,2019-07-06,Lok Sabha,36,Paper throwing,14,17,Budget,CPIM,0.9
+766,46,2019-07-08,Both,89,Opposition walkout,2,17,Budget,INC,2.225
+764,46,2019-07-09,Lok Sabha,39,Protest over policy,2,17,Budget,INC,0.975
+765,46,2019-07-16,Both,20,Adjournment demand,4,17,Budget,DMK,0.5
+767,46,2019-07-20,Both,52,Demand for discussion,3,17,Budget,TMC,1.3
+772,47,2019-11-23,Rajya Sabha,75,Demand for discussion,4,17,Winter,DMK,1.875
+777,47,2019-11-25,Both,60,Opposition walkout,3,17,Winter,TMC,1.5
+776,47,2019-11-28,Lok Sabha,87,Adjournment demand,4,17,Winter,DMK,2.175
+774,47,2019-11-30,Both,103,Suspension of members,14,17,Winter,CPIM,2.575
+775,47,2019-12-01,Both,100,Demand for discussion,4,17,Winter,DMK,2.5
+771,47,2019-12-03,Lok Sabha,92,Adjournment demand,3,17,Winter,TMC,2.3
+778,47,2019-12-04,Rajya Sabha,27,Protest over policy,2,17,Winter,INC,0.675
+773,47,2019-12-05,Rajya Sabha,56,Opposition walkout,4,17,Winter,DMK,1.4
+779,48,2020-02-04,Rajya Sabha,115,Opposition walkout,2,17,Budget,INC,2.875
+781,48,2020-02-05,Rajya Sabha,29,Sloganeering in well,14,17,Budget,CPIM,0.725
+787,48,2020-02-05,Rajya Sabha,101,Opposition walkout,3,17,Budget,TMC,2.525
+788,48,2020-02-05,Both,59,Adjournment demand,4,17,Budget,DMK,1.475
+785,48,2020-02-12,Both,83,Suspension of members,4,17,Budget,DMK,2.075
+786,48,2020-02-12,Rajya Sabha,37,Adjournment demand,4,17,Budget,DMK,0.925
+782,48,2020-02-14,Lok Sabha,70,Demand for discussion,14,17,Budget,CPIM,1.75
+780,48,2020-02-27,Lok Sabha,56,Opposition walkout,14,17,Budget,CPIM,1.4
+783,48,2020-02-27,Rajya Sabha,73,Sloganeering in well,4,17,Budget,DMK,1.825
+784,48,2020-02-27,Both,97,Protest over policy,4,17,Budget,DMK,2.425
+792,49,2020-09-14,Lok Sabha,34,Opposition walkout,2,17,Monsoon,INC,0.85
+790,49,2020-09-16,Lok Sabha,77,Protest over policy,4,17,Monsoon,DMK,1.925
+791,49,2020-09-17,Both,16,Demand for discussion,3,17,Monsoon,TMC,0.4
+789,49,2020-09-19,Lok Sabha,113,Suspension of members,4,17,Monsoon,DMK,2.825
+798,50,2021-01-31,Lok Sabha,95,Paper throwing,2,17,Budget,INC,2.375
+799,50,2021-02-01,Lok Sabha,117,Suspension of members,2,17,Budget,INC,2.925
+797,50,2021-02-02,Both,104,Adjournment demand,14,17,Budget,CPIM,2.6
+800,50,2021-02-02,Both,113,Adjournment demand,2,17,Budget,INC,2.825
+803,50,2021-02-03,Rajya Sabha,19,Demand for discussion,14,17,Budget,CPIM,0.475
+802,50,2021-02-04,Both,69,Paper throwing,2,17,Budget,INC,1.725
+801,50,2021-02-09,Both,55,Suspension of members,2,17,Budget,INC,1.375
+793,50,2021-02-11,Both,117,Paper throwing,2,17,Budget,INC,2.925
+796,50,2021-02-13,Rajya Sabha,23,Demand for discussion,2,17,Budget,INC,0.575
+795,50,2021-02-19,Lok Sabha,73,Paper throwing,4,17,Budget,DMK,1.825
+794,50,2021-02-20,Lok Sabha,55,Adjournment demand,2,17,Budget,INC,1.375
+808,51,2021-07-20,Rajya Sabha,115,Paper throwing,14,17,Monsoon,CPIM,2.875
+811,51,2021-07-20,Rajya Sabha,59,Suspension of members,4,17,Monsoon,DMK,1.475
+813,51,2021-07-20,Lok Sabha,98,Sloganeering in well,4,17,Monsoon,DMK,2.45
+816,51,2021-07-20,Both,38,Sloganeering in well,2,17,Monsoon,INC,0.95
+817,51,2021-07-20,Lok Sabha,104,Paper throwing,4,17,Monsoon,DMK,2.6
+806,51,2021-07-21,Both,33,Suspension of members,14,17,Monsoon,CPIM,0.825
+819,51,2021-07-21,Both,85,Suspension of members,14,17,Monsoon,CPIM,2.125
+809,51,2021-07-22,Lok Sabha,28,Sloganeering in well,2,17,Monsoon,INC,0.7
+812,51,2021-07-22,Both,118,Opposition walkout,14,17,Monsoon,CPIM,2.95
+815,51,2021-07-23,Rajya Sabha,83,Opposition walkout,14,17,Monsoon,CPIM,2.075
+805,51,2021-07-24,Both,97,Suspension of members,2,17,Monsoon,INC,2.425
+810,51,2021-07-24,Rajya Sabha,104,Opposition walkout,2,17,Monsoon,INC,2.6
+820,51,2021-07-26,Both,70,Sloganeering in well,4,17,Monsoon,DMK,1.75
+814,51,2021-07-27,Rajya Sabha,93,Adjournment demand,4,17,Monsoon,DMK,2.325
+807,51,2021-07-29,Rajya Sabha,112,Demand for discussion,3,17,Monsoon,TMC,2.8
+818,51,2021-07-29,Both,59,Demand for discussion,4,17,Monsoon,DMK,1.475
+804,51,2021-07-30,Lok Sabha,22,Suspension of members,4,17,Monsoon,DMK,0.55
+821,52,2021-11-29,Both,104,Suspension of members,2,17,Winter,INC,2.6
+831,52,2021-11-29,Rajya Sabha,20,Adjournment demand,3,17,Winter,TMC,0.5
+823,52,2021-11-30,Both,33,Opposition walkout,3,17,Winter,TMC,0.825
+822,52,2021-12-02,Rajya Sabha,51,Sloganeering in well,3,17,Winter,TMC,1.275
+829,52,2021-12-02,Both,59,Demand for discussion,4,17,Winter,DMK,1.475
+830,52,2021-12-03,Both,43,Demand for discussion,14,17,Winter,CPIM,1.075
+825,52,2021-12-04,Both,111,Protest over policy,4,17,Winter,DMK,2.775
+827,52,2021-12-04,Lok Sabha,114,Sloganeering in well,2,17,Winter,INC,2.85
+824,52,2021-12-05,Rajya Sabha,102,Adjournment demand,2,17,Winter,INC,2.55
+832,52,2021-12-07,Lok Sabha,81,Suspension of members,4,17,Winter,DMK,2.025
+826,52,2021-12-13,Rajya Sabha,96,Adjournment demand,2,17,Winter,INC,2.4
+828,52,2021-12-13,Lok Sabha,26,Paper throwing,14,17,Winter,CPIM,0.65
+839,53,2022-01-31,Rajya Sabha,115,Demand for discussion,4,17,Budget,DMK,2.875
+840,53,2022-02-01,Rajya Sabha,29,Adjournment demand,3,17,Budget,TMC,0.725
+833,53,2022-02-03,Both,80,Adjournment demand,4,17,Budget,DMK,2.0
+834,53,2022-02-03,Lok Sabha,102,Adjournment demand,14,17,Budget,CPIM,2.55
+837,53,2022-02-03,Both,16,Adjournment demand,14,17,Budget,CPIM,0.4
+845,53,2022-02-07,Lok Sabha,90,Demand for discussion,2,17,Budget,INC,2.25
+836,53,2022-02-08,Both,43,Paper throwing,2,17,Budget,INC,1.075
+841,53,2022-02-13,Lok Sabha,62,Suspension of members,3,17,Budget,TMC,1.55
+846,53,2022-02-14,Lok Sabha,59,Opposition walkout,14,17,Budget,CPIM,1.475
+835,53,2022-02-15,Lok Sabha,18,Paper throwing,4,17,Budget,DMK,0.45
+847,53,2022-02-15,Both,22,Suspension of members,4,17,Budget,DMK,0.55
+838,53,2022-02-20,Rajya Sabha,96,Protest over policy,3,17,Budget,TMC,2.4
+842,53,2022-02-27,Lok Sabha,86,Protest over policy,3,17,Budget,TMC,2.15
+843,53,2022-03-01,Both,73,Sloganeering in well,14,17,Budget,CPIM,1.825
+844,53,2022-03-03,Rajya Sabha,69,Protest over policy,14,17,Budget,CPIM,1.725
+848,54,2022-07-18,Both,89,Opposition walkout,4,17,Monsoon,DMK,2.225
+857,54,2022-07-18,Both,67,Protest over policy,3,17,Monsoon,TMC,1.675
+852,54,2022-07-20,Both,20,Adjournment demand,14,17,Monsoon,CPIM,0.5
+860,54,2022-07-21,Both,50,Suspension of members,4,17,Monsoon,DMK,1.25
+850,54,2022-07-23,Rajya Sabha,54,Suspension of members,4,17,Monsoon,DMK,1.35
+853,54,2022-07-23,Rajya Sabha,113,Opposition walkout,4,17,Monsoon,DMK,2.825
+859,54,2022-07-23,Lok Sabha,23,Protest over policy,2,17,Monsoon,INC,0.575
+861,54,2022-07-25,Both,63,Opposition walkout,4,17,Monsoon,DMK,1.575
+849,54,2022-07-27,Both,99,Paper throwing,4,17,Monsoon,DMK,2.475
+854,54,2022-07-27,Both,26,Demand for discussion,3,17,Monsoon,TMC,0.65
+855,54,2022-07-29,Rajya Sabha,103,Opposition walkout,3,17,Monsoon,TMC,2.575
+856,54,2022-07-30,Both,106,Suspension of members,14,17,Monsoon,CPIM,2.65
+851,54,2022-07-31,Lok Sabha,116,Suspension of members,14,17,Monsoon,CPIM,2.9
+858,54,2022-07-31,Rajya Sabha,20,Demand for discussion,14,17,Monsoon,CPIM,0.5
+866,55,2022-12-07,Lok Sabha,23,Opposition walkout,3,17,Winter,TMC,0.575
+868,55,2022-12-07,Both,72,Opposition walkout,14,17,Winter,CPIM,1.8
+869,55,2022-12-07,Rajya Sabha,73,Sloganeering in well,14,17,Winter,CPIM,1.825
+862,55,2022-12-08,Lok Sabha,16,Suspension of members,2,17,Winter,INC,0.4
+863,55,2022-12-12,Lok Sabha,35,Paper throwing,4,17,Winter,DMK,0.875
+872,55,2022-12-12,Both,20,Paper throwing,2,17,Winter,INC,0.5
+867,55,2022-12-13,Rajya Sabha,91,Opposition walkout,14,17,Winter,CPIM,2.275
+873,55,2022-12-13,Both,43,Protest over policy,3,17,Winter,TMC,1.075
+870,55,2022-12-14,Rajya Sabha,21,Sloganeering in well,3,17,Winter,TMC,0.525
+864,55,2022-12-15,Rajya Sabha,19,Demand for discussion,4,17,Winter,DMK,0.475
+865,55,2022-12-15,Lok Sabha,101,Adjournment demand,14,17,Winter,CPIM,2.525
+871,55,2022-12-17,Both,86,Demand for discussion,2,17,Winter,INC,2.15
+876,56,2023-02-02,Rajya Sabha,36,Protest over policy,14,17,Budget,CPIM,0.9
+877,56,2023-02-05,Lok Sabha,39,Paper throwing,3,17,Budget,TMC,0.975
+884,56,2023-02-05,Lok Sabha,50,Sloganeering in well,14,17,Budget,CPIM,1.25
+878,56,2023-02-06,Rajya Sabha,77,Demand for discussion,3,17,Budget,TMC,1.925
+875,56,2023-02-07,Lok Sabha,119,Opposition walkout,3,17,Budget,TMC,2.975
+883,56,2023-02-07,Lok Sabha,68,Demand for discussion,4,17,Budget,DMK,1.7
+888,56,2023-02-09,Lok Sabha,25,Paper throwing,2,17,Budget,INC,0.625
+881,56,2023-02-12,Lok Sabha,94,Suspension of members,14,17,Budget,CPIM,2.35
+887,56,2023-02-14,Lok Sabha,57,Suspension of members,4,17,Budget,DMK,1.425
+879,56,2023-02-19,Lok Sabha,111,Suspension of members,14,17,Budget,CPIM,2.775
+886,56,2023-02-24,Both,84,Sloganeering in well,14,17,Budget,CPIM,2.1
+882,56,2023-02-25,Rajya Sabha,18,Sloganeering in well,2,17,Budget,INC,0.45
+874,56,2023-02-28,Lok Sabha,28,Demand for discussion,14,17,Budget,CPIM,0.7
+880,56,2023-03-01,Rajya Sabha,19,Opposition walkout,2,17,Budget,INC,0.475
+885,56,2023-03-03,Lok Sabha,15,Paper throwing,3,17,Budget,TMC,0.375
+898,57,2023-07-20,Rajya Sabha,119,Adjournment demand,14,17,Monsoon,CPIM,2.975
+892,57,2023-07-25,Lok Sabha,106,Adjournment demand,14,17,Monsoon,CPIM,2.65
+893,57,2023-07-27,Rajya Sabha,53,Adjournment demand,2,17,Monsoon,INC,1.325
+890,57,2023-07-28,Lok Sabha,59,Adjournment demand,4,17,Monsoon,DMK,1.475
+897,57,2023-07-28,Both,44,Demand for discussion,14,17,Monsoon,CPIM,1.1
+899,57,2023-07-28,Lok Sabha,35,Protest over policy,2,17,Monsoon,INC,0.875
+896,57,2023-07-29,Rajya Sabha,115,Paper throwing,14,17,Monsoon,CPIM,2.875
+891,57,2023-07-30,Both,71,Suspension of members,4,17,Monsoon,DMK,1.775
+895,57,2023-07-30,Rajya Sabha,100,Protest over policy,14,17,Monsoon,CPIM,2.5
+889,57,2023-07-31,Both,89,Demand for discussion,3,17,Monsoon,TMC,2.225
+894,57,2023-08-01,Both,49,Sloganeering in well,3,17,Monsoon,TMC,1.225
+908,58,2023-12-05,Rajya Sabha,64,Protest over policy,3,17,Winter,TMC,1.6
+906,58,2023-12-06,Rajya Sabha,109,Protest over policy,14,17,Winter,CPIM,2.725
+909,58,2023-12-06,Both,40,Adjournment demand,3,17,Winter,TMC,1.0
+904,58,2023-12-07,Both,88,Sloganeering in well,4,17,Winter,DMK,2.2
+905,58,2023-12-07,Lok Sabha,28,Adjournment demand,4,17,Winter,DMK,0.7
+907,58,2023-12-07,Both,50,Suspension of members,3,17,Winter,TMC,1.25
+902,58,2023-12-08,Lok Sabha,15,Demand for discussion,2,17,Winter,INC,0.375
+903,58,2023-12-12,Lok Sabha,51,Protest over policy,14,17,Winter,CPIM,1.275
+901,58,2023-12-14,Lok Sabha,88,Protest over policy,2,17,Winter,INC,2.2
+900,58,2023-12-15,Rajya Sabha,67,Adjournment demand,3,17,Winter,TMC,1.675
+910,59,2024-02-03,Both,113,Suspension of members,3,17,Budget,TMC,2.825
+911,59,2024-02-03,Lok Sabha,90,Paper throwing,14,17,Budget,CPIM,2.25
+912,59,2024-02-07,Both,37,Opposition walkout,2,17,Budget,INC,0.925

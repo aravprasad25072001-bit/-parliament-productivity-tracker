@@ -1,0 +1,88 @@
+project:
+  name: "Parliament Productivity Tracker"
+  description: "Comprehensive analysis of Indian Parliament's legislative productivity"
+  version: "1.0.0"
+
+database:
+  path: "data/parliament.db"
+  wal_mode: true
+
+lok_sabha_terms:
+  14:
+    start_year: 2004
+    end_year: 2009
+    pm: "Manmohan Singh"
+    ruling_alliance: "UPA"
+  15:
+    start_year: 2009
+    end_year: 2014
+    pm: "Manmohan Singh"
+    ruling_alliance: "UPA"
+  16:
+    start_year: 2014
+    end_year: 2019
+    pm: "Narendra Modi"
+    ruling_alliance: "NDA"
+  17:
+    start_year: 2019
+    end_year: 2024
+    pm: "Narendra Modi"
+    ruling_alliance: "NDA"
+
+session_types:
+  - "Budget"
+  - "Monsoon"
+  - "Winter"
+
+bill_types:
+  - "Ordinary Bill"
+  - "Money Bill"
+  - "Financial Bill"
+  - "Constitutional Amendment Bill"
+  - "Ordinance Replacement Bill"
+
+bill_statuses:
+  - "Introduced"
+  - "Passed by Lok Sabha"
+  - "Passed by Rajya Sabha"
+  - "Enacted"
+  - "Withdrawn"
+  - "Lapsed"
+  - "Pending"
+  - "Referred to Committee"
+
+major_ministries:
+  - "Home Affairs"
+  - "Finance"
+  - "External Affairs"
+  - "Defence"
+  - "Education"
+  - "Health & Family Welfare"
+  - "Agriculture"
+  - "Electronics & IT"
+  - "Law & Justice"
+  - "Commerce & Industry"
+  - "Railways"
+  - "Environment"
+  - "Labour & Employment"
+  - "Women & Child Development"
+  - "Social Justice"
+  - "Urban Development"
+  - "Rural Development"
+  - "Science & Technology"
+  - "Petroleum & Natural Gas"
+  - "Power"
+
+disruption_reasons:
+  - "Opposition walkout"
+  - "Adjournment demand"
+  - "Sloganeering in well"
+  - "Paper throwing"
+  - "Protest over policy"
+  - "Demand for discussion"
+  - "Suspension of members"
+
+analysis:
+  cost_per_minute_lakhs: 2.5
+  working_hours_per_day: 6
+  confidence_level: 0.95

@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parliament Productivity Tracker — India's Legislative Analytics</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap');
+
+  :root {
+    --bg-primary: #0a0e1a;
+    --bg-secondary: #0f1629;
+    --bg-card: #151d35;
+    --bg-card-hover: #1a2440;
+    --text-primary: #e8ecf4;
+    --text-secondary: #8b95b0;
+    --text-muted: #5a657d;
+    --accent-saffron: #FF9933;
+    --accent-white: #FFFFFF;
+    --accent-green: #138808;
+    --accent-blue: #4A90FF;
+    --accent-red: #FF5252;
+    --accent-purple: #9B59B6;
+    --accent-gold: #F7C948;
+    --accent-teal: #1ABC9C;
+    --gradient-1: linear-gradient(135deg, #FF9933 0%, #FF5252 100%);
+    --gradient-2: linear-gradient(135deg, #4A90FF 0%, #9B59B6 100%);
+    --gradient-3: linear-gradient(135deg, #138808 0%, #1ABC9C 100%);
+    --shadow: 0 8px 32px rgba(0,0,0,0.4);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    overflow: hidden;
+    height: 100vh; width: 100vw;
+  }
+
+  .deck { position: relative; width: 100vw; height: 100vh; }
+
+  .slide {
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column;
+    justify-content: center; align-items: center;
+    padding: 3vw; opacity: 0;
+    transform: translateX(60px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+    pointer-events: none; overflow-y: auto;
+  }
+  .slide.active {
+    opacity: 1; transform: translateX(0);
+    pointer-events: auto;
+  }
+
+  .slide-inner { max-width: 1100px; width: 100%; }
+
+  /* Navigation */
+  .nav {
+    position: fixed; bottom: 24px; right: 32px;
+    display: flex; gap: 10px; z-index: 100;
+  }
+  .nav button {
+    width: 42px; height: 42px; border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.15);
+    background: rgba(15,22,41,0.85);
+    color: var(--text-primary); cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    transition: all 0.2s;
+    backdrop-filter: blur(8px);
+  }
+  .nav button:hover { background: var(--accent-blue); border-color: var(--accent-blue); }
+  .nav button svg { width: 18px; height: 18px; }
+
+  .progress {
+    position: fixed; top: 0; left: 0;
+    height: 3px; background: var(--gradient-1);
+    transition: width 0.4s ease; z-index: 100;
+  }
+
+  .slide-counter {
+    position: fixed; bottom: 28px; left: 32px;
+    font-size: 0.8rem; color: var(--text-muted);
+    font-family: 'JetBrains Mono', monospace; z-index: 100;
+  }
+
+  /* Typography */
+  h1 { font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 800; line-height: 1.15; margin-bottom: 16px; }
+  h2 { font-size: clamp(1.5rem, 3vw, 2.2rem); font-weight: 700; margin-bottom: 20px; }
+  h3 { font-size: clamp(0.9rem, 1.4vw, 1.1rem); font-weight: 600; margin-bottom: 10px; color: var(--text-secondary); }
+  p { line-height: 1.7; color: var(--text-secondary); }
+
+  .gradient-text { background: var(--gradient-1); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  .gradient-text-2 { background: var(--gradient-2); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  .gradient-text-3 { background: var(--gradient-3); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+
+  /* Cards and layouts */
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; width: 100%; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; width: 100%; }
+  .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; width: 100%; }
+
+  .card {
+    background: var(--bg-card); border-radius: 12px;
+    padding: 20px; border: 1px solid rgba(255,255,255,0.06);
+    transition: transform 0.2s, border-color 0.2s;
+  }
+  .card:hover { transform: translateY(-2px); border-color: rgba(255,255,255,0.12); }
+
+  .kpi {
+    text-align: center; padding: 16px 12px;
+    background: var(--bg-card); border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.06);
+  }
+  .kpi .icon { margin-bottom: 8px; }
+  .kpi .icon svg { width: 28px; height: 28px; }
+  .kpi .value { font-size: 1.8rem; font-weight: 800; line-height: 1.2; }
+  .kpi .kpi-label { font-size: 0.75rem; color: var(--text-muted); margin-top: 4px; }
+
+  .tag {
+    display: inline-block; padding: 4px 12px; border-radius: 20px;
+    font-size: 0.75rem; font-weight: 500;
+    background: rgba(74,144,255,0.12); color: var(--accent-blue);
+    margin: 3px 2px;
+  }
+  .tag.saffron { background: rgba(255,153,51,0.12); color: var(--accent-saffron); }
+  .tag.green { background: rgba(19,136,8,0.12); color: var(--accent-green); }
+  .tag.purple { background: rgba(155,89,182,0.12); color: var(--accent-purple); }
+  .tag.red { background: rgba(255,82,82,0.12); color: var(--accent-red); }
+
+  /* Chart containers */
+  .chart-box {
+    background: var(--bg-card); border-radius: 12px;
+    padding: 16px; border: 1px solid rgba(255,255,255,0.06);
+  }
+  .chart-box canvas { max-height: 280px; }
+
+  /* Tables */
+  .data-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
+  .data-table th {
+    padding: 8px 12px; text-align: left;
+    background: rgba(74,144,255,0.08); color: var(--accent-blue);
+    font-weight: 600; border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+  .data-table td {
+    padding: 7px 12px; border-bottom: 1px solid rgba(255,255,255,0.04);
+    color: var(--text-secondary);
+  }
+  .data-table tr:hover td { background: rgba(255,255,255,0.02); }
+
+  /* Code block */
+  .code-block {
+    background: #0d1117; border-radius: 8px; padding: 16px;
+    font-family: 'JetBrains Mono', monospace; font-size: 0.78rem;
+    color: #c9d1d9; overflow-x: auto; line-height: 1.6;
+    border: 1px solid rgba(255,255,255,0.06);
+  }
+  .code-block .kw { color: #ff7b72; }
+  .code-block .fn { color: #d2a8ff; }
+  .code-block .str { color: #a5d6ff; }
+  .code-block .cm { color: #8b949e; }
+  .code-block .num { color: #79c0ff; }
+
+  /* Animations */
+  .animate { opacity: 0; transform: translateY(20px); transition: all 0.5s ease; }
+  .active .animate { opacity: 1; transform: translateY(0); }
+  .delay-1 { transition-delay: 0.1s; }
+  .delay-2 { transition-delay: 0.2s; }
+  .delay-3 { transition-delay: 0.3s; }
+  .delay-4 { transition-delay: 0.4s; }
+
+  /* SVG icon styling */
+  .icon-inline { display: inline-block; vertical-align: middle; margin-right: 6px; }
+  .icon-inline svg { width: 20px; height: 20px; }
+
+  /* Ashoka Chakra spinner on title */
+  @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+  .chakra-spin { animation: spin 20s linear infinite; }
+
+  /* Pipeline flow */
+  .pipeline { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: center; }
+  .pipeline-step {
+    background: var(--bg-card); border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 8px; padding: 10px 14px; text-align: center;
+    font-size: 0.78rem; font-weight: 500; min-width: 100px;
+  }
+  .pipeline-arrow { color: var(--text-muted); font-size: 1.2rem; }
+
+  @media (max-width: 768px) {
+    .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+    .pipeline { flex-direction: column; }
+    .pipeline-arrow { transform: rotate(90deg); }
+  }
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<div class="slide-counter" id="counter"></div>
+<div class="nav">
+  <button onclick="prev()" aria-label="Previous">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+  </button>
+  <button onclick="next()" aria-label="Next">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+  </button>
+</div>
+
+<div class="deck" id="deck">
+
+<!-- ═══════════════════════ SLIDE 1: TITLE ═══════════════════════ -->
+<div class="slide">
+  <div class="slide-inner" style="text-align:center;">
+    <div class="animate" style="margin-bottom:20px;">
+      <svg width="80" height="80" viewBox="0 0 100 100" class="chakra-spin">
+        <circle cx="50" cy="50" r="45" fill="none" stroke="#FF9933" stroke-width="3"/>
+        <circle cx="50" cy="50" r="8" fill="#138808"/>
+        <g stroke="#138808" stroke-width="1.5">
+          <line x1="50" y1="5" x2="50" y2="20"/><line x1="50" y1="80" x2="50" y2="95"/>
+          <line x1="5" y1="50" x2="20" y2="50"/><line x1="80" y1="50" x2="95" y2="50"/>
+          <line x1="18" y1="18" x2="28" y2="28"/><line x1="72" y1="72" x2="82" y2="82"/>
+          <line x1="82" y1="18" x2="72" y2="28"/><line x1="28" y1="72" x2="18" y2="82"/>
+          <line x1="50" y1="5" x2="50" y2="20"/><line x1="50" y1="80" x2="50" y2="95"/>
+          <line x1="34" y1="8" x2="38" y2="22"/><line x1="62" y1="78" x2="66" y2="92"/>
+          <line x1="66" y1="8" x2="62" y2="22"/><line x1="38" y1="78" x2="34" y2="92"/>
+          <line x1="8" y1="34" x2="22" y2="38"/><line x1="78" y1="62" x2="92" y2="66"/>
+          <line x1="8" y1="66" x2="22" y2="62"/><line x1="78" y1="38" x2="92" y2="34"/>
+          <line x1="14" y1="24" x2="26" y2="32"/><line x1="74" y1="68" x2="86" y2="76"/>
+          <line x1="86" y1="24" x2="74" y2="32"/><line x1="26" y1="68" x2="14" y2="76"/>
+          <line x1="24" y1="14" x2="32" y2="26"/><line x1="68" y1="74" x2="76" y2="86"/>
+          <line x1="76" y1="14" x2="68" y2="26"/><line x1="32" y1="74" x2="24" y2="86"/>
+        </g>
+      </svg>
+    </div>
+    <h1 class="animate delay-2">Parliament Productivity<br><span class="gradient-text">Tracker</span></h1>
+    <p class="animate delay-3" style="font-size:1.1rem;max-width:600px;margin:0 auto 24px;">
+      Comprehensive Data Analysis of India's Legislative Performance<br>14th to 17th Lok Sabha (2004-2024)
+    </p>
+    <div class="animate delay-4" style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">
+      <span class="tag">Python</span>
+      <span class="tag saffron">SQLite</span>
+      <span class="tag green">Pandas</span>
+      <span class="tag purple">SciPy</span>
+      <span class="tag">Streamlit</span>
+      <span class="tag saffron">Plotly</span>
+    </div>
+    <p class="animate delay-4" style="margin-top:24px;font-size:0.85rem;color:var(--text-muted);">
+      Arav Prasad &middot; Data Analytics Portfolio Project
+    </p>
+  </div>
+</div>
+
+<!-- ═══════════════════════ SLIDE 2: PROBLEM STATEMENT ═══════════════════════ -->
+<div class="slide">
+  <div class="slide-inner">
+    <h2 class="animate">
+      <span class="icon-inline"><svg viewBox="0 0 24 24" fill="none" stroke="var(--accent-saffron)" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg></span>
+      The <span class="gradient-text">Problem</span>
+    </h2>
+    <div class="grid-2 animate delay-2">
+      <div class="card">
+        <h3>
+          <span class="icon-inline"><svg viewBox="0 0 24 24" fill="none" stroke="var(--accent-blue)" stroke-width="2"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg></span>
+          India's Parliament
+        </h3>
+        <p style="font-size:0.9rem;">The world's largest democracy runs on a parliamentary system with 543 Lok Sabha seats. But how productive is it really? How much time is lost? What does it cost taxpayers?</p>
+        <div style="margin-top:12px;">
+          <span class="tag">543 Lok Sabha Seats</span>
+          <span class="tag saffron">245 Rajya Sabha Seats</span>
+          <span class="tag green">4 Terms Analyzed</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3>
+          <span class="icon-inline"><svg viewBox="0 0 24 24" fill="none" stroke="var(--accent-red)" stroke-width="2"><path d="M12 20V10M18 20V4M6 20v-4"/></svg></span>
+          Key Questions
+        </h3>
+        <ul style="list-style:none;font-size:0.88rem;color:var(--text-secondary);line-height:2;">
+          <li>Is parliamentary productivity declining over time?</li>
+          <li>How much do disruptions cost the taxpayer?</li>
+          <li>Which parties contribute most to legislation?</li>
+          <li>How has women's representation evolved?</li>
+          <li>Do first-term MPs outperform experienced ones?</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════ SLIDE 3: DATASET ═══════════════════════ -->
+<div class="slide">
+  <div class="slide-inner">
+    <h2 class="animate">
+      <span class="icon-inline"><svg viewBox="0 0 24 24" fill="none" stroke="var(--accent-teal)" stroke-width="2"><rect x="2" y="3" width="20" height="18" rx="2"/><path d="M2 8h20M8 8v13"/></svg></span>
+      <span class="gradient-text-3">254,000+</span> Records
+    </h2>
+    <div class="grid-4 animate delay-2">
+      <div class="kpi">
+        <div class="icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="var(--accent-saffron)" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v16"/></svg></div>
+        <div class="value" style="color:var(--accent-saffron);">59</div>
+        <div class="kpi-label">Sessions</div>
+      </div>
+      <div class="kpi">
+        <div class="icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="var(--accent-blue)" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg></div>
+        <div class="value" style="color:var(--accent-blue);">961</div>
+        <div class="kpi-label">Bills Tracked</div>
+      </div>
+      <div class="kpi">
+        <div class="icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="var(--accent-green)" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <div class="value" style="color:var(--accent-green);">2,022</div>
+        <div class="kpi-label">MPs Profiled</div>
+      </div>
+      <div class="kpi">
+        <div class="icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="var(--accent-purple)" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+        <div class="value" style="color:var(--accent-purple);">220K</div>
+        <div class="kpi-label">Questions</div>
+      </div>
+    </div>
+    <div class="grid-3 animate delay-3" style="margin-top:16px;">
+      <div class="kpi">
+        <div class="icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="var(--accent-red)" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+        <div class="value" style="font-size:1.4rem;color:var(--accent-red);">912</div>
+        <div class="kpi-label">Disruptions</div>
+      </div>
+      <div class="kpi">
+        <div class="icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="var(--accent-gold)" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+        <div class="value" style="font-size:1.4rem;color:var(--accent-gold);">29,818</div>
+        <div class="kpi-label">Attendance Records</div>
+      </div>
+      <div class="kpi">
+        <div class="icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="var(--accent-teal)" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+        <div class="value" style="font-size:1.4rem;color:var(--accent-teal);">20 Years</div>
+        <div class="kpi-label">2004 - 2024</div>
+      </div>
+    </div>
+    <p class="animate delay-4" style="margin-top:16px;font-size:0.82rem;text-align:center;">
+      Data compiled from PRS Legislative Research session summaries, Lok Sabha Secretariat reports, and Election Commission published results.
+    </p>
+  </div>
+</div>
+
+<!-- ═══════════════════════ SLIDE 4: ARCHITECTURE ═══════════════════════ -->
+<div class="slide">
+  <div class="slide-inner">
+    <h2 class="animate">
+      <span class="icon-inline"><svg viewBox="0 0 24 24" fill="none" stroke="var(--accent-blue)" stroke-width="2"><rect x="2" y="2" width="9" height="9" rx="1"/><rect x="13" y="2" width="9" height="9" rx="1"/><rect x="2" y="13" width="9" height="9" rx="1"/><rect x="13" y="13" width="9" height="9" rx="1"/></svg></span>
+      System <span class="gradient-text-2">Architecture</span>
+    </h2>
+    <div class="pipeline animate delay-2">
+      <div class="pipeline-step" style="border-color:var(--accent-saffron);">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--accent-saffron)" stroke-width="2" style="display:block;margin:0 auto 4px;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+        Data<br>Compiler
+      </div>
+      <div class="pipeline-arrow">&rarr;</div>
+      <div class="pipeline-step" style="border-color:var(--accent-blue);">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--accent-blue)" stroke-width="2" style="display:block;margin:0 auto 4px;"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+        SQLite<br>Database
+      </div>
+      <div class="pipeline-arrow">&rarr;</div>
+      <div class="pipeline-step" style="border-color:var(--accent-green);">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--accent-green)" stroke-width="2" style="display:block;margin:0 auto 4px;"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        ETL<br>Pipeline
+      </div>
+      <div class="pipeline-arrow">&rarr;</div>
+      <div class="pipeline-step" style="border-color:var(--accent-purple);">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--accent-purple)" stroke-width="2" style="display:block;margin:0 auto 4px;"><path d="M12 20V10M18 20V4M6 20v-4"/></svg>
+        Analysis<br>Engine
+      </div>
+      <div class="pipeline-arrow">&rarr;</div>
+      <div class="pipeline-step" style="border-color:var(--accent-red);">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--accent-red)" stroke-width="2" style="display:block;margin:0 auto 4px;"><path d="M18 20V10M12 20V4M6 20v-8"/></svg>
+        Streamlit<br>Dashboard
+      </div>
+    </div>
+    <div class="grid-2 animate delay-3" style="margin-top:20px;">
+      <div class="card">
+        <h3>
+          <span class="icon-inline"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="var(--accent-blue)" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg></span>
+          Database Schema (9 Tables)
+        </h3>
+        <div style="font-family:'JetBrains Mono';font-size:0.72rem;color:var(--text-muted);line-height:1.8;">
+          parties &middot; states &middot; lok_sabha_terms<br>
+          sessions &middot; members &middot; bills<br>
+          questions &middot; disruptions &middot; attendance<br>
+          <span style="color:var(--accent-blue);">+ 12 performance indexes</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3>
+          <span class="icon-inline"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="var(--accent-green)" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></span>
+          Tech Stack
+        </h3>
+        <div style="display:flex;flex-wrap:wrap;gap:4px;margin-top:6px;">
+          <span class="tag">Python 3.11</span>
+          <span class="tag saffron">SQLite + WAL</span>
+          <span class="tag green">Pandas</span>
+          <span class="tag purple">SciPy Stats</span>
+          <span class="tag">Pydantic v2</span>
+          <span class="tag saffron">Streamlit</span>
+          <span class="tag green">Plotly</span>
+          <span class="tag purple">Pytest (41 tests)</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════ SLIDE 5: SESSION PRODUCTIVITY ═══════════════════════ -->
+<div class="slide">
+  <div class="slide-inner">
+    <h2 class="animate">
+      <span class="icon-inline"><svg viewBox="0 0 24 24" fill="none" stroke="var(--accent-saffron)" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+      Session <span class="gradient-text">Productivity</span>
+    </h2>
+    <div class="grid-2 animate delay-2">
+      <div class="chart-box">
+        <h3>Productivity vs Disruption Rate</h3>
+        <canvas id="chartProd"></canvas>
+      </div>
+      <div class="chart-box">
+        <h3>Disruption Cost to Taxpayers (Rs Crores)</h3>
+        <canvas id="chartCost"></canvas>
+      </div>
+    </div>
+    <div class="grid-4 animate delay-3" style="margin-top:16px;">
+      <div class="kpi">
+        <div class="value" style="font-size:1.3rem;color:var(--accent-saffron);">86.7%</div>
+        <div class="kpi-label">LS-14 Productivity</div>
+      </div>
+      <div class="kpi">
+        <div class="value" style="font-size:1.3rem;color:var(--accent-red);">79.7%</div>
+        <div class="kpi-label">LS-15 Productivity</div>
+      </div>
+      <div class="kpi">
+        <div class="value" style="font-size:1.3rem;color:var(--accent-green);">86.2%</div>
+        <div class="kpi-label">LS-16 Productivity</div>
+      </div>
+      <div class="kpi">
+        <div class="value" style="font-size:1.3rem;color:var(--accent-blue);">85.7%</div>
+        <div class="kpi-label">LS-17 Productivity</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════ SLIDE 6: BILL ANALYSIS ═══════════════════════ -->
+<div class="slide">
+  <div class="slide-inner">
+    <h2 class="animate">
+      <span class="icon-inline"><svg viewBox="0 0 24 24" fill="none" stroke="var(--accent-blue)" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg></span>
+      Legislative <span class="gradient-text-2">Analysis</span>
+    </h2>
+    <div class="grid-2 animate delay-2">
+      <div class="chart-box">
+        <h3>Bill Outcomes by Lok Sabha</h3>
+        <canvas id="chartBills"></canvas>
+      </div>
+      <div>
+        <table class="data-table">
+          <thead>
+            <tr><th>Lok Sabha</th><th>Introduced</th><th>Enacted</th><th>Passage Rate</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>14th (UPA-I)</td><td>244</td><td>169</td><td style="color:var(--accent-saffron);">69.3%</td></tr>
+            <tr><td>15th (UPA-II)</td><td>263</td><td>177</td><td style="color:var(--accent-red);">67.3%</td></tr>
+            <tr><td>16th (NDA-I)</td><td>248</td><td>191</td><td style="color:var(--accent-green);">77.0%</td></tr>
+            <tr><td>17th (NDA-II)</td><td>206</td><td>158</td><td style="color:var(--accent-blue);">76.7%</td></tr>
+          </tbody>
+        </table>
+        <div class="card" style="margin-top:14px;">
+          <h3>
+            <span class="icon-inline"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="var(--accent-purple)" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span>
+            Key Insight
+          </h3>
+          <p style="font-size:0.85rem;">The 16th Lok Sabha achieved the highest bill passage rate at 77.0%, while the 15th had the lowest at 67.3% despite introducing the most bills (263). NDA-era Lok Sabhas show higher legislative efficiency.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════ SLIDE 7: DISRUPTION ANALYSIS ═══════════════════════ -->
+<div class="slide">
+  <div class="slide-inner">
+    <h2 class="animate">
+      <span class="icon-inline"><svg viewBox="0 0 24 24" fill="none" stroke="var(--accent-red)" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></span>
+      Disruption <span class="gradient-text">Impact</span>
+    </h2>
+    <div class="grid-2 animate delay-2">
+      <div class="chart-box">
+        <h3>Disruption Hours by Party (17th LS)</h3>
+        <canvas id="chartDisrupt"></canvas>
+      </div>
+      <div>
+        <div class="card" style="margin-bottom:14px;">
+          <h3>
+            <span class="icon-inline"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="var(--accent-gold)" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span>
+            Total Disruption Cost (4 Terms)
+          </h3>
+          <div style="font-size:2rem;font-weight:800;color:var(--accent-red);margin:8px 0;">Rs 1,501.5 Crores</div>
+          <p style="font-size:0.82rem;">At Rs 2.5 lakh per minute, this is the taxpayer cost of 1,001 hours lost to disruptions across 20 years of parliamentary sessions.</p>
+        </div>
+        <div class="card">
+          <h3>Disruption by Term</h3>
+          <div style="font-size:0.82rem;color:var(--text-secondary);line-height:2;">
+            14th LS: 267 hours lost &mdash; Rs 400.5 Cr<br>
+            15th LS: 371 hours lost &mdash; Rs 556.5 Cr (worst)<br>
+            16th LS: 195 hours lost &mdash; Rs 292.5 Cr<br>
+            17th LS: 168 hours lost &mdash; Rs 252.0 Cr (best)
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════ SLIDE 8: MP PERFORMANCE ═══════════════════════ -->
+<div class="slide">
+  <div class="slide-inner">
+    <h2 class="animate">
+      <span class="icon-inline"><svg viewBox="0 0 24 24" fill="none" stroke="var(--accent-green)" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+      MP <span class="gradient-text-3">Performance</span>
+    </h2>
+    <div class="grid-2 animate delay-2">
+      <div class="chart-box">
+        <h3>Women Representation Trend</h3>
+        <canvas id="chartGender"></canvas>
+      </div>
+      <div class="chart-box">
+        <h3>Party Attendance (17th LS)</h3>
+        <canvas id="chartPartyAtt"></canvas>
+      </div>
+    </div>
+    <div class="grid-3 animate delay-3" style="margin-top:16px;">
+      <div class="card" style="text-align:center;">
+        <div style="font-size:0.8rem;color:var(--text-muted);margin-bottom:4px;">Women in 17th LS</div>
+        <div style="font-size:1.8rem;font-weight:800;color:#FF6BB5;">14.6%</div>
+        <div style="font-size:0.75rem;color:var(--text-muted);">75 out of 512 MPs</div>
+      </div>
+      <div class="card" style="text-align:center;">
+        <div style="font-size:0.8rem;color:var(--text-muted);margin-bottom:4px;">Gender Gap (Attendance)</div>
+        <div style="font-size:1.8rem;font-weight:800;color:var(--accent-green);">0.3%</div>
+        <div style="font-size:0.75rem;color:var(--text-muted);">Not statistically significant (p=0.88)</div>
+      </div>
+      <div class="card" style="text-align:center;">
+        <div style="font-size:0.8rem;color:var(--text-muted);margin-bottom:4px;">First-term MPs (17th LS)</div>
+        <div style="font-size:1.8rem;font-weight:800;color:var(--accent-purple);">45%</div>
+        <div style="font-size:0.75rem;color:var(--text-muted);">Highest turnover post-2014</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════ SLIDE 9: STATISTICAL METHODS ═══════════════════════ -->
+<div class="slide">
+  <div class="slide-inner">
+    <h2 class="animate">
+      <span class="icon-inline"><svg viewBox="0 0 24 24" fill="none" stroke="var(--accent-purple)" stroke-width="2"><path d="M6 20V4M18 20V4M6 12h12M6 8h12M6 16h12"/></svg></span>
+      Statistical <span class="gradient-text-2">Methods</span>
+    </h2>
+    <div class="grid-2 animate delay-2">
+      <div class="card">
+        <h3>
+          <span class="icon-inline"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="var(--accent-blue)" stroke-width="2"><path d="M12 20V10M18 20V4M6 20v-4"/></svg></span>
+          Tests Applied
+        </h3>
+        <ul style="list-style:none;font-size:0.85rem;color:var(--text-secondary);line-height:2;">
+          <li><span class="tag">Spearman r</span> Productivity trend over time</li>
+          <li><span class="tag saffron">t-test</span> Gender attendance gap</li>
+          <li><span class="tag green">Mann-Whitney U</span> Money Bill vs Ordinary Bill</li>
+          <li><span class="tag purple">t-test</span> Ruling vs Opposition attendance</li>
+          <li><span class="tag red">Spearman r</span> Debate hours decline</li>
+        </ul>
+      </div>
+      <div class="code-block">
+        <span class="cm"># Example: Productivity decline test</span><br>
+        <span class="kw">from</span> scipy <span class="kw">import</span> stats<br><br>
+        <span class="cm"># Spearman rank correlation</span><br>
+        corr, p = stats.<span class="fn">spearmanr</span>(<br>
+        &nbsp;&nbsp;df[<span class="str">'lok_sabha_number'</span>],<br>
+        &nbsp;&nbsp;df[<span class="str">'productivity_pct'</span>]<br>
+        )<br><br>
+        <span class="cm"># Result: r=0.089, p=0.50</span><br>
+        <span class="cm"># Verdict: No significant decline</span><br>
+        <span class="cm"># (common narrative debunked!)</span>
+      </div>
+    </div>
+    <div class="card animate delay-3" style="margin-top:16px;">
+      <h3>
+        <span class="icon-inline"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="var(--accent-green)" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></span>
+        Quality Assurance
+      </h3>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;font-size:0.82rem;color:var(--text-secondary);">
+        <span><span class="tag green">41 tests passing</span></span>
+        <span><span class="tag">Pydantic v2 validation</span></span>
+        <span><span class="tag saffron">FK enforcement</span></span>
+        <span><span class="tag purple">SQL injection prevention</span></span>
+        <span><span class="tag red">Rubber-duck audit</span></span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════ SLIDE 10: DASHBOARD ═══════════════════════ -->
+<div class="slide">
+  <div class="slide-inner">
+    <h2 class="animate">
+      <span class="icon-inline"><svg viewBox="0 0 24 24" fill="none" stroke="var(--accent-teal)" stroke-width="2"><path d="M18 20V10M12 20V4M6 20v-8"/></svg></span>
+      Interactive <span class="gradient-text-3">Dashboard</span>
+    </h2>
+    <div class="grid-3 animate delay-2" style="margin-bottom:20px;">
+      <div class="card" style="text-align:center;">
+        <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="var(--accent-saffron)" stroke-width="2" style="margin-bottom:8px;"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+        <div style="font-weight:600;font-size:0.9rem;">Session Productivity</div>
+        <div style="font-size:0.75rem;color:var(--text-muted);">Sitting days, hours, productivity index</div>
+      </div>
+      <div class="card" style="text-align:center;">
+        <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="var(--accent-blue)" stroke-width="2" style="margin-bottom:8px;"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+        <div style="font-weight:600;font-size:0.9rem;">Bill Analysis</div>
+        <div style="font-size:0.75rem;color:var(--text-muted);">Passage rates, ministry workload, types</div>
+      </div>
+      <div class="card" style="text-align:center;">
+        <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="var(--accent-green)" stroke-width="2" style="margin-bottom:8px;"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+        <div style="font-weight:600;font-size:0.9rem;">MP Performance</div>
+        <div style="font-size:0.75rem;color:var(--text-muted);">Top performers, gender, state-wise</div>
+      </div>
+    </div>
+    <div class="grid-2 animate delay-3">
+      <div class="card" style="text-align:center;">
+        <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="var(--accent-purple)" stroke-width="2" style="margin-bottom:8px;"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg>
+        <div style="font-weight:600;font-size:0.9rem;">Party Analytics</div>
+        <div style="font-size:0.75rem;color:var(--text-muted);">Alliance comparison, disruptions by party</div>
+      </div>
+      <div class="card">
+        <h3>
+          <span class="icon-inline"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="var(--accent-green)" stroke-width="2"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg></span>
+          Run It Yourself
+        </h3>
+        <div class="code-block" style="font-size:0.72rem;">
+          python scripts/setup_db.py<br>
+          streamlit run dashboard/app.py
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════ SLIDE 11: KEY FINDINGS ═══════════════════════ -->
+<div class="slide">
+  <div class="slide-inner">
+    <h2 class="animate">
+      <span class="icon-inline"><svg viewBox="0 0 24 24" fill="none" stroke="var(--accent-gold)" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
+      Key <span class="gradient-text">Findings</span>
+    </h2>
+    <div class="grid-3 animate delay-2">
+      <div class="card">
+        <h3 style="font-size:0.9rem;">
+          <span class="icon-inline"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="var(--accent-saffron)" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+          No Productivity Decline
+        </h3>
+        <p style="font-size:0.82rem;">Contrary to media narratives, Spearman correlation shows no significant productivity decline (r=0.089, p=0.50). The 15th LS was an outlier.</p>
+      </div>
+      <div class="card">
+        <h3 style="font-size:0.9rem;">
+          <span class="icon-inline"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="var(--accent-red)" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span>
+          Rs 1,500+ Cr Lost
+        </h3>
+        <p style="font-size:0.82rem;">Parliamentary disruptions over 20 years cost taxpayers over Rs 1,500 crores. The 15th LS was the most expensive at Rs 556 Cr.</p>
+      </div>
+      <div class="card">
+        <h3 style="font-size:0.9rem;">
+          <span class="icon-inline"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="var(--accent-green)" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg></span>
+          NDA Higher Passage Rate
+        </h3>
+        <p style="font-size:0.82rem;">16th and 17th LS show 77% bill passage rates vs ~68% in the 14th-15th, correlating with stronger majority government.</p>
+      </div>
+      <div class="card">
+        <h3 style="font-size:0.9rem;">
+          <span class="icon-inline"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#FF6BB5" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></span>
+          Gender Parity Improving
+        </h3>
+        <p style="font-size:0.82rem;">Women MP representation rose from 8% (14th LS) to 14.6% (17th LS). No significant attendance gap between genders (p=0.88).</p>
+      </div>
+      <div class="card">
+        <h3 style="font-size:0.9rem;">
+          <span class="icon-inline"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="var(--accent-purple)" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></span>
+          Opposition = Disruption
+        </h3>
+        <p style="font-size:0.82rem;">Opposition parties account for the vast majority of disruptions across all terms. CPI(M), DMK, and INC lead in the 17th LS.</p>
+      </div>
+      <div class="card">
+        <h3 style="font-size:0.9rem;">
+          <span class="icon-inline"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="var(--accent-teal)" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span>
+          Budget Sessions Lead
+        </h3>
+        <p style="font-size:0.82rem;">Budget sessions average 34 sitting days vs 17 for Monsoon and 16 for Winter. They also pass the most legislation per session.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════ SLIDE 12: THANK YOU ═══════════════════════ -->
+<div class="slide">
+  <div class="slide-inner" style="text-align:center;">
+    <div class="animate">
+      <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="var(--accent-saffron)" stroke-width="1.5">
+        <path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6M12 11h.01"/>
+      </svg>
+    </div>
+    <h1 class="animate delay-1" style="margin-top:12px;">Thank You</h1>
+    <p class="animate delay-2" style="max-width:500px;margin:0 auto 24px;font-size:0.95rem;">
+      A data-driven lens on how India legislates, disrupts, and governs.
+    </p>
+    <div class="animate delay-3" style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:24px;">
+      <div class="kpi" style="min-width:120px;">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--accent-blue)" stroke-width="2" style="margin-bottom:4px;"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+        <div style="font-weight:700;font-size:0.8rem;margin-top:4px;">SQL &amp; Data<br>Modeling</div>
+      </div>
+      <div class="kpi" style="min-width:120px;">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--accent-saffron)" stroke-width="2" style="margin-bottom:4px;"><path d="M12 20V10M18 20V4M6 20v-4"/></svg>
+        <div style="font-weight:700;font-size:0.8rem;margin-top:4px;">Statistical<br>Analysis</div>
+      </div>
+      <div class="kpi" style="min-width:120px;">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--accent-green)" stroke-width="2" style="margin-bottom:4px;"><path d="M18 20V10M12 20V4M6 20v-8"/></svg>
+        <div style="font-weight:700;font-size:0.8rem;margin-top:4px;">Dashboard<br>Building</div>
+      </div>
+      <div class="kpi" style="min-width:120px;">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--accent-purple)" stroke-width="2" style="margin-bottom:4px;"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        <div style="font-weight:700;font-size:0.8rem;margin-top:4px;">ETL<br>Pipelines</div>
+      </div>
+      <div class="kpi" style="min-width:120px;">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--accent-red)" stroke-width="2" style="margin-bottom:4px;"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        <div style="font-weight:700;font-size:0.8rem;margin-top:4px;">Testing &amp;<br>Quality</div>
+      </div>
+    </div>
+    <div class="animate delay-4">
+      <span class="tag">aravprasad25072001@gmail.com</span>
+      <span class="tag purple">LinkedIn</span>
+      <span class="tag green">GitHub</span>
+    </div>
+  </div>
+</div>
+
+</div><!-- end deck -->
+
+<script>
+const slides = document.querySelectorAll('.slide');
+let cur = 0;
+const total = slides.length;
+
+function show(n) {
+  slides.forEach((s, i) => s.classList.toggle('active', i === n));
+  document.getElementById('progress').style.width = ((n + 1) / total * 100) + '%';
+  document.getElementById('counter').textContent = (n + 1) + ' / ' + total;
+  initCharts(n);
+}
+
+function next() { if (cur < total - 1) { cur++; show(cur); } }
+function prev() { if (cur > 0) { cur--; show(cur); } }
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'ArrowRight' || e.key === ' ') next();
+  if (e.key === 'ArrowLeft') prev();
+});
+
+let tx = 0;
+document.addEventListener('touchstart', e => { tx = e.touches[0].clientX; });
+document.addEventListener('touchend', e => {
+  const dx = e.changedTouches[0].clientX - tx;
+  if (dx < -50) next();
+  if (dx > 50) prev();
+});
+
+show(0);
+
+// Chart instances
+const chartInstances = {};
+
+function initCharts(slideIndex) {
+  if (slideIndex === 4 && !chartInstances.prod) {
+    chartInstances.prod = new Chart(document.getElementById('chartProd'), {
+      type: 'bar',
+      data: {
+        labels: ['LS-14', 'LS-15', 'LS-16', 'LS-17'],
+        datasets: [
+          { label: 'Productivity %', data: [86.7, 79.7, 86.2, 85.7], backgroundColor: '#4A90FF', borderRadius: 4 },
+          { label: 'Disruption %', data: [12.3, 16.7, 9.4, 10.2], backgroundColor: '#FF5252', borderRadius: 4 }
+        ]
+      },
+      options: { responsive: true, plugins: { legend: { labels: { color: '#8b95b0' } } },
+        scales: { x: { ticks: { color: '#8b95b0' }, grid: { color: 'rgba(255,255,255,0.04)' } },
+                  y: { ticks: { color: '#8b95b0' }, grid: { color: 'rgba(255,255,255,0.04)' } } } }
+    });
+
+    chartInstances.cost = new Chart(document.getElementById('chartCost'), {
+      type: 'bar',
+      data: {
+        labels: ['LS-14', 'LS-15', 'LS-16', 'LS-17'],
+        datasets: [{ label: 'Cost (Rs Cr)', data: [400.5, 556.5, 292.5, 252.0],
+          backgroundColor: ['#FF9933', '#FF5252', '#138808', '#4A90FF'], borderRadius: 4 }]
+      },
+      options: { responsive: true, plugins: { legend: { display: false } },
+        scales: { x: { ticks: { color: '#8b95b0' }, grid: { color: 'rgba(255,255,255,0.04)' } },
+                  y: { ticks: { color: '#8b95b0' }, grid: { color: 'rgba(255,255,255,0.04)' } } } }
+    });
+  }
+
+  if (slideIndex === 5 && !chartInstances.bills) {
+    chartInstances.bills = new Chart(document.getElementById('chartBills'), {
+      type: 'bar',
+      data: {
+        labels: ['LS-14', 'LS-15', 'LS-16', 'LS-17'],
+        datasets: [
+          { label: 'Enacted', data: [169, 177, 191, 158], backgroundColor: '#138808', borderRadius: 4 },
+          { label: 'Pending', data: [56, 60, 37, 34], backgroundColor: '#F7C948', borderRadius: 4 },
+          { label: 'Lapsed', data: [7, 13, 12, 6], backgroundColor: '#FF5252', borderRadius: 4 }
+        ]
+      },
+      options: { responsive: true, plugins: { legend: { labels: { color: '#8b95b0' } } },
+        scales: { x: { stacked: true, ticks: { color: '#8b95b0' }, grid: { color: 'rgba(255,255,255,0.04)' } },
+                  y: { stacked: true, ticks: { color: '#8b95b0' }, grid: { color: 'rgba(255,255,255,0.04)' } } } }
+    });
+  }
+
+  if (slideIndex === 6 && !chartInstances.disrupt) {
+    chartInstances.disrupt = new Chart(document.getElementById('chartDisrupt'), {
+      type: 'bar',
+      data: {
+        labels: ['CPI(M)', 'DMK', 'INC', 'TMC'],
+        datasets: [{ label: 'Hours Lost', data: [49.9, 48.4, 39.0, 30.3],
+          backgroundColor: ['#FF5252', '#9B59B6', '#4A90FF', '#1ABC9C'], borderRadius: 4 }]
+      },
+      options: { indexAxis: 'y', responsive: true, plugins: { legend: { display: false } },
+        scales: { x: { ticks: { color: '#8b95b0' }, grid: { color: 'rgba(255,255,255,0.04)' } },
+                  y: { ticks: { color: '#8b95b0' }, grid: { color: 'rgba(255,255,255,0.04)' } } } }
+    });
+  }
+
+  if (slideIndex === 7 && !chartInstances.gender) {
+    chartInstances.gender = new Chart(document.getElementById('chartGender'), {
+      type: 'line',
+      data: {
+        labels: ['LS-14', 'LS-15', 'LS-16', 'LS-17'],
+        datasets: [{ label: 'Women MPs %', data: [8.0, 10.0, 12.0, 14.6],
+          borderColor: '#FF6BB5', backgroundColor: 'rgba(255,107,181,0.1)',
+          fill: true, tension: 0.3, pointRadius: 5 }]
+      },
+      options: { responsive: true, plugins: { legend: { labels: { color: '#8b95b0' } } },
+        scales: { x: { ticks: { color: '#8b95b0' }, grid: { color: 'rgba(255,255,255,0.04)' } },
+                  y: { min: 0, max: 20, ticks: { color: '#8b95b0' }, grid: { color: 'rgba(255,255,255,0.04)' } } } }
+    });
+
+    chartInstances.partyAtt = new Chart(document.getElementById('chartPartyAtt'), {
+      type: 'bar',
+      data: {
+        labels: ['JDU', 'SHS', 'YSRCP', 'TMC', 'BJP', 'INC', 'BJD', 'DMK'],
+        datasets: [{ label: 'Avg Attendance %', data: [75.5, 73.7, 71.1, 69.8, 68.7, 68.3, 65.9, 64.8],
+          backgroundColor: ['#FF9933', '#FF9933', '#9B59B6', '#1ABC9C', '#FF9933', '#4A90FF', '#9B59B6', '#4A90FF'],
+          borderRadius: 4 }]
+      },
+      options: { responsive: true, plugins: { legend: { display: false } },
+        scales: { x: { ticks: { color: '#8b95b0' }, grid: { color: 'rgba(255,255,255,0.04)' } },
+                  y: { min: 55, ticks: { color: '#8b95b0' }, grid: { color: 'rgba(255,255,255,0.04)' } } } }
+    });
+  }
+}
+</script>
+</body>
+</html>

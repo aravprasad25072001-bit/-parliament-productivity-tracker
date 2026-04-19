@@ -1,0 +1,962 @@
+id,title,bill_type,ministry,introduced_date,introduced_by_id,lok_sabha_number,session_id,status,passage_date,days_to_pass,referred_to_committee,debate_hours,sponsor_name,sponsor_party,sponsor_state
+1,"Renewable Energy Bill, 2004",Ordinary Bill,Power,2004-06-03,369,14,1,Enacted,2004-08-19,77.0,0,3.7,Poonam Rao,RJD,Uttar Pradesh
+15,"Court Administration Bill, 2004",Constitutional Amendment Bill,Law & Justice,2004-06-05,286,14,1,Enacted,2004-07-19,44.0,0,3.7,Chirag Mishra,CPIM,Uttar Pradesh
+6,"Real Estate Regulation Bill, 2004",Ordinary Bill,Urban Development,2004-06-10,442,14,1,Enacted,2004-08-07,58.0,1,5.5,Manoj Jha,BJD,West Bengal
+9,"Electricity Amendment Bill, 2004",Money Bill,Power,2004-06-21,403,14,1,Enacted,2004-08-04,44.0,0,1.7,Mulayam Joshi,BSP,Madhya Pradesh
+10,"Medical Education Bill, 2004",Money Bill,Health & Family Welfare,2004-06-22,335,14,1,Enacted,2004-08-05,44.0,0,7.7,Rajendra Pandey,SP,Uttar Pradesh
+3,"Renewable Energy Bill, 2004",Ordinary Bill,Power,2004-06-24,488,14,1,Enacted,2004-08-08,45.0,0,4.3,Nitin Patel,JMM,Bihar
+5,"Scheduled Castes Protection Bill, 2004",Ordinance Replacement Bill,Social Justice,2004-06-25,261,14,1,Enacted,2004-08-29,65.0,0,0.5,Ajay Banerjee,BJP,Madhya Pradesh
+16,"Biotechnology Regulation Bill, 2004",Ordinary Bill,Science & Technology,2004-06-29,83,14,1,Pending,,,1,0.5,Akhilesh Mishra,INC,Delhi
+4,"Intellectual Property Bill, 2004",Ordinance Replacement Bill,Commerce & Industry,2004-07-03,159,14,1,Enacted,2004-08-18,46.0,0,2.6,Pawan Rathore,BJP,Uttar Pradesh
+21,"Rail Infrastructure Bill, 2004",Ordinary Bill,Railways,2004-07-05,395,14,1,Pending,,,0,1.1,Kishore Hegde,BSP,Maharashtra
+11,"Renewable Energy Bill, 2004",Financial Bill,Power,2004-07-06,439,14,1,Enacted,2004-08-07,32.0,0,7.5,Nitin Mishra,BJD,Odisha
+14,"Wildlife Protection Bill, 2004",Ordinance Replacement Bill,Environment,2004-07-07,339,14,1,Enacted,2004-07-12,5.0,0,6.6,Ramesh Reddy,SP,Uttar Pradesh
+19,"Court Administration Bill, 2004",Ordinary Bill,Law & Justice,2004-07-08,167,14,1,Lapsed,,,0,0.4,Deepak Gowda,BJP,Meghalaya
+8,"Agricultural Marketing Bill, 2004",Ordinary Bill,Agriculture,2004-07-12,475,14,1,Enacted,2004-09-20,70.0,0,4.0,Jagdish Das,SAD,Jharkhand
+12,"Intellectual Property Bill, 2004",Ordinary Bill,Commerce & Industry,2004-07-14,158,14,1,Enacted,2004-08-31,48.0,0,6.7,Nand Joshi,BJP,Jammu & Kashmir
+13,"Maternity Benefit Bill, 2004",Ordinary Bill,Women & Child Development,2004-07-25,210,14,1,Enacted,2004-07-28,3.0,0,6.2,Nand Chatterjee,BJP,West Bengal
+7,"Rights of Persons with Disabilities Bill, 2004",Money Bill,Social Justice,2004-08-09,119,14,1,Enacted,2004-09-04,26.0,0,2.0,Mahesh Gowda,INC,Telangana
+17,"Rail Infrastructure Bill, 2004",Ordinary Bill,Railways,2004-08-16,353,14,1,Pending,,,0,0.2,Akhilesh Gupta,SP,Madhya Pradesh
+20,"Protection of Women Bill, 2004",Ordinance Replacement Bill,Women & Child Development,2004-08-16,126,14,1,Referred to Committee,,,1,1.3,Satish Chatterjee,INC,Tamil Nadu
+18,"Smart Cities Bill, 2004",Ordinary Bill,Urban Development,2004-08-18,176,14,1,Referred to Committee,,,1,1.2,Bhagwat Patel,BJP,Uttar Pradesh
+2,"Anti-Discrimination Bill, 2004",Ordinary Bill,Social Justice,2004-08-19,209,14,1,Enacted,2004-10-19,61.0,0,7.9,Dimple Gowda,BJP,Uttar Pradesh
+24,"Court Administration Bill, 2004",Money Bill,Law & Justice,2004-11-22,203,14,2,Enacted,2004-11-29,7.0,0,1.4,Mahua Thakur,BJP,Uttar Pradesh
+31,"Police Reform Bill, 2004",Money Bill,Home Affairs,2004-11-22,116,14,2,Enacted,2004-12-14,22.0,1,6.7,Kamal Sharma,INC,West Bengal
+25,"Smart Cities Bill, 2004",Constitutional Amendment Bill,Urban Development,2004-11-23,17,14,2,Enacted,2004-12-12,19.0,0,3.3,Sunil Reddy,INC,Odisha
+23,"Crop Insurance Bill, 2004",Ordinary Bill,Agriculture,2004-11-29,361,14,2,Enacted,2004-12-16,17.0,0,3.2,Amit Sharma,SP,Jharkhand
+32,"Railway Budget Integration Bill, 2004",Ordinary Bill,Railways,2004-11-29,235,14,2,Enacted,2004-12-20,21.0,0,5.6,Krishna Pillai,BJP,Bihar
+35,"Diplomatic Relations Bill, 2004",Ordinance Replacement Bill,External Affairs,2004-11-29,120,14,2,Pending,,,0,0.3,Mulayam Pandey,INC,Uttarakhand
+22,"International Cooperation Bill, 2004",Financial Bill,External Affairs,2004-12-02,383,14,2,Enacted,2005-01-01,30.0,0,3.2,Prakash Dubey,RJD,Uttar Pradesh
+36,"Agricultural Marketing Bill, 2004",Ordinary Bill,Agriculture,2004-12-06,445,14,2,Lapsed,,,1,1.9,Deepak Patel,TDP,Karnataka
+26,"Panchayat Empowerment Bill, 2004",Constitutional Amendment Bill,Rural Development,2004-12-07,377,14,2,Enacted,2004-12-19,12.0,0,4.8,Suresh Nair,RJD,Assam
+27,"International Cooperation Bill, 2004",Ordinary Bill,External Affairs,2004-12-09,263,14,2,Enacted,2005-01-05,27.0,0,1.3,Renu Banerjee,BJP,Uttar Pradesh
+34,"Competition Law Bill, 2004",Ordinary Bill,Commerce & Industry,2004-12-09,489,14,2,Pending,,,0,1.2,Brinda Ghosh,JMM,Jharkhand
+28,"International Cooperation Bill, 2004",Ordinance Replacement Bill,External Affairs,2004-12-11,393,14,2,Enacted,2005-01-03,23.0,0,7.9,Bhagwat Deshmukh,BSP,Tamil Nadu
+33,"Agricultural Marketing Bill, 2004",Ordinance Replacement Bill,Agriculture,2004-12-14,106,14,2,Referred to Committee,,,1,3.3,Vivek Menon,INC,Bihar
+29,"Child Rights Bill, 2004",Ordinary Bill,Women & Child Development,2004-12-15,332,14,2,Enacted,2004-12-22,7.0,1,5.4,Tejashwi Verma,SP,Andaman & Nicobar Islands
+30,"Natural Gas Pricing Bill, 2004",Ordinary Bill,Petroleum & Natural Gas,2004-12-16,456,14,2,Enacted,2005-01-10,25.0,0,6.0,Gopal Singh,JDU,Punjab
+50,"Space Program Bill, 2005",Ordinary Bill,Science & Technology,2005-02-25,132,14,3,Enacted,2005-04-08,42.0,0,4.1,Suresh Yadav,INC,Uttar Pradesh
+47,"Pollution Control Bill, 2005",Money Bill,Environment,2005-02-28,18,14,3,Enacted,2005-03-06,6.0,0,3.0,Amit Shah,INC,Rajasthan
+56,"Energy Security Bill, 2005",Ordinance Replacement Bill,Petroleum & Natural Gas,2005-03-01,94,14,3,Enacted,2005-04-22,52.0,0,5.2,Anil Bose,INC,Delhi
+44,"Right to Education Amendment Bill, 2005",Financial Bill,Education,2005-03-04,191,14,3,Enacted,2005-04-02,29.0,0,7.0,Gopal Menon,BJP,Tamil Nadu
+49,"Information Technology Amendment Bill, 2005",Ordinary Bill,Electronics & IT,2005-03-05,213,14,3,Enacted,2005-03-22,17.0,0,7.8,Mahua Mukherjee,BJP,Telangana
+42,"Maternity Benefit Bill, 2005",Ordinary Bill,Women & Child Development,2005-03-07,141,14,3,Enacted,2005-04-28,52.0,1,7.1,Mulayam Das,INC,Uttar Pradesh
+41,"Child Rights Bill, 2005",Ordinance Replacement Bill,Women & Child Development,2005-03-09,34,14,3,Enacted,2005-04-26,48.0,0,3.2,Brij Naidu,INC,Odisha
+46,"Drug Regulation Bill, 2005",Ordinance Replacement Bill,Health & Family Welfare,2005-03-11,207,14,3,Enacted,2005-04-03,23.0,0,0.7,Meenakshi Shah,BJP,Uttar Pradesh
+62,"Cybersecurity Bill, 2005",Constitutional Amendment Bill,Electronics & IT,2005-03-12,224,14,3,Pending,,,0,1.3,Vijay Rathore,BJP,Punjab
+66,"Electricity Amendment Bill, 2005",Constitutional Amendment Bill,Power,2005-03-16,26,14,3,Pending,,,0,0.7,Naresh Patil,INC,Kerala
+57,"Citizenship Amendment Bill, 2005",Money Bill,Home Affairs,2005-03-27,247,14,3,Enacted,2005-04-19,23.0,1,3.5,Akhilesh Rao,BJP,Uttar Pradesh
+43,"Railway Safety Bill, 2005",Ordinary Bill,Railways,2005-03-28,80,14,3,Enacted,2005-04-22,25.0,0,4.7,Brij Hegde,INC,Rajasthan
+55,"Rural Housing Bill, 2005",Money Bill,Rural Development,2005-03-31,75,14,3,Enacted,2005-04-19,19.0,0,3.0,Kamal Dutta,INC,Jharkhand
+59,"Space Program Bill, 2005",Ordinary Bill,Science & Technology,2005-04-01,457,14,3,Enacted,2005-06-08,68.0,0,7.4,Tejashwi Deshmukh,JDU,Gujarat
+54,"Arbitration Amendment Bill, 2005",Financial Bill,Law & Justice,2005-04-04,303,14,3,Enacted,2005-05-19,45.0,0,5.8,Vinod Yadav,CPIM,Gujarat
+39,"Farmers Welfare Bill, 2005",Ordinance Replacement Bill,Agriculture,2005-04-11,47,14,3,Enacted,2005-05-24,43.0,0,3.6,Dinesh Swamy,INC,West Bengal
+64,"Information Technology Amendment Bill, 2005",Ordinary Bill,Electronics & IT,2005-04-11,25,14,3,Pending,,,0,0.9,Vinod Patel,INC,Tamil Nadu
+51,"Technical Education Bill, 2005",Money Bill,Education,2005-04-12,437,14,3,Enacted,2005-04-27,15.0,0,4.1,Chirag Nair,BJD,Maharashtra
+61,"Rail Infrastructure Bill, 2005",Ordinary Bill,Railways,2005-04-12,49,14,3,Referred to Committee,,,1,2.6,Krishna Rao,INC,Chhattisgarh
+48,"Right to Education Amendment Bill, 2005",Ordinary Bill,Education,2005-04-14,179,14,3,Enacted,2005-06-23,70.0,0,1.8,Tejashwi Kumar,BJP,Meghalaya
+53,"International Cooperation Bill, 2005",Ordinary Bill,External Affairs,2005-04-17,116,14,3,Enacted,2005-05-26,39.0,0,7.2,Kamal Sharma,INC,West Bengal
+58,"Real Estate Regulation Bill, 2005",Ordinary Bill,Urban Development,2005-04-17,135,14,3,Enacted,2005-06-16,60.0,0,7.9,Bhagwat Menon,INC,Himachal Pradesh
+45,"Renewable Energy Bill, 2005",Constitutional Amendment Bill,Power,2005-04-19,78,14,3,Enacted,2005-05-14,25.0,0,1.8,Sachin Banerjee,INC,Tamil Nadu
+37,"Land Reform Bill, 2005",Ordinary Bill,Agriculture,2005-04-22,303,14,3,Enacted,2005-06-15,54.0,0,2.0,Vinod Yadav,CPIM,Gujarat
+60,"Drug Regulation Bill, 2005",Ordinary Bill,Health & Family Welfare,2005-04-28,439,14,3,Enacted,2005-07-10,73.0,1,3.9,Nitin Mishra,BJD,Odisha
+38,"Defence Modernization Bill, 2005",Ordinance Replacement Bill,Defence,2005-04-30,388,14,3,Enacted,2005-07-16,77.0,0,5.9,Kamal Thakur,BSP,Odisha
+63,"Atomic Energy Bill, 2005",Ordinance Replacement Bill,Science & Technology,2005-04-30,73,14,3,Pending,,,0,1.3,Vivek Choudhary,INC,Tamil Nadu
+40,"Panchayat Empowerment Bill, 2005",Ordinary Bill,Rural Development,2005-05-01,195,14,3,Enacted,2005-05-18,17.0,1,7.6,Ganesh Gowda,BJP,West Bengal
+52,"Petroleum Regulation Bill, 2005",Ordinary Bill,Petroleum & Natural Gas,2005-05-01,338,14,3,Enacted,2005-05-20,19.0,0,6.5,Kishore Mehta,SP,Tamil Nadu
+67,"Social Security Bill, 2005",Ordinary Bill,Labour & Employment,2005-05-02,481,14,3,Pending,,,0,0.8,Rama Tiwari,IND,Maharashtra
+65,"Space Program Bill, 2005",Ordinary Bill,Science & Technology,2005-05-03,326,14,3,Referred to Committee,,,1,3.0,Suresh Naidu,CPIM,Haryana
+68,"Foreign Trade Bill, 2005",Ordinary Bill,Commerce & Industry,2005-05-07,35,14,3,Pending,,,0,1.1,Nand Das,INC,Punjab
+75,"Railway Budget Integration Bill, 2005",Ordinance Replacement Bill,Railways,2005-07-26,321,14,4,Enacted,2005-08-10,15.0,0,6.8,Ravi Choudhary,CPIM,Rajasthan
+73,"Cantonment Management Bill, 2005",Ordinary Bill,Defence,2005-07-28,339,14,4,Enacted,2005-08-24,27.0,0,5.2,Ramesh Reddy,SP,Uttar Pradesh
+69,"Budget Finance Bill, 2005",Ordinary Bill,Finance,2005-07-29,414,14,4,Enacted,2005-08-16,18.0,0,6.7,Dinesh Das,DMK,Karnataka
+80,"Smart Cities Bill, 2005",Money Bill,Urban Development,2005-08-01,363,14,4,Pending,,,0,0.2,Mayawati Iyer,RJD,Gujarat
+71,"Forest Conservation Bill, 2005",Ordinary Bill,Environment,2005-08-02,379,14,4,Enacted,2005-08-09,7.0,0,7.2,Chirag Dutta,RJD,Tripura
+79,"Court Administration Bill, 2005",Money Bill,Law & Justice,2005-08-04,52,14,4,Pending,,,1,1.5,Satish Verma,INC,Uttar Pradesh
+78,"Municipal Governance Bill, 2005",Ordinance Replacement Bill,Urban Development,2005-08-07,144,14,4,Enacted,2005-08-11,4.0,0,5.3,Ashok Bose,INC,Karnataka
+72,"Energy Security Bill, 2005",Ordinary Bill,Petroleum & Natural Gas,2005-08-08,6,14,4,Enacted,2005-08-15,7.0,0,5.5,Ashok Singh,INC,Andhra Pradesh
+74,"Rights of Persons with Disabilities Bill, 2005",Constitutional Amendment Bill,Social Justice,2005-08-11,451,14,4,Enacted,2005-09-06,26.0,0,5.1,Raghav Iyer,JDU,Assam
+81,"Municipal Governance Bill, 2005",Money Bill,Urban Development,2005-08-12,309,14,4,Pending,,,0,1.4,Nand Thakur,CPIM,Telangana
+70,"Cybersecurity Bill, 2005",Constitutional Amendment Bill,Electronics & IT,2005-08-14,428,14,4,Enacted,2005-08-30,16.0,0,3.4,Deepak Gowda,SHS,Karnataka
+82,"Cantonment Management Bill, 2005",Constitutional Amendment Bill,Defence,2005-08-14,185,14,4,Pending,,,0,0.3,Gopal Pillai,BJP,Bihar
+76,"Rights of Persons with Disabilities Bill, 2005",Money Bill,Social Justice,2005-08-16,150,14,4,Enacted,2005-09-10,25.0,0,7.0,Rajendra Rathore,BJP,West Bengal
+77,"Information Technology Amendment Bill, 2005",Ordinary Bill,Electronics & IT,2005-08-17,124,14,4,Enacted,2005-09-08,22.0,0,7.7,Nitin Gowda,INC,Karnataka
+90,"Digital India Bill, 2005",Constitutional Amendment Bill,Electronics & IT,2005-11-24,161,14,5,Enacted,2005-12-26,32.0,0,5.9,Rajesh Shah,BJP,Sikkim
+99,"Biotechnology Regulation Bill, 2005",Ordinary Bill,Science & Technology,2005-11-26,199,14,5,Pending,,,0,1.0,Ravi Pillai,BJP,Haryana
+85,"Maternity Benefit Bill, 2005",Ordinance Replacement Bill,Women & Child Development,2005-11-27,169,14,5,Enacted,2005-12-18,21.0,0,1.9,Kamal Pandey,BJP,Assam
+87,"Pollution Control Bill, 2005",Ordinary Bill,Environment,2005-11-28,235,14,5,Enacted,2005-12-09,11.0,1,3.8,Krishna Pillai,BJP,Bihar
+96,"Foreign Trade Bill, 2005",Ordinary Bill,Commerce & Industry,2005-11-28,342,14,5,Referred to Committee,,,1,2.6,Vivek Naidu,SP,Maharashtra
+98,"Crop Insurance Bill, 2005",Ordinary Bill,Agriculture,2005-11-28,285,14,5,Pending,,,0,0.8,Akhilesh Banerjee,CPIM,Jammu & Kashmir
+100,"Court Administration Bill, 2005",Constitutional Amendment Bill,Law & Justice,2005-11-29,277,14,5,Pending,,,0,1.4,Raghav Gowda,BJP,Uttar Pradesh
+95,"Social Security Bill, 2005",Ordinary Bill,Labour & Employment,2005-12-01,490,14,5,Pending,,,0,1.4,Tejashwi Nair,JMM,Jharkhand
+92,"Pollution Control Bill, 2005",Constitutional Amendment Bill,Environment,2005-12-02,9,14,5,Enacted,2005-12-29,27.0,0,1.7,Rajesh Menon,INC,West Bengal
+93,"Defence Modernization Bill, 2005",Money Bill,Defence,2005-12-07,287,14,5,Enacted,2006-01-01,25.0,0,5.3,Kamal Choudhary,CPIM,Maharashtra
+84,"Climate Action Bill, 2005",Ordinance Replacement Bill,Environment,2005-12-09,417,14,5,Enacted,2006-01-08,30.0,0,4.4,Vinod Srivastava,DMK,Uttar Pradesh
+83,"Energy Security Bill, 2005",Financial Bill,Petroleum & Natural Gas,2005-12-10,21,14,5,Enacted,2005-12-26,16.0,0,6.6,Nand Rao,INC,Gujarat
+94,"Atomic Energy Bill, 2005",Ordinary Bill,Science & Technology,2005-12-13,307,14,5,Enacted,2005-12-18,5.0,1,2.0,Akhilesh Pandey,CPIM,Kerala
+88,"Arbitration Amendment Bill, 2005",Ordinary Bill,Law & Justice,2005-12-15,206,14,5,Enacted,2006-01-14,30.0,0,4.6,Ravi Bose,BJP,Andhra Pradesh
+91,"Renewable Energy Bill, 2005",Money Bill,Power,2005-12-15,249,14,5,Enacted,2005-12-30,15.0,0,2.0,Kishore Nair,BJP,Gujarat
+86,"Armed Forces Tribunal Bill, 2005",Ordinance Replacement Bill,Defence,2005-12-16,130,14,5,Enacted,2005-12-19,3.0,0,6.0,Rajendra Saxena,INC,Gujarat
+97,"Judicial Appointments Bill, 2005",Ordinary Bill,Law & Justice,2005-12-17,416,14,5,Pending,,,0,1.3,Brij Chatterjee,DMK,Maharashtra
+89,"Wildlife Protection Bill, 2005",Constitutional Amendment Bill,Environment,2005-12-18,379,14,5,Enacted,2005-12-23,5.0,0,3.0,Chirag Dutta,RJD,Tripura
+104,"Rights of Persons with Disabilities Bill, 2006",Money Bill,Social Justice,2006-02-22,224,14,6,Enacted,2006-04-24,61.0,0,5.1,Vijay Rathore,BJP,Punjab
+106,"National Education Policy Bill, 2006",Money Bill,Education,2006-02-24,460,14,6,Enacted,2006-05-30,95.0,0,2.6,Jagdish Chauhan,NCP,Rajasthan
+118,"Energy Security Bill, 2006",Ordinary Bill,Petroleum & Natural Gas,2006-02-24,94,14,6,Enacted,2006-03-21,25.0,0,1.9,Anil Bose,INC,Delhi
+119,"Atomic Energy Bill, 2006",Ordinance Replacement Bill,Science & Technology,2006-02-28,294,14,6,Enacted,2006-05-29,90.0,0,7.3,Mahesh Tiwari,CPIM,Maharashtra
+121,"Electricity Amendment Bill, 2006",Ordinance Replacement Bill,Power,2006-03-03,350,14,6,Enacted,2006-04-14,42.0,0,7.5,Deepak Choudhary,SP,West Bengal
+101,"Forest Conservation Bill, 2006",Ordinance Replacement Bill,Environment,2006-03-05,127,14,6,Enacted,2006-04-18,44.0,0,6.9,Manoj Dubey,INC,Tamil Nadu
+120,"Mental Healthcare Bill, 2006",Financial Bill,Health & Family Welfare,2006-03-10,16,14,6,Enacted,2006-05-16,67.0,0,1.6,Vijay Yadav,INC,Gujarat
+111,"Panchayat Empowerment Bill, 2006",Financial Bill,Rural Development,2006-03-12,92,14,6,Enacted,2006-04-15,34.0,0,7.8,Bhagwat Saxena,INC,Kerala
+129,"Financial Institutions Bill, 2006",Constitutional Amendment Bill,Finance,2006-03-12,278,14,6,Pending,,,0,0.9,Jagdish Das,BJP,Uttar Pradesh
+115,"Legal Aid Bill, 2006",Ordinary Bill,Law & Justice,2006-04-01,385,14,6,Enacted,2006-06-25,85.0,0,5.2,Mukesh Hegde,RJD,West Bengal
+113,"Occupational Safety Bill, 2006",Constitutional Amendment Bill,Labour & Employment,2006-04-05,94,14,6,Enacted,2006-07-06,92.0,0,4.1,Anil Bose,INC,Delhi
+123,"Anti-Discrimination Bill, 2006",Ordinary Bill,Social Justice,2006-04-06,127,14,6,Pending,,,1,1.0,Manoj Dubey,INC,Tamil Nadu
+128,"Rail Infrastructure Bill, 2006",Ordinary Bill,Railways,2006-04-06,358,14,6,Pending,,,0,1.2,Raghav Pillai,SP,Maharashtra
+107,"Immigration Control Bill, 2006",Money Bill,Home Affairs,2006-04-12,203,14,6,Enacted,2006-07-14,93.0,0,6.2,Mahua Thakur,BJP,Uttar Pradesh
+105,"Treaties and Agreements Bill, 2006",Ordinary Bill,External Affairs,2006-04-14,245,14,6,Enacted,2006-06-27,74.0,0,5.4,Bhagwat Verma,BJP,Rajasthan
+124,"Wildlife Protection Bill, 2006",Ordinary Bill,Environment,2006-04-19,472,14,6,Pending,,,0,0.6,Manoj Singh,SAD,Puducherry
+112,"National Health Mission Bill, 2006",Money Bill,Health & Family Welfare,2006-04-20,485,14,6,Enacted,2006-07-25,96.0,1,1.4,Pradeep Singh,TRS,Andhra Pradesh
+122,"Medical Education Bill, 2006",Ordinance Replacement Bill,Health & Family Welfare,2006-04-20,173,14,6,Referred to Committee,,,1,2.8,Ajay Iyer,BJP,Uttar Pradesh
+102,"Biotechnology Regulation Bill, 2006",Ordinary Bill,Science & Technology,2006-04-21,414,14,6,Enacted,2006-07-23,93.0,0,4.1,Dinesh Das,DMK,Karnataka
+117,"Defence Modernization Bill, 2006",Ordinary Bill,Defence,2006-04-24,15,14,6,Enacted,2006-04-28,4.0,0,0.5,Akhilesh Tiwari,INC,Delhi
+126,"Rural Housing Bill, 2006",Money Bill,Rural Development,2006-04-25,70,14,6,Pending,,,0,1.0,Vijay Rao,INC,Punjab
+109,"Panchayat Empowerment Bill, 2006",Ordinary Bill,Rural Development,2006-04-26,313,14,6,Enacted,2006-07-25,90.0,0,4.9,Ashok Jha,CPIM,Bihar
+110,"Securities Regulation Bill, 2006",Financial Bill,Finance,2006-05-02,33,14,6,Enacted,2006-05-20,18.0,1,6.3,Jagdish Patil,INC,Assam
+125,"Municipal Governance Bill, 2006",Financial Bill,Urban Development,2006-05-02,165,14,6,Lapsed,,,0,1.1,Smriti Dubey,BJP,Madhya Pradesh
+116,"Cantonment Management Bill, 2006",Ordinary Bill,Defence,2006-05-04,192,14,6,Enacted,2006-05-14,10.0,1,7.9,Raghav Kumar,BJP,West Bengal
+127,"Scheduled Castes Protection Bill, 2006",Ordinary Bill,Social Justice,2006-05-07,54,14,6,Pending,,,1,0.2,Sachin Banerjee,INC,Rajasthan
+108,"Land Reform Bill, 2006",Ordinary Bill,Agriculture,2006-05-16,409,14,6,Enacted,2006-08-13,89.0,0,2.8,Hari Reddy,DMK,Tamil Nadu
+114,"Armed Forces Tribunal Bill, 2006",Ordinary Bill,Defence,2006-05-17,95,14,6,Enacted,2006-07-14,58.0,0,7.1,Vijay Saxena,INC,West Bengal
+103,"Electricity Amendment Bill, 2006",Financial Bill,Power,2006-05-18,115,14,6,Enacted,2006-08-18,92.0,0,5.3,Ashok Rao,INC,Madhya Pradesh
+132,"Drug Regulation Bill, 2006",Money Bill,Health & Family Welfare,2006-07-25,96,14,7,Enacted,2006-08-26,32.0,0,2.1,Sachin Banerjee,INC,Uttar Pradesh
+140,"Information Technology Amendment Bill, 2006",Money Bill,Electronics & IT,2006-07-27,86,14,7,Pending,,,0,0.2,Naresh Mukherjee,INC,Karnataka
+133,"Digital India Bill, 2006",Ordinary Bill,Electronics & IT,2006-07-30,8,14,7,Enacted,2006-08-17,18.0,0,2.1,Akhilesh Patil,INC,Rajasthan
+141,"Legal Aid Bill, 2006",Ordinary Bill,Law & Justice,2006-08-02,422,14,7,Pending,,,0,0.3,Rahul Dubey,SHS,Bihar
+138,"Legal Aid Bill, 2006",Money Bill,Law & Justice,2006-08-06,399,14,7,Pending,,,0,1.3,Satish Deshmukh,BSP,Uttar Pradesh
+130,"Drug Regulation Bill, 2006",Financial Bill,Health & Family Welfare,2006-08-10,97,14,7,Enacted,2006-08-13,3.0,0,0.9,Lalu Tiwari,INC,Rajasthan
+136,"University Grants Bill, 2006",Money Bill,Education,2006-08-12,349,14,7,Enacted,2006-09-05,24.0,0,2.4,Naresh Pillai,SP,Dadra & Nagar Haveli and Daman & Diu
+137,"Energy Security Bill, 2006",Ordinance Replacement Bill,Petroleum & Natural Gas,2006-08-13,378,14,7,Enacted,2006-08-25,12.0,0,2.0,Mahesh Patil,RJD,Haryana
+139,"Real Estate Regulation Bill, 2006",Money Bill,Urban Development,2006-08-13,66,14,7,Referred to Committee,,,1,3.3,Ashok Mishra,INC,Madhya Pradesh
+131,"Forest Conservation Bill, 2006",Constitutional Amendment Bill,Environment,2006-08-14,435,14,7,Enacted,2006-09-13,30.0,0,3.8,Vijay Deshmukh,BJD,Uttar Pradesh
+134,"Insolvency Code Bill, 2006",Ordinary Bill,Finance,2006-08-15,124,14,7,Enacted,2006-08-21,6.0,1,7.4,Nitin Gowda,INC,Karnataka
+135,"Railway Safety Bill, 2006",Ordinance Replacement Bill,Railways,2006-08-19,23,14,7,Enacted,2006-08-29,10.0,0,3.3,Ravi Gowda,INC,West Bengal
+148,"Rail Infrastructure Bill, 2006",Financial Bill,Railways,2006-11-22,271,14,8,Enacted,2006-12-09,17.0,0,1.0,Mahesh Gowda,BJP,Karnataka
+143,"Smart Cities Bill, 2006",Ordinary Bill,Urban Development,2006-11-23,413,14,8,Enacted,2006-12-08,15.0,0,1.9,Shyam Swamy,DMK,Madhya Pradesh
+152,"Defence Modernization Bill, 2006",Financial Bill,Defence,2006-11-23,467,14,8,Referred to Committee,,,1,2.9,Mohan Patel,TMC,Maharashtra
+150,"Atomic Energy Bill, 2006",Money Bill,Science & Technology,2006-11-27,74,14,8,Enacted,2006-12-23,26.0,0,7.5,Deepak Saxena,INC,Nagaland
+155,"Data Protection Bill, 2006",Ordinary Bill,Electronics & IT,2006-11-27,379,14,8,Pending,,,0,0.5,Chirag Dutta,RJD,Tripura
+145,"Securities Regulation Bill, 2006",Ordinance Replacement Bill,Finance,2006-11-28,292,14,8,Enacted,2006-12-25,27.0,0,2.1,Sanjay Yadav,CPIM,Uttar Pradesh
+146,"Citizenship Amendment Bill, 2006",Ordinary Bill,Home Affairs,2006-11-30,330,14,8,Enacted,2006-12-08,8.0,0,3.1,Mahesh Naidu,SP,Kerala
+147,"Insolvency Code Bill, 2006",Ordinary Bill,Finance,2006-12-01,100,14,8,Enacted,2006-12-20,19.0,0,1.0,Mohan Ghosh,INC,Kerala
+153,"Municipal Governance Bill, 2006",Money Bill,Urban Development,2006-12-01,252,14,8,Pending,,,0,1.4,Sunil Iyer,BJP,Andhra Pradesh
+149,"Competition Law Bill, 2006",Ordinary Bill,Commerce & Industry,2006-12-02,266,14,8,Enacted,2006-12-06,4.0,1,1.3,Gopal Reddy,BJP,Chhattisgarh
+144,"Treaties and Agreements Bill, 2006",Ordinary Bill,External Affairs,2006-12-03,394,14,8,Enacted,2006-12-20,17.0,0,6.0,Pradeep Chatterjee,BSP,Uttarakhand
+151,"Cantonment Management Bill, 2006",Ordinary Bill,Defence,2006-12-04,291,14,8,Lapsed,,,0,0.3,Rajendra Rao,CPIM,Tamil Nadu
+142,"Farmers Welfare Bill, 2006",Money Bill,Agriculture,2006-12-07,241,14,8,Enacted,2006-12-16,9.0,0,1.5,Ajay Dutta,BJP,Bihar
+154,"Renewable Energy Bill, 2006",Ordinary Bill,Power,2006-12-12,185,14,8,Pending,,,0,0.3,Gopal Pillai,BJP,Bihar
+167,"Defence Modernization Bill, 2007",Ordinary Bill,Defence,2007-02-24,477,14,9,Enacted,2007-03-05,9.0,1,3.0,Vinod Kumar,IND,Telangana
+175,"Railway Safety Bill, 2007",Ordinance Replacement Bill,Railways,2007-03-03,57,14,9,Pending,,,0,1.0,Lalu Patel,INC,Bihar
+176,"Agricultural Marketing Bill, 2007",Ordinary Bill,Agriculture,2007-03-05,303,14,9,Pending,,,0,0.8,Vinod Yadav,CPIM,Gujarat
+156,"Police Reform Bill, 2007",Constitutional Amendment Bill,Home Affairs,2007-03-13,278,14,9,Enacted,2007-03-21,8.0,0,3.9,Jagdish Das,BJP,Uttar Pradesh
+172,"Information Technology Amendment Bill, 2007",Money Bill,Electronics & IT,2007-03-13,451,14,9,Enacted,2007-05-11,59.0,1,1.2,Raghav Iyer,JDU,Assam
+170,"Cantonment Management Bill, 2007",Ordinary Bill,Defence,2007-03-14,317,14,9,Enacted,2007-04-06,23.0,0,3.6,Rajesh Shah,CPIM,Uttar Pradesh
+173,"Occupational Safety Bill, 2007",Ordinary Bill,Labour & Employment,2007-03-16,186,14,9,Enacted,2007-03-21,5.0,0,4.9,Pawan Pandey,BJP,Uttar Pradesh
+180,"Petroleum Regulation Bill, 2007",Ordinary Bill,Petroleum & Natural Gas,2007-03-20,357,14,9,Pending,,,0,0.2,Vinod Menon,SP,Odisha
+159,"Industrial Relations Bill, 2007",Financial Bill,Labour & Employment,2007-03-21,100,14,9,Enacted,2007-04-24,34.0,0,2.1,Mohan Ghosh,INC,Kerala
+162,"Renewable Energy Bill, 2007",Ordinary Bill,Power,2007-03-22,197,14,9,Enacted,2007-05-07,46.0,0,4.6,Prakash Thakur,BJP,Jharkhand
+168,"Wildlife Protection Bill, 2007",Financial Bill,Environment,2007-03-22,466,14,9,Enacted,2007-05-03,42.0,0,6.8,Dharmendra Reddy,NCP,Bihar
+178,"Railway Safety Bill, 2007",Ordinary Bill,Railways,2007-03-25,140,14,9,Pending,,,0,1.5,Raghav Tiwari,INC,West Bengal
+177,"Protection of Women Bill, 2007",Ordinary Bill,Women & Child Development,2007-03-27,251,14,9,Pending,,,0,0.8,Smriti Nair,BJP,Tamil Nadu
+158,"Child Rights Bill, 2007",Financial Bill,Women & Child Development,2007-04-20,341,14,9,Enacted,2007-06-11,52.0,0,4.0,Rajesh Shah,SP,Punjab
+163,"Panchayat Empowerment Bill, 2007",Ordinary Bill,Rural Development,2007-04-20,342,14,9,Enacted,2007-04-26,6.0,0,5.7,Vivek Naidu,SP,Maharashtra
+169,"Rail Infrastructure Bill, 2007",Ordinance Replacement Bill,Railways,2007-04-21,156,14,9,Enacted,2007-06-23,63.0,0,3.0,Chirag Srivastava,BJP,Tamil Nadu
+174,"Anti-Discrimination Bill, 2007",Money Bill,Social Justice,2007-04-21,454,14,9,Pending,,,0,1.4,Naveen Choudhary,JDU,Madhya Pradesh
+165,"Crop Insurance Bill, 2007",Ordinary Bill,Agriculture,2007-04-23,477,14,9,Enacted,2007-05-27,34.0,0,7.0,Vinod Kumar,IND,Telangana
+160,"Renewable Energy Bill, 2007",Ordinance Replacement Bill,Power,2007-05-04,202,14,9,Enacted,2007-06-28,55.0,0,3.3,Rajendra Joshi,BJP,Maharashtra
+179,"Anti-Discrimination Bill, 2007",Ordinary Bill,Social Justice,2007-05-04,6,14,9,Lapsed,,,0,1.8,Ashok Singh,INC,Andhra Pradesh
+166,"Real Estate Regulation Bill, 2007",Money Bill,Urban Development,2007-05-12,347,14,9,Enacted,2007-07-21,70.0,0,6.0,Bhagwat Swamy,SP,Jharkhand
+157,"Cybersecurity Bill, 2007",Ordinary Bill,Electronics & IT,2007-05-14,453,14,9,Enacted,2007-07-01,48.0,0,2.1,Sunil Nair,JDU,Delhi
+171,"Protection of Women Bill, 2007",Money Bill,Women & Child Development,2007-05-14,435,14,9,Enacted,2007-07-16,63.0,0,5.7,Vijay Deshmukh,BJD,Uttar Pradesh
+161,"Right to Education Amendment Bill, 2007",Ordinary Bill,Education,2007-05-17,397,14,9,Enacted,2007-07-16,60.0,0,2.8,Kamal Saxena,BSP,Uttar Pradesh
+164,"Drug Regulation Bill, 2007",Ordinance Replacement Bill,Health & Family Welfare,2007-05-21,295,14,9,Enacted,2007-08-04,75.0,0,6.3,Rajendra Chatterjee,CPIM,Rajasthan
+183,"Diplomatic Relations Bill, 2007",Ordinance Replacement Bill,External Affairs,2007-08-12,261,14,10,Enacted,2007-09-09,28.0,0,5.5,Ajay Banerjee,BJP,Madhya Pradesh
+188,"University Grants Bill, 2007",Ordinance Replacement Bill,Education,2007-08-12,352,14,10,Pending,,,0,0.2,Nirmala Sharma,SP,Uttar Pradesh
+189,"Data Protection Bill, 2007",Ordinary Bill,Electronics & IT,2007-08-12,363,14,10,Pending,,,0,0.4,Mayawati Iyer,RJD,Gujarat
+191,"MGNREGA Amendment Bill, 2007",Ordinary Bill,Rural Development,2007-08-16,64,14,10,Pending,,,0,0.9,Gopal Dubey,INC,Telangana
+185,"Treaties and Agreements Bill, 2007",Money Bill,External Affairs,2007-08-17,371,14,10,Enacted,2007-09-13,27.0,1,1.2,Ganesh Banerjee,RJD,Maharashtra
+190,"Municipal Governance Bill, 2007",Financial Bill,Urban Development,2007-08-25,95,14,10,Pending,,,1,1.3,Vijay Saxena,INC,West Bengal
+181,"Social Security Bill, 2007",Ordinary Bill,Labour & Employment,2007-08-26,363,14,10,Enacted,2007-09-25,30.0,0,8.0,Mayawati Iyer,RJD,Gujarat
+186,"Immigration Control Bill, 2007",Constitutional Amendment Bill,Home Affairs,2007-08-29,447,14,10,Enacted,2007-09-03,5.0,0,1.7,Anil Yadav,TDP,Gujarat
+182,"Railway Safety Bill, 2007",Ordinance Replacement Bill,Railways,2007-09-02,137,14,10,Enacted,2007-09-13,11.0,0,4.6,Savitri Deshmukh,INC,Rajasthan
+184,"Defence Modernization Bill, 2007",Constitutional Amendment Bill,Defence,2007-09-04,192,14,10,Enacted,2007-10-01,27.0,1,1.3,Raghav Kumar,BJP,West Bengal
+187,"Anti-Discrimination Bill, 2007",Ordinance Replacement Bill,Social Justice,2007-09-04,361,14,10,Enacted,2007-09-28,24.0,0,1.3,Amit Sharma,SP,Jharkhand
+195,"Real Estate Regulation Bill, 2007",Ordinance Replacement Bill,Urban Development,2007-11-16,346,14,11,Enacted,2007-12-08,22.0,0,6.2,Ramesh Iyer,SP,Kerala
+196,"Scheduled Castes Protection Bill, 2007",Ordinance Replacement Bill,Social Justice,2007-11-17,186,14,11,Enacted,2007-11-30,13.0,0,4.9,Pawan Pandey,BJP,Uttar Pradesh
+202,"Medical Education Bill, 2007",Money Bill,Health & Family Welfare,2007-11-20,139,14,11,Referred to Committee,,,1,2.4,Anandiben Gowda,INC,Uttar Pradesh
+194,"Information Technology Amendment Bill, 2007",Money Bill,Electronics & IT,2007-11-23,33,14,11,Enacted,2007-12-05,12.0,1,6.2,Jagdish Patil,INC,Assam
+197,"Power Distribution Reform Bill, 2007",Ordinance Replacement Bill,Power,2007-11-23,246,14,11,Enacted,2007-12-06,13.0,0,3.9,Manoj Ghosh,BJP,Andhra Pradesh
+193,"Special Economic Zones Bill, 2007",Ordinary Bill,Commerce & Industry,2007-11-24,377,14,11,Enacted,2007-12-03,9.0,0,3.7,Suresh Nair,RJD,Assam
+192,"Treaties and Agreements Bill, 2007",Ordinary Bill,External Affairs,2007-11-25,304,14,11,Enacted,2007-12-05,10.0,0,1.7,Navneet Naidu,CPIM,Arunachal Pradesh
+199,"Petroleum Regulation Bill, 2007",Ordinary Bill,Petroleum & Natural Gas,2007-11-26,473,14,11,Enacted,2007-12-12,16.0,0,4.0,Krishna Iyer,SAD,Bihar
+201,"Citizenship Amendment Bill, 2007",Constitutional Amendment Bill,Home Affairs,2007-11-27,406,14,11,Pending,,,1,0.7,Mukesh Dubey,DMK,Chhattisgarh
+203,"Railway Safety Bill, 2007",Ordinary Bill,Railways,2007-11-27,98,14,11,Pending,,,0,1.3,Sachin Menon,INC,Odisha
+204,"Municipal Governance Bill, 2007",Financial Bill,Urban Development,2007-11-28,181,14,11,Pending,,,0,0.8,Jaya Saxena,BJP,Karnataka
+200,"Occupational Safety Bill, 2007",Ordinance Replacement Bill,Labour & Employment,2007-11-29,215,14,11,Referred to Committee,,,1,3.3,Anil Choudhary,BJP,Assam
+198,"Climate Action Bill, 2007",Ordinary Bill,Environment,2007-11-30,117,14,11,Enacted,2007-12-13,13.0,0,4.6,Tejashwi Pillai,INC,Maharashtra
+214,"Insolvency Code Bill, 2008",Ordinary Bill,Finance,2008-02-25,288,14,12,Enacted,2008-04-09,44.0,0,3.2,Vijay Choudhary,CPIM,Bihar
+217,"Occupational Safety Bill, 2008",Financial Bill,Labour & Employment,2008-02-26,13,14,12,Enacted,2008-04-07,41.0,0,2.5,Deepak Bose,INC,Punjab
+222,"Industrial Relations Bill, 2008",Ordinary Bill,Labour & Employment,2008-02-29,262,14,12,Pending,,,1,1.2,Sandeep Dubey,BJP,Tamil Nadu
+216,"Farmers Welfare Bill, 2008",Ordinary Bill,Agriculture,2008-03-03,128,14,12,Enacted,2008-03-30,27.0,0,4.4,Suresh Patel,INC,Uttar Pradesh
+226,"Armed Forces Tribunal Bill, 2008",Ordinary Bill,Defence,2008-03-03,116,14,12,Pending,,,0,0.2,Kamal Sharma,INC,West Bengal
+207,"Maternity Benefit Bill, 2008",Ordinary Bill,Women & Child Development,2008-03-12,414,14,12,Enacted,2008-05-21,70.0,0,2.6,Dinesh Das,DMK,Karnataka
+210,"Rail Infrastructure Bill, 2008",Ordinary Bill,Railways,2008-03-12,467,14,12,Enacted,2008-04-25,44.0,0,6.4,Mohan Patel,TMC,Maharashtra
+220,"Land Reform Bill, 2008",Ordinary Bill,Agriculture,2008-03-12,168,14,12,Referred to Committee,,,1,1.2,Mukesh Menon,BJP,Assam
+223,"Securities Regulation Bill, 2008",Financial Bill,Finance,2008-03-12,84,14,12,Pending,,,0,0.3,Ajay Dutta,INC,Maharashtra
+212,"MGNREGA Amendment Bill, 2008",Ordinary Bill,Rural Development,2008-03-14,309,14,12,Enacted,2008-04-27,44.0,0,1.1,Nand Thakur,CPIM,Telangana
+219,"Anti-Discrimination Bill, 2008",Ordinary Bill,Social Justice,2008-03-16,142,14,12,Pending,,,0,0.3,Rajendra Chauhan,INC,Dadra & Nagar Haveli and Daman & Diu
+213,"Judicial Appointments Bill, 2008",Ordinary Bill,Law & Justice,2008-03-20,399,14,12,Enacted,2008-04-27,38.0,0,5.8,Satish Deshmukh,BSP,Uttar Pradesh
+211,"Data Protection Bill, 2008",Constitutional Amendment Bill,Electronics & IT,2008-03-27,161,14,12,Enacted,2008-05-31,65.0,0,4.7,Rajesh Shah,BJP,Sikkim
+206,"Land Reform Bill, 2008",Ordinary Bill,Agriculture,2008-04-04,317,14,12,Enacted,2008-04-27,23.0,0,3.0,Rajesh Shah,CPIM,Uttar Pradesh
+209,"Agricultural Marketing Bill, 2008",Money Bill,Agriculture,2008-04-05,296,14,12,Enacted,2008-06-07,63.0,0,6.4,Vinod Kumar,CPIM,Punjab
+221,"Space Program Bill, 2008",Ordinary Bill,Science & Technology,2008-04-05,166,14,12,Pending,,,0,0.1,Kamal Chauhan,BJP,Telangana
+224,"Information Technology Amendment Bill, 2008",Financial Bill,Electronics & IT,2008-04-10,280,14,12,Pending,,,0,1.2,Tejashwi Patel,BJP,Odisha
+225,"Financial Institutions Bill, 2008",Ordinary Bill,Finance,2008-04-15,82,14,12,Pending,,,0,0.2,Ajay Das,INC,Madhya Pradesh
+218,"Immigration Control Bill, 2008",Money Bill,Home Affairs,2008-04-18,76,14,12,Enacted,2008-05-01,13.0,0,3.3,Manoj Deshmukh,INC,West Bengal
+208,"Technical Education Bill, 2008",Money Bill,Education,2008-04-25,127,14,12,Enacted,2008-05-06,11.0,0,0.6,Manoj Dubey,INC,Tamil Nadu
+205,"Defence Modernization Bill, 2008",Ordinance Replacement Bill,Defence,2008-04-26,254,14,12,Enacted,2008-06-05,40.0,0,1.6,Lalu Deshmukh,BJP,Karnataka
+215,"Technical Education Bill, 2008",Ordinance Replacement Bill,Education,2008-04-27,422,14,12,Enacted,2008-06-09,43.0,0,5.0,Rahul Dubey,SHS,Bihar
+229,"Maternity Benefit Bill, 2008",Ordinary Bill,Women & Child Development,2008-07-24,360,14,13,Pending,,,1,0.9,Vijay Kumar,SP,Andhra Pradesh
+227,"Smart Cities Bill, 2008",Ordinary Bill,Urban Development,2008-08-02,71,14,13,Enacted,2008-08-08,6.0,0,7.6,Ramesh Verma,INC,Kerala
+228,"Panchayat Empowerment Bill, 2008",Ordinary Bill,Rural Development,2008-08-02,13,14,13,Pending,,,0,0.8,Deepak Bose,INC,Punjab
+235,"Agricultural Marketing Bill, 2008",Ordinary Bill,Agriculture,2008-12-10,453,14,14,Enacted,2008-12-23,13.0,0,5.2,Sunil Nair,JDU,Delhi
+234,"Cantonment Management Bill, 2008",Ordinance Replacement Bill,Defence,2008-12-13,153,14,14,Enacted,2008-12-19,6.0,0,6.2,Naresh Choudhary,BJP,Uttar Pradesh
+236,"Arbitration Amendment Bill, 2008",Ordinary Bill,Law & Justice,2008-12-14,106,14,14,Lapsed,,,0,1.7,Vivek Menon,INC,Bihar
+231,"Renewable Energy Bill, 2008",Ordinary Bill,Power,2008-12-15,387,14,14,Enacted,2008-12-26,11.0,0,3.4,Gopal Banerjee,BSP,Tamil Nadu
+232,"Renewable Energy Bill, 2008",Ordinary Bill,Power,2008-12-15,232,14,14,Enacted,2008-12-22,7.0,0,3.4,Satish Thakur,BJP,Kerala
+237,"Municipal Governance Bill, 2008",Ordinary Bill,Urban Development,2008-12-15,246,14,14,Pending,,,0,1.2,Manoj Ghosh,BJP,Andhra Pradesh
+230,"International Cooperation Bill, 2008",Ordinance Replacement Bill,External Affairs,2008-12-18,4,14,14,Enacted,2008-12-23,5.0,0,3.5,Tejashwi Jha,INC,Bihar
+233,"Police Reform Bill, 2008",Money Bill,Home Affairs,2008-12-18,199,14,14,Enacted,2008-12-27,9.0,0,2.0,Ravi Pillai,BJP,Haryana
+239,"Anti-Terrorism Measures Bill, 2009",Ordinary Bill,Home Affairs,2009-02-12,196,14,15,Enacted,2009-02-19,7.0,0,7.5,Kishore Naidu,BJP,Andhra Pradesh
+241,"Forest Conservation Bill, 2009",Ordinary Bill,Environment,2009-02-12,155,14,15,Enacted,2009-02-19,7.0,0,6.3,Mayawati Patil,BJP,Jharkhand
+243,"Police Reform Bill, 2009",Ordinary Bill,Home Affairs,2009-02-13,297,14,15,Lapsed,,,0,0.6,Gopal Kumar,CPIM,Maharashtra
+238,"Biotechnology Regulation Bill, 2009",Ordinary Bill,Science & Technology,2009-02-15,437,14,15,Enacted,2009-02-19,4.0,0,5.1,Chirag Nair,BJD,Maharashtra
+242,"Technical Education Bill, 2009",Ordinary Bill,Education,2009-02-15,350,14,15,Enacted,2009-02-19,4.0,0,7.4,Deepak Choudhary,SP,West Bengal
+240,"Petroleum Regulation Bill, 2009",Ordinary Bill,Petroleum & Natural Gas,2009-02-17,380,14,15,Enacted,2009-02-23,6.0,0,5.3,Deepak Yadav,RJD,Uttar Pradesh
+244,"Space Program Bill, 2009",Ordinary Bill,Science & Technology,2009-02-21,348,14,15,Pending,,,1,0.3,Naveen Iyer,SP,Uttar Pradesh
+263,"Child Rights Bill, 2009",Money Bill,Women & Child Development,2009-06-01,647,15,16,Enacted,2009-07-12,41.0,0,3.1,Chirag Das,INC,Maharashtra
+249,"Information Technology Amendment Bill, 2009",Ordinary Bill,Electronics & IT,2009-06-06,575,15,16,Enacted,2009-07-26,50.0,0,3.9,Nand Naidu,INC,Andhra Pradesh
+269,"Scheduled Castes Protection Bill, 2009",Money Bill,Social Justice,2009-06-07,891,15,16,Lapsed,,,0,0.4,Baldev Srivastava,JDU,Maharashtra
+262,"National Security Bill, 2009",Ordinary Bill,Home Affairs,2009-06-12,552,15,16,Enacted,2009-06-24,12.0,0,1.0,Ganesh Kumar,INC,Gujarat
+268,"Armed Forces Tribunal Bill, 2009",Ordinary Bill,Defence,2009-06-22,889,15,16,Pending,,,0,0.1,Rahul Joshi,JDU,Madhya Pradesh
+272,"National Health Mission Bill, 2009",Ordinary Bill,Health & Family Welfare,2009-06-22,738,15,16,Pending,,,1,1.5,Hari Chauhan,BJP,Bihar
+252,"Municipal Governance Bill, 2009",Ordinary Bill,Urban Development,2009-06-24,562,15,16,Enacted,2009-08-21,58.0,0,1.1,Pappu Dubey,INC,Maharashtra
+255,"Land Reform Bill, 2009",Ordinary Bill,Agriculture,2009-06-27,758,15,16,Enacted,2009-07-14,17.0,0,7.9,Pawan Yadav,BJP,Uttar Pradesh
+245,"Labour Code Bill, 2009",Ordinary Bill,Labour & Employment,2009-06-28,787,15,16,Enacted,2009-08-29,62.0,0,3.6,Jagdish Deshmukh,BJP,Maharashtra
+253,"Railway Budget Integration Bill, 2009",Money Bill,Railways,2009-06-29,962,15,16,Enacted,2009-07-23,24.0,0,7.2,Krishna Joshi,BJD,Uttar Pradesh
+264,"Maternity Benefit Bill, 2009",Money Bill,Women & Child Development,2009-07-01,747,15,16,Enacted,2009-07-09,8.0,0,5.6,Tejashwi Kumar,BJP,Rajasthan
+270,"Anti-Terrorism Measures Bill, 2009",Ordinary Bill,Home Affairs,2009-07-03,766,15,16,Pending,,,0,0.9,Mahesh Chauhan,BJP,Maharashtra
+250,"Pollution Control Bill, 2009",Financial Bill,Environment,2009-07-05,700,15,16,Enacted,2009-07-26,21.0,0,2.9,Lalu Verma,BJP,Uttar Pradesh
+261,"Social Security Bill, 2009",Constitutional Amendment Bill,Labour & Employment,2009-07-05,500,15,16,Enacted,2009-07-20,15.0,0,7.6,Rajesh Rao,INC,Karnataka
+266,"Armed Forces Tribunal Bill, 2009",Money Bill,Defence,2009-07-10,505,15,16,Enacted,2009-08-26,47.0,0,7.6,Naresh Mishra,INC,Bihar
+265,"Railway Budget Integration Bill, 2009",Ordinary Bill,Railways,2009-07-15,767,15,16,Enacted,2009-09-16,63.0,0,7.0,Ramesh Yadav,BJP,Andhra Pradesh
+271,"Banking Regulation Bill, 2009",Money Bill,Finance,2009-07-15,929,15,16,Referred to Committee,,,1,2.4,Savitri Reddy,CPIM,Punjab
+257,"Railway Budget Integration Bill, 2009",Ordinary Bill,Railways,2009-07-17,828,15,16,Enacted,2009-09-05,50.0,0,4.6,Suresh Gowda,SP,Uttar Pradesh
+258,"Industrial Relations Bill, 2009",Money Bill,Labour & Employment,2009-07-18,607,15,16,Enacted,2009-09-11,55.0,0,5.7,Tejashwi Rathore,INC,Tamil Nadu
+267,"Labour Code Bill, 2009",Ordinance Replacement Bill,Labour & Employment,2009-07-19,862,15,16,Pending,,,1,0.9,Raghav Nair,TMC,Odisha
+246,"Securities Regulation Bill, 2009",Ordinary Bill,Finance,2009-07-20,595,15,16,Enacted,2009-08-27,38.0,0,5.8,Rahul Gowda,INC,Tamil Nadu
+254,"Technical Education Bill, 2009",Ordinary Bill,Education,2009-07-24,992,15,16,Enacted,2009-08-16,23.0,0,6.9,Akhilesh Banerjee,IND,Telangana
+248,"Budget Finance Bill, 2009",Money Bill,Finance,2009-07-25,897,15,16,Enacted,2009-09-21,58.0,0,4.7,Ravi Nair,DMK,Punjab
+259,"Scheduled Castes Protection Bill, 2009",Constitutional Amendment Bill,Social Justice,2009-07-28,988,15,16,Enacted,2009-08-24,27.0,0,5.9,Vijay Sharma,SAD,Andhra Pradesh
+260,"MGNREGA Amendment Bill, 2009",Ordinary Bill,Rural Development,2009-07-29,878,15,16,Enacted,2009-08-10,12.0,0,5.7,Manoj Pandey,JDU,Bihar
+256,"Cantonment Management Bill, 2009",Ordinary Bill,Defence,2009-07-30,895,15,16,Enacted,2009-08-23,24.0,0,6.0,Akhilesh Hegde,JDU,Chhattisgarh
+247,"Judicial Appointments Bill, 2009",Money Bill,Law & Justice,2009-08-01,492,15,16,Enacted,2009-08-28,27.0,0,2.3,Prakash Patel,INC,Uttar Pradesh
+251,"Mental Healthcare Bill, 2009",Ordinary Bill,Health & Family Welfare,2009-08-02,836,15,16,Enacted,2009-09-18,47.0,0,6.3,Tejashwi Iyer,SP,Uttar Pradesh
+288,"Protection of Women Bill, 2009",Financial Bill,Women & Child Development,2009-11-20,968,15,17,Pending,,,0,0.1,Naresh Pandey,AIADMK,Tamil Nadu
+278,"Biotechnology Regulation Bill, 2009",Ordinary Bill,Science & Technology,2009-11-21,675,15,17,Enacted,2009-11-26,5.0,0,2.5,Rahul Verma,INC,Andhra Pradesh
+275,"Cybersecurity Bill, 2009",Constitutional Amendment Bill,Electronics & IT,2009-11-22,993,15,17,Enacted,2009-11-28,6.0,0,1.7,Pradeep Sharma,IND,Telangana
+283,"Financial Institutions Bill, 2009",Constitutional Amendment Bill,Finance,2009-11-22,496,15,17,Enacted,2009-12-11,19.0,0,5.5,Krishna Nair,INC,Rajasthan
+285,"Real Estate Regulation Bill, 2009",Ordinary Bill,Urban Development,2009-11-22,528,15,17,Pending,,,0,1.0,Sachin Mehta,INC,Madhya Pradesh
+286,"University Grants Bill, 2009",Ordinance Replacement Bill,Education,2009-11-23,997,15,17,Referred to Committee,,,1,2.5,Amit Thakur,IND,Rajasthan
+274,"Labour Code Bill, 2009",Ordinary Bill,Labour & Employment,2009-11-26,744,15,17,Enacted,2009-12-09,13.0,0,7.0,Priyanka Gupta,BJP,Andhra Pradesh
+279,"Real Estate Regulation Bill, 2009",Ordinary Bill,Urban Development,2009-11-26,504,15,17,Enacted,2009-12-28,32.0,0,7.5,Satish Dutta,INC,Maharashtra
+284,"Competition Law Bill, 2009",Ordinary Bill,Commerce & Industry,2009-11-26,831,15,17,Enacted,2009-12-26,30.0,0,4.1,Naveen Banerjee,SP,West Bengal
+282,"Income Tax Amendment Bill, 2009",Ordinary Bill,Finance,2009-11-28,682,15,17,Enacted,2009-12-05,7.0,0,6.1,Kamal Iyer,INC,Uttar Pradesh
+276,"Power Distribution Reform Bill, 2009",Ordinary Bill,Power,2009-12-04,854,15,17,Enacted,2009-12-18,14.0,0,6.5,Anandiben Gowda,BSP,West Bengal
+277,"Rural Housing Bill, 2009",Ordinary Bill,Rural Development,2009-12-06,715,15,17,Enacted,2009-12-12,6.0,1,3.6,Naveen Gowda,BJP,Bihar
+287,"International Cooperation Bill, 2009",Ordinary Bill,External Affairs,2009-12-09,626,15,17,Pending,,,0,0.6,Rajesh Srivastava,INC,Tamil Nadu
+280,"National Health Mission Bill, 2009",Money Bill,Health & Family Welfare,2009-12-10,683,15,17,Enacted,2009-12-19,9.0,0,3.8,Baldev Reddy,INC,Madhya Pradesh
+273,"Smart Cities Bill, 2009",Ordinary Bill,Urban Development,2009-12-13,887,15,17,Enacted,2010-01-08,26.0,0,6.6,Pappu Pandey,JDU,Assam
+290,"Panchayat Empowerment Bill, 2009",Money Bill,Rural Development,2009-12-13,530,15,17,Pending,,,0,0.8,Deepak Das,INC,Andhra Pradesh
+281,"Space Program Bill, 2009",Ordinary Bill,Science & Technology,2009-12-14,778,15,17,Enacted,2010-01-07,24.0,0,1.9,Deepak Chatterjee,BJP,Uttar Pradesh
+289,"Climate Action Bill, 2009",Ordinary Bill,Environment,2009-12-15,896,15,17,Pending,,,0,0.3,Prakash Chatterjee,JDU,Uttar Pradesh
+318,"Diplomatic Relations Bill, 2010",Financial Bill,External Affairs,2010-02-24,862,15,18,Pending,,,0,0.6,Raghav Nair,TMC,Odisha
+305,"National Health Mission Bill, 2010",Ordinary Bill,Health & Family Welfare,2010-02-28,772,15,18,Enacted,2010-03-08,8.0,0,6.9,Pradeep Thakur,BJP,Jammu & Kashmir
+291,"Maternity Benefit Bill, 2010",Ordinary Bill,Women & Child Development,2010-03-02,566,15,18,Enacted,2010-05-15,74.0,0,1.1,Baldev Ghosh,INC,Bihar
+295,"Rail Infrastructure Bill, 2010",Ordinary Bill,Railways,2010-03-02,939,15,18,Enacted,2010-04-06,35.0,0,5.2,Vinod Ghosh,NCP,Tamil Nadu
+306,"Space Program Bill, 2010",Ordinary Bill,Science & Technology,2010-03-06,782,15,18,Enacted,2010-05-02,57.0,0,2.0,Chirag Kumar,BJP,Jharkhand
+304,"Maternity Benefit Bill, 2010",Ordinance Replacement Bill,Women & Child Development,2010-03-07,563,15,18,Enacted,2010-05-09,63.0,0,3.8,Ajay Saxena,INC,Bihar
+294,"Energy Security Bill, 2010",Money Bill,Petroleum & Natural Gas,2010-03-11,991,15,18,Enacted,2010-05-13,63.0,0,3.0,Pradeep Naidu,JMM,West Bengal
+313,"Maternity Benefit Bill, 2010",Ordinary Bill,Women & Child Development,2010-03-13,503,15,18,Enacted,2010-05-04,52.0,0,6.9,Kamal Swamy,INC,Karnataka
+321,"Budget Finance Bill, 2010",Ordinary Bill,Finance,2010-03-14,532,15,18,Lapsed,,,1,1.5,Dharmendra Singh,INC,Maharashtra
+311,"Data Protection Bill, 2010",Ordinary Bill,Electronics & IT,2010-03-15,493,15,18,Enacted,2010-04-09,25.0,0,7.4,Akhilesh Mehta,INC,Maharashtra
+319,"Rights of Persons with Disabilities Bill, 2010",Ordinary Bill,Social Justice,2010-03-26,572,15,18,Pending,,,0,1.4,Mukesh Swamy,INC,Madhya Pradesh
+301,"Cybersecurity Bill, 2010",Ordinary Bill,Electronics & IT,2010-03-28,802,15,18,Enacted,2010-05-28,61.0,0,4.5,Deepak Choudhary,BJP,Bihar
+310,"International Cooperation Bill, 2010",Financial Bill,External Affairs,2010-03-28,700,15,18,Enacted,2010-06-01,65.0,0,1.4,Lalu Verma,BJP,Uttar Pradesh
+325,"Treaties and Agreements Bill, 2010",Financial Bill,External Affairs,2010-03-28,728,15,18,Referred to Committee,,,1,1.4,Vinod Swamy,BJP,Bihar
+292,"Banking Regulation Bill, 2010",Ordinary Bill,Finance,2010-03-29,666,15,18,Enacted,2010-05-30,62.0,0,5.4,Satish Gowda,INC,Gujarat
+303,"Legal Aid Bill, 2010",Ordinary Bill,Law & Justice,2010-03-29,518,15,18,Enacted,2010-06-05,68.0,0,4.8,Ajay Gupta,INC,Tamil Nadu
+307,"Goods and Services Tax Bill, 2010",Ordinary Bill,Finance,2010-03-29,808,15,18,Enacted,2010-05-07,39.0,0,3.7,Ashok Singh,BJP,Assam
+298,"Crop Insurance Bill, 2010",Constitutional Amendment Bill,Agriculture,2010-03-31,769,15,18,Enacted,2010-04-27,27.0,0,5.7,Nitin Ghosh,BJP,Rajasthan
+322,"Panchayat Empowerment Bill, 2010",Ordinary Bill,Rural Development,2010-03-31,587,15,18,Lapsed,,,0,1.0,Sandeep Tiwari,INC,West Bengal
+296,"Competition Law Bill, 2010",Ordinary Bill,Commerce & Industry,2010-04-04,648,15,18,Enacted,2010-05-07,33.0,0,4.7,Deepak Chauhan,INC,Jharkhand
+300,"Competition Law Bill, 2010",Ordinary Bill,Commerce & Industry,2010-04-06,683,15,18,Enacted,2010-05-02,26.0,0,7.2,Baldev Reddy,INC,Madhya Pradesh
+308,"Power Distribution Reform Bill, 2010",Financial Bill,Power,2010-04-08,654,15,18,Enacted,2010-05-11,33.0,0,1.6,Ajay Hegde,INC,Maharashtra
+302,"Diplomatic Relations Bill, 2010",Ordinary Bill,External Affairs,2010-04-11,588,15,18,Enacted,2010-06-23,73.0,1,7.9,Lalu Srivastava,INC,Karnataka
+316,"International Cooperation Bill, 2010",Constitutional Amendment Bill,External Affairs,2010-04-11,632,15,18,Pending,,,0,0.4,Kamal Swamy,INC,Haryana
+317,"Digital India Bill, 2010",Ordinance Replacement Bill,Electronics & IT,2010-04-11,616,15,18,Pending,,,0,0.1,Chirag Thakur,INC,Delhi
+309,"Data Protection Bill, 2010",Constitutional Amendment Bill,Electronics & IT,2010-04-12,574,15,18,Enacted,2010-05-11,29.0,1,4.6,Pappu Hegde,INC,Uttar Pradesh
+312,"Digital India Bill, 2010",Ordinary Bill,Electronics & IT,2010-04-12,533,15,18,Enacted,2010-06-11,60.0,0,2.1,Manoj Dutta,INC,Manipur
+315,"Police Reform Bill, 2010",Ordinary Bill,Home Affairs,2010-04-12,852,15,18,Enacted,2010-06-10,59.0,0,5.0,Kishore Sharma,BSP,Uttar Pradesh
+297,"Agricultural Marketing Bill, 2010",Ordinary Bill,Agriculture,2010-04-15,829,15,18,Enacted,2010-05-23,38.0,0,2.5,Rajendra Rao,SP,Madhya Pradesh
+324,"Drug Regulation Bill, 2010",Ordinary Bill,Health & Family Welfare,2010-04-17,856,15,18,Pending,,,0,1.2,Kirron Saxena,BSP,Rajasthan
+299,"Space Program Bill, 2010",Ordinary Bill,Science & Technology,2010-04-22,940,15,18,Enacted,2010-06-30,69.0,0,1.8,Nand Gupta,SHS,Assam
+293,"Intellectual Property Bill, 2010",Ordinance Replacement Bill,Commerce & Industry,2010-04-23,921,15,18,Enacted,2010-06-30,68.0,0,4.2,Ashok Banerjee,CPIM,Madhya Pradesh
+314,"Space Program Bill, 2010",Ordinary Bill,Science & Technology,2010-04-25,656,15,18,Enacted,2010-06-22,58.0,0,6.4,Ashok Hegde,INC,Uttar Pradesh
+320,"Medical Education Bill, 2010",Ordinance Replacement Bill,Health & Family Welfare,2010-04-29,678,15,18,Pending,,,0,1.3,Rajesh Jha,INC,Kerala
+323,"Cybersecurity Bill, 2010",Ordinary Bill,Electronics & IT,2010-04-29,785,15,18,Lapsed,,,0,1.8,Ashok Menon,BJP,Bihar
+327,"Drug Regulation Bill, 2010",Ordinary Bill,Health & Family Welfare,2010-07-27,561,15,19,Enacted,2010-08-31,35.0,1,4.3,Rajesh Nair,INC,Uttar Pradesh
+337,"Scheduled Castes Protection Bill, 2010",Ordinary Bill,Social Justice,2010-07-29,543,15,19,Referred to Committee,,,1,2.9,Ramesh Tiwari,INC,Bihar
+328,"National Health Mission Bill, 2010",Ordinary Bill,Health & Family Welfare,2010-08-03,785,15,19,Enacted,2010-08-21,18.0,0,7.0,Ashok Menon,BJP,Bihar
+330,"Goods and Services Tax Bill, 2010",Ordinance Replacement Bill,Finance,2010-08-03,742,15,19,Enacted,2010-08-06,3.0,0,2.7,Rajendra Nair,BJP,Madhya Pradesh
+335,"Right to Education Amendment Bill, 2010",Ordinance Replacement Bill,Education,2010-08-03,953,15,19,Enacted,2010-08-25,22.0,0,3.5,Manoj Nair,BJD,Bihar
+326,"Space Program Bill, 2010",Financial Bill,Science & Technology,2010-08-04,929,15,19,Enacted,2010-08-18,14.0,1,2.3,Savitri Reddy,CPIM,Punjab
+340,"National Health Mission Bill, 2010",Ordinance Replacement Bill,Health & Family Welfare,2010-08-04,814,15,19,Pending,,,0,0.2,Ajay Dutta,SP,Bihar
+329,"Legal Aid Bill, 2010",Ordinary Bill,Law & Justice,2010-08-06,802,15,19,Enacted,2010-08-16,10.0,0,5.9,Deepak Choudhary,BJP,Bihar
+334,"Social Security Bill, 2010",Ordinary Bill,Labour & Employment,2010-08-15,714,15,19,Enacted,2010-09-18,34.0,1,2.0,Mahesh Mukherjee,BJP,Haryana
+333,"Income Tax Amendment Bill, 2010",Ordinary Bill,Finance,2010-08-18,687,15,19,Enacted,2010-09-09,22.0,0,1.4,Sonia Pillai,INC,Karnataka
+336,"Cybersecurity Bill, 2010",Ordinary Bill,Electronics & IT,2010-08-20,596,15,19,Enacted,2010-09-21,32.0,0,5.8,Anil Srivastava,INC,Karnataka
+341,"Panchayat Empowerment Bill, 2010",Ordinary Bill,Rural Development,2010-08-20,680,15,19,Pending,,,0,0.6,Vijay Dutta,INC,West Bengal
+332,"Social Security Bill, 2010",Ordinary Bill,Labour & Employment,2010-08-21,904,15,19,Enacted,2010-09-03,13.0,0,4.3,Ajay Deshmukh,DMK,Maharashtra
+331,"Occupational Safety Bill, 2010",Ordinance Replacement Bill,Labour & Employment,2010-08-24,859,15,19,Enacted,2010-09-29,36.0,0,3.2,Naveen Reddy,TMC,Maharashtra
+338,"Intellectual Property Bill, 2010",Ordinary Bill,Commerce & Industry,2010-08-24,642,15,19,Pending,,,1,1.3,Satish Swamy,INC,Gujarat
+339,"Climate Action Bill, 2010",Ordinary Bill,Environment,2010-08-25,751,15,19,Lapsed,,,0,0.8,Manoj Naidu,BJP,Tamil Nadu
+342,"Budget Finance Bill, 2010",Ordinary Bill,Finance,2010-11-12,755,15,20,Enacted,2010-12-13,31.0,0,6.2,Amit Patel,BJP,Uttar Pradesh
+347,"Farmers Welfare Bill, 2010",Ordinance Replacement Bill,Agriculture,2010-11-14,731,15,20,Pending,,,1,0.8,Dinesh Sharma,BJP,Uttar Pradesh
+346,"University Grants Bill, 2010",Ordinary Bill,Education,2010-11-15,622,15,20,Pending,,,0,0.3,Jaya Mehta,INC,Bihar
+345,"International Cooperation Bill, 2010",Ordinary Bill,External Affairs,2010-11-21,980,15,20,Enacted,2010-12-08,17.0,0,0.8,Nirmala Pandey,TDP,Lakshadweep
+344,"Social Security Bill, 2010",Money Bill,Labour & Employment,2010-11-23,592,15,20,Enacted,2010-12-13,20.0,0,1.6,Vasundhara Mukherjee,INC,Jharkhand
+349,"Real Estate Regulation Bill, 2010",Money Bill,Urban Development,2010-11-26,761,15,20,Pending,,,0,0.6,Nand Dutta,BJP,West Bengal
+348,"Mental Healthcare Bill, 2010",Ordinary Bill,Health & Family Welfare,2010-11-30,927,15,20,Pending,,,0,1.0,Vijay Gupta,CPIM,Maharashtra
+343,"Securities Regulation Bill, 2010",Financial Bill,Finance,2010-12-02,914,15,20,Enacted,2010-12-09,7.0,0,8.0,Vijay Swamy,DMK,Maharashtra
+355,"Diplomatic Relations Bill, 2011",Ordinance Replacement Bill,External Affairs,2011-02-28,704,15,21,Enacted,2011-04-27,58.0,0,3.5,Pradeep Thakur,BJP,Haryana
+367,"University Grants Bill, 2011",Ordinary Bill,Education,2011-02-28,556,15,21,Enacted,2011-03-18,18.0,0,1.6,Vivek Banerjee,INC,Odisha
+354,"Maternity Benefit Bill, 2011",Ordinary Bill,Women & Child Development,2011-03-03,967,15,21,Enacted,2011-04-06,34.0,0,1.7,Rahul Bose,AIADMK,Uttar Pradesh
+358,"Drug Regulation Bill, 2011",Money Bill,Health & Family Welfare,2011-03-03,496,15,21,Enacted,2011-03-18,15.0,0,1.1,Krishna Nair,INC,Rajasthan
+361,"Intellectual Property Bill, 2011",Ordinary Bill,Commerce & Industry,2011-03-03,590,15,21,Enacted,2011-03-11,8.0,0,5.1,Satish Swamy,INC,Bihar
+359,"Right to Education Amendment Bill, 2011",Ordinary Bill,Education,2011-03-04,582,15,21,Enacted,2011-03-26,22.0,1,7.9,Rajesh Ghosh,INC,Uttar Pradesh
+353,"Cybersecurity Bill, 2011",Ordinance Replacement Bill,Electronics & IT,2011-03-05,696,15,21,Enacted,2011-05-16,72.0,0,4.3,Vivek Thakur,INC,Punjab
+370,"Banking Regulation Bill, 2011",Ordinary Bill,Finance,2011-03-17,903,15,21,Referred to Committee,,,1,3.5,Sanjay Srivastava,DMK,Gujarat
+377,"Rural Housing Bill, 2011",Money Bill,Rural Development,2011-03-18,860,15,21,Pending,,,0,1.2,Ravi Das,TMC,Maharashtra
+364,"National Health Mission Bill, 2011",Ordinary Bill,Health & Family Welfare,2011-03-21,832,15,21,Enacted,2011-04-29,39.0,0,0.7,Pradeep Sharma,SP,Madhya Pradesh
+357,"Industrial Relations Bill, 2011",Ordinary Bill,Labour & Employment,2011-03-23,664,15,21,Enacted,2011-05-01,39.0,0,2.3,Naveen Shah,INC,Punjab
+366,"Occupational Safety Bill, 2011",Constitutional Amendment Bill,Labour & Employment,2011-03-23,728,15,21,Enacted,2011-05-04,42.0,0,5.5,Vinod Swamy,BJP,Bihar
+350,"Technical Education Bill, 2011",Constitutional Amendment Bill,Education,2011-03-24,631,15,21,Enacted,2011-04-24,31.0,0,6.6,Maneka Singh,INC,Rajasthan
+363,"MGNREGA Amendment Bill, 2011",Constitutional Amendment Bill,Rural Development,2011-03-29,625,15,21,Enacted,2011-04-18,20.0,0,1.0,Ashok Iyer,INC,Chhattisgarh
+368,"National Education Policy Bill, 2011",Ordinary Bill,Education,2011-04-04,714,15,21,Enacted,2011-05-17,43.0,0,4.8,Mahesh Mukherjee,BJP,Haryana
+376,"MGNREGA Amendment Bill, 2011",Ordinary Bill,Rural Development,2011-04-04,692,15,21,Pending,,,0,1.1,Prakash Banerjee,INC,West Bengal
+375,"Immigration Control Bill, 2011",Ordinary Bill,Home Affairs,2011-04-05,914,15,21,Pending,,,0,0.1,Vijay Swamy,DMK,Maharashtra
+365,"Mental Healthcare Bill, 2011",Constitutional Amendment Bill,Health & Family Welfare,2011-04-07,909,15,21,Enacted,2011-06-14,68.0,0,2.8,Nand Menon,DMK,Goa
+360,"Income Tax Amendment Bill, 2011",Ordinary Bill,Finance,2011-04-08,576,15,21,Enacted,2011-05-26,48.0,1,5.5,Ganesh Yadav,INC,Maharashtra
+356,"Smart Cities Bill, 2011",Ordinary Bill,Urban Development,2011-04-09,743,15,21,Enacted,2011-04-27,18.0,0,2.8,Dinesh Banerjee,BJP,Nagaland
+351,"Rail Infrastructure Bill, 2011",Ordinary Bill,Railways,2011-04-13,933,15,21,Enacted,2011-04-22,9.0,0,7.6,Chirag Iyer,NCP,Jharkhand
+373,"Citizenship Amendment Bill, 2011",Ordinance Replacement Bill,Home Affairs,2011-04-15,513,15,21,Lapsed,,,0,1.8,Rajendra Choudhary,INC,Dadra & Nagar Haveli and Daman & Diu
+379,"Diplomatic Relations Bill, 2011",Constitutional Amendment Bill,External Affairs,2011-04-15,653,15,21,Pending,,,0,1.0,Bhagwat Verma,INC,Andhra Pradesh
+372,"Technical Education Bill, 2011",Financial Bill,Education,2011-04-16,586,15,21,Pending,,,0,1.2,Lalu Dutta,INC,Jharkhand
+378,"Energy Security Bill, 2011",Ordinary Bill,Petroleum & Natural Gas,2011-04-20,813,15,21,Lapsed,,,0,0.8,Supriya Banerjee,BJP,Rajasthan
+362,"Mental Healthcare Bill, 2011",Constitutional Amendment Bill,Health & Family Welfare,2011-04-24,920,15,21,Enacted,2011-05-10,16.0,0,2.5,Ashok Tiwari,CPIM,Chhattisgarh
+371,"Legal Aid Bill, 2011",Ordinary Bill,Law & Justice,2011-04-25,722,15,21,Pending,,,0,1.2,Savitri Dutta,BJP,Gujarat
+374,"University Grants Bill, 2011",Ordinary Bill,Education,2011-04-25,886,15,21,Pending,,,0,1.1,Vijay Saxena,JDU,Arunachal Pradesh
+369,"Protection of Women Bill, 2011",Ordinance Replacement Bill,Women & Child Development,2011-05-02,734,15,21,Enacted,2011-06-12,41.0,0,7.5,Nand Rao,BJP,Bihar
+352,"Judicial Appointments Bill, 2011",Constitutional Amendment Bill,Law & Justice,2011-05-03,981,15,21,Enacted,2011-06-03,31.0,0,6.8,Anil Menon,TDP,West Bengal
+382,"Cybersecurity Bill, 2011",Ordinary Bill,Electronics & IT,2011-08-04,908,15,22,Enacted,2011-08-11,7.0,0,6.5,Baldev Menon,DMK,Uttar Pradesh
+388,"Biotechnology Regulation Bill, 2011",Ordinary Bill,Science & Technology,2011-08-05,971,15,22,Lapsed,,,0,0.5,Pappu Mehta,AIADMK,Karnataka
+385,"Farmers Welfare Bill, 2011",Money Bill,Agriculture,2011-08-06,502,15,22,Enacted,2011-08-30,24.0,0,5.4,Krishna Shah,INC,Gujarat
+390,"Rural Housing Bill, 2011",Ordinary Bill,Rural Development,2011-08-08,539,15,22,Pending,,,0,1.2,Sunil Bose,INC,Meghalaya
+387,"Mental Healthcare Bill, 2011",Ordinary Bill,Health & Family Welfare,2011-08-11,650,15,22,Enacted,2011-09-06,26.0,0,1.2,Deepak Pillai,INC,Rajasthan
+391,"Wildlife Protection Bill, 2011",Ordinary Bill,Environment,2011-08-13,903,15,22,Pending,,,0,0.1,Sanjay Srivastava,DMK,Gujarat
+384,"Space Program Bill, 2011",Financial Bill,Science & Technology,2011-08-16,771,15,22,Enacted,2011-09-12,27.0,0,4.7,Vijay Dubey,BJP,Gujarat
+386,"Defence Modernization Bill, 2011",Ordinance Replacement Bill,Defence,2011-08-17,704,15,22,Enacted,2011-08-30,13.0,0,5.4,Pradeep Thakur,BJP,Haryana
+389,"Citizenship Amendment Bill, 2011",Ordinary Bill,Home Affairs,2011-08-18,554,15,22,Referred to Committee,,,1,2.4,Mukesh Naidu,INC,Rajasthan
+380,"Petroleum Regulation Bill, 2011",Ordinary Bill,Petroleum & Natural Gas,2011-08-20,788,15,22,Enacted,2011-08-25,5.0,0,6.6,Vivek Verma,BJP,Haryana
+383,"Space Program Bill, 2011",Ordinary Bill,Science & Technology,2011-08-20,765,15,22,Enacted,2011-08-26,6.0,0,4.2,Prakash Ghosh,BJP,Uttar Pradesh
+392,"Treaties and Agreements Bill, 2011",Ordinary Bill,External Affairs,2011-08-22,965,15,22,Pending,,,0,0.8,Vivek Rathore,AIADMK,Kerala
+393,"Forest Conservation Bill, 2011",Ordinary Bill,Environment,2011-08-25,698,15,22,Pending,,,0,1.2,Hari Deshmukh,BJP,Rajasthan
+381,"Legal Aid Bill, 2011",Ordinary Bill,Law & Justice,2011-09-03,722,15,22,Enacted,2011-09-20,17.0,0,0.8,Savitri Dutta,BJP,Gujarat
+397,"Railway Budget Integration Bill, 2011",Financial Bill,Railways,2011-11-22,923,15,23,Enacted,2011-12-15,23.0,1,7.0,Baldev Joshi,CPIM,Andhra Pradesh
+408,"National Education Policy Bill, 2011",Ordinary Bill,Education,2011-11-22,676,15,23,Lapsed,,,0,1.1,Raghav Tiwari,INC,Chhattisgarh
+411,"MGNREGA Amendment Bill, 2011",Ordinance Replacement Bill,Rural Development,2011-11-22,923,15,23,Pending,,,0,0.9,Baldev Joshi,CPIM,Andhra Pradesh
+399,"Railway Safety Bill, 2011",Money Bill,Railways,2011-11-24,709,15,23,Enacted,2011-12-17,23.0,0,2.3,Krishna Dutta,BJP,Karnataka
+400,"Foreign Trade Bill, 2011",Ordinance Replacement Bill,Commerce & Industry,2011-11-25,848,15,23,Enacted,2011-12-17,22.0,0,5.5,Uma Saxena,BSP,Delhi
+412,"Land Reform Bill, 2011",Ordinary Bill,Agriculture,2011-11-25,641,15,23,Pending,,,0,0.6,Hari Pillai,INC,Madhya Pradesh
+398,"Cantonment Management Bill, 2011",Ordinary Bill,Defence,2011-11-29,774,15,23,Enacted,2011-12-10,11.0,0,4.1,Sanjay Menon,BJP,Uttar Pradesh
+403,"Railway Safety Bill, 2011",Financial Bill,Railways,2011-11-30,677,15,23,Enacted,2012-01-05,36.0,0,5.0,Mulayam Rao,INC,Odisha
+409,"Labour Code Bill, 2011",Ordinary Bill,Labour & Employment,2011-12-07,783,15,23,Lapsed,,,0,0.5,Dinesh Sharma,BJP,West Bengal
+401,"Legal Aid Bill, 2011",Ordinance Replacement Bill,Law & Justice,2011-12-09,991,15,23,Enacted,2012-01-02,24.0,0,6.9,Pradeep Naidu,JMM,West Bengal
+405,"Petroleum Regulation Bill, 2011",Ordinary Bill,Petroleum & Natural Gas,2011-12-09,769,15,23,Enacted,2011-12-31,22.0,0,6.8,Nitin Ghosh,BJP,Rajasthan
+402,"Panchayat Empowerment Bill, 2011",Ordinary Bill,Rural Development,2011-12-11,637,15,23,Enacted,2012-01-02,22.0,1,3.6,Jagdish Gupta,INC,Tamil Nadu
+406,"International Cooperation Bill, 2011",Ordinary Bill,External Affairs,2011-12-11,968,15,23,Enacted,2012-01-02,22.0,0,1.3,Naresh Pandey,AIADMK,Tamil Nadu
+404,"Defence Modernization Bill, 2011",Ordinance Replacement Bill,Defence,2011-12-13,600,15,23,Enacted,2012-01-05,23.0,0,7.2,Dharmendra Sharma,INC,Karnataka
+396,"Insolvency Code Bill, 2011",Ordinary Bill,Finance,2011-12-14,824,15,23,Enacted,2011-12-18,4.0,0,7.9,Ashok Iyer,SP,Delhi
+395,"Municipal Governance Bill, 2011",Financial Bill,Urban Development,2011-12-16,513,15,23,Enacted,2012-01-08,23.0,0,5.3,Rajendra Choudhary,INC,Dadra & Nagar Haveli and Daman & Diu
+407,"Banking Regulation Bill, 2011",Ordinance Replacement Bill,Finance,2011-12-18,518,15,23,Enacted,2011-12-26,8.0,0,5.4,Ajay Gupta,INC,Tamil Nadu
+413,"Wildlife Protection Bill, 2011",Ordinary Bill,Environment,2011-12-18,555,15,23,Pending,,,0,0.4,Ashok Dutta,INC,Telangana
+394,"Crop Insurance Bill, 2011",Ordinary Bill,Agriculture,2011-12-22,919,15,23,Enacted,2011-12-29,7.0,0,7.8,Prakash Dutta,CPIM,Bihar
+410,"Cantonment Management Bill, 2011",Constitutional Amendment Bill,Defence,2011-12-22,934,15,23,Pending,,,0,0.3,Jagdish Patel,NCP,Telangana
+439,"Atomic Energy Bill, 2012",Money Bill,Science & Technology,2012-03-05,946,15,24,Pending,,,0,1.5,Diya Rathore,SHS,West Bengal
+427,"Panchayat Empowerment Bill, 2012",Financial Bill,Rural Development,2012-03-07,615,15,24,Enacted,2012-03-18,11.0,0,4.8,Kamal Chatterjee,INC,Maharashtra
+429,"Municipal Governance Bill, 2012",Ordinary Bill,Urban Development,2012-03-07,706,15,24,Enacted,2012-04-20,44.0,0,6.3,Mohan Dutta,BJP,Uttar Pradesh
+421,"National Health Mission Bill, 2012",Constitutional Amendment Bill,Health & Family Welfare,2012-03-12,548,15,24,Enacted,2012-05-12,61.0,0,4.4,Pradeep Jha,INC,Maharashtra
+435,"Land Reform Bill, 2012",Ordinary Bill,Agriculture,2012-03-14,859,15,24,Lapsed,,,0,2.0,Naveen Reddy,TMC,Maharashtra
+432,"Power Distribution Reform Bill, 2012",Money Bill,Power,2012-03-17,617,15,24,Enacted,2012-05-07,51.0,0,4.0,Ramesh Sharma,INC,Tamil Nadu
+434,"Atomic Energy Bill, 2012",Money Bill,Science & Technology,2012-03-18,514,15,24,Referred to Committee,,,1,2.2,Naresh Thakur,INC,Odisha
+417,"Petroleum Regulation Bill, 2012",Money Bill,Petroleum & Natural Gas,2012-03-19,720,15,24,Enacted,2012-03-23,4.0,0,3.6,Suresh Yadav,BJP,Tamil Nadu
+415,"Arbitration Amendment Bill, 2012",Money Bill,Law & Justice,2012-03-20,619,15,24,Enacted,2012-04-23,34.0,1,1.5,Ashok Jha,INC,Odisha
+418,"University Grants Bill, 2012",Financial Bill,Education,2012-03-20,829,15,24,Enacted,2012-05-09,50.0,0,2.9,Rajendra Rao,SP,Madhya Pradesh
+422,"Competition Law Bill, 2012",Ordinary Bill,Commerce & Industry,2012-03-27,882,15,24,Enacted,2012-05-23,57.0,0,6.3,Sandeep Gupta,JDU,Bihar
+430,"Natural Gas Pricing Bill, 2012",Ordinary Bill,Petroleum & Natural Gas,2012-03-29,883,15,24,Enacted,2012-04-24,26.0,0,1.3,Raghav Pandey,JDU,Andhra Pradesh
+419,"Rural Housing Bill, 2012",Ordinary Bill,Rural Development,2012-03-30,937,15,24,Enacted,2012-04-20,21.0,0,2.1,Sonia Hegde,NCP,Uttar Pradesh
+436,"University Grants Bill, 2012",Financial Bill,Education,2012-04-01,792,15,24,Referred to Committee,,,1,1.0,Dinesh Ghosh,BJP,Madhya Pradesh
+424,"Legal Aid Bill, 2012",Ordinance Replacement Bill,Law & Justice,2012-04-08,560,15,24,Enacted,2012-05-01,23.0,0,4.1,Dharmendra Singh,INC,West Bengal
+431,"Child Rights Bill, 2012",Money Bill,Women & Child Development,2012-04-08,923,15,24,Enacted,2012-06-25,78.0,0,2.0,Baldev Joshi,CPIM,Andhra Pradesh
+420,"Cybersecurity Bill, 2012",Ordinary Bill,Electronics & IT,2012-04-09,729,15,24,Enacted,2012-06-06,58.0,1,0.9,Mukesh Ghosh,BJP,Uttar Pradesh
+423,"MGNREGA Amendment Bill, 2012",Money Bill,Rural Development,2012-04-18,844,15,24,Enacted,2012-05-29,41.0,0,5.3,Vinod Dubey,BSP,Karnataka
+433,"Railway Safety Bill, 2012",Ordinance Replacement Bill,Railways,2012-04-19,982,15,24,Pending,,,0,0.6,Anil Mehta,TDP,Rajasthan
+426,"National Education Policy Bill, 2012",Ordinary Bill,Education,2012-04-21,933,15,24,Enacted,2012-06-29,69.0,1,2.4,Chirag Iyer,NCP,Jharkhand
+425,"Citizenship Amendment Bill, 2012",Money Bill,Home Affairs,2012-04-23,820,15,24,Enacted,2012-05-24,31.0,0,7.9,Shyam Rao,SP,Tamil Nadu
+416,"Securities Regulation Bill, 2012",Ordinary Bill,Finance,2012-04-24,549,15,24,Enacted,2012-05-14,20.0,0,7.7,Uma Menon,INC,Jharkhand
+437,"Protection of Women Bill, 2012",Ordinance Replacement Bill,Women & Child Development,2012-05-01,805,15,24,Referred to Committee,,,1,3.8,Gopal Sharma,BJP,Odisha
+414,"Child Rights Bill, 2012",Money Bill,Women & Child Development,2012-05-07,589,15,24,Enacted,2012-05-10,3.0,0,7.8,Shyam Joshi,INC,Telangana
+438,"Defence Modernization Bill, 2012",Constitutional Amendment Bill,Defence,2012-05-12,633,15,24,Pending,,,0,0.4,Kishore Bose,INC,Bihar
+428,"Intellectual Property Bill, 2012",Constitutional Amendment Bill,Commerce & Industry,2012-05-15,585,15,24,Enacted,2012-07-30,76.0,0,6.5,Sunil Chatterjee,INC,Bihar
+445,"Special Economic Zones Bill, 2012",Ordinary Bill,Commerce & Industry,2012-08-10,579,15,25,Referred to Committee,,,1,2.1,Pawan Yadav,INC,Odisha
+442,"Petroleum Regulation Bill, 2012",Money Bill,Petroleum & Natural Gas,2012-08-14,515,15,25,Enacted,2012-08-22,8.0,0,6.7,Vivek Patel,INC,Kerala
+443,"Medical Education Bill, 2012",Constitutional Amendment Bill,Health & Family Welfare,2012-08-14,722,15,25,Enacted,2012-08-21,7.0,1,2.7,Savitri Dutta,BJP,Gujarat
+449,"Power Distribution Reform Bill, 2012",Money Bill,Power,2012-08-14,634,15,25,Pending,,,0,1.0,Bhagwat Tiwari,INC,Jharkhand
+447,"Right to Education Amendment Bill, 2012",Ordinary Bill,Education,2012-08-15,857,15,25,Referred to Committee,,,1,3.1,Deepak Tiwari,BSP,Maharashtra
+441,"Pollution Control Bill, 2012",Financial Bill,Environment,2012-08-25,994,15,25,Enacted,2012-09-19,25.0,0,1.7,Sanjay Gowda,IND,Maharashtra
+440,"Railway Safety Bill, 2012",Ordinary Bill,Railways,2012-08-26,710,15,25,Enacted,2012-09-05,10.0,0,7.4,Sunil Pillai,BJP,West Bengal
+448,"Biotechnology Regulation Bill, 2012",Ordinary Bill,Science & Technology,2012-08-26,572,15,25,Pending,,,0,1.5,Mukesh Swamy,INC,Madhya Pradesh
+446,"Forest Conservation Bill, 2012",Ordinary Bill,Environment,2012-08-29,529,15,25,Pending,,,0,0.2,Rajendra Rao,INC,Mizoram
+444,"Data Protection Bill, 2012",Ordinary Bill,Electronics & IT,2012-08-31,942,15,25,Enacted,2012-09-26,26.0,0,2.0,Amit Pillai,SHS,Uttar Pradesh
+460,"Land Reform Bill, 2012",Ordinance Replacement Bill,Agriculture,2012-11-25,814,15,26,Pending,,,1,1.0,Ajay Dutta,SP,Bihar
+453,"Industrial Relations Bill, 2012",Ordinary Bill,Labour & Employment,2012-11-27,615,15,26,Enacted,2012-12-17,20.0,0,7.1,Kamal Chatterjee,INC,Maharashtra
+456,"Child Rights Bill, 2012",Ordinance Replacement Bill,Women & Child Development,2012-11-28,817,15,26,Enacted,2012-12-05,7.0,0,6.5,Hari Patel,SP,Kerala
+455,"Rural Housing Bill, 2012",Ordinary Bill,Rural Development,2012-11-30,514,15,26,Enacted,2012-12-13,13.0,0,4.6,Naresh Thakur,INC,Odisha
+458,"Railway Budget Integration Bill, 2012",Ordinary Bill,Railways,2012-11-30,505,15,26,Pending,,,1,0.1,Naresh Mishra,INC,Bihar
+459,"Immigration Control Bill, 2012",Ordinary Bill,Home Affairs,2012-12-02,844,15,26,Pending,,,1,1.0,Vinod Dubey,BSP,Karnataka
+461,"Electricity Amendment Bill, 2012",Financial Bill,Power,2012-12-03,640,15,26,Pending,,,0,1.2,Ramesh Srivastava,INC,Uttarakhand
+451,"Special Economic Zones Bill, 2012",Financial Bill,Commerce & Industry,2012-12-06,847,15,26,Enacted,2012-12-11,5.0,0,7.1,Sandeep Gowda,BSP,Jharkhand
+457,"International Cooperation Bill, 2012",Ordinary Bill,External Affairs,2012-12-06,869,15,26,Lapsed,,,0,1.5,Anil Pandey,TMC,Karnataka
+454,"Financial Institutions Bill, 2012",Ordinance Replacement Bill,Finance,2012-12-09,665,15,26,Enacted,2012-12-14,5.0,0,2.3,Dharmendra Swamy,INC,Gujarat
+452,"National Education Policy Bill, 2012",Ordinary Bill,Education,2012-12-14,737,15,26,Enacted,2013-01-03,20.0,0,7.6,Raghav Gowda,BJP,Jharkhand
+450,"Railway Budget Integration Bill, 2012",Money Bill,Railways,2012-12-15,699,15,26,Enacted,2013-01-12,28.0,1,6.3,Poonam Bose,BJP,Andhra Pradesh
+475,"Special Economic Zones Bill, 2013",Ordinary Bill,Commerce & Industry,2013-02-23,558,15,27,Enacted,2013-03-29,34.0,0,7.1,Kamal Naidu,INC,Madhya Pradesh
+480,"Rural Housing Bill, 2013",Ordinance Replacement Bill,Rural Development,2013-02-23,748,15,27,Pending,,,0,0.6,Mayawati Bose,BJP,Tamil Nadu
+482,"Railway Safety Bill, 2013",Ordinary Bill,Railways,2013-02-28,988,15,27,Pending,,,0,0.4,Vijay Sharma,SAD,Andhra Pradesh
+463,"Special Economic Zones Bill, 2013",Ordinary Bill,Commerce & Industry,2013-03-02,748,15,27,Enacted,2013-03-24,22.0,0,1.8,Mayawati Bose,BJP,Tamil Nadu
+473,"Data Protection Bill, 2013",Ordinary Bill,Electronics & IT,2013-03-17,616,15,27,Enacted,2013-05-26,70.0,0,5.4,Chirag Thakur,INC,Delhi
+485,"Crop Insurance Bill, 2013",Money Bill,Agriculture,2013-03-18,607,15,27,Referred to Committee,,,1,2.9,Tejashwi Rathore,INC,Tamil Nadu
+478,"Foreign Trade Bill, 2013",Ordinary Bill,Commerce & Industry,2013-03-22,590,15,27,Pending,,,0,0.9,Satish Swamy,INC,Bihar
+471,"Goods and Services Tax Bill, 2013",Ordinance Replacement Bill,Finance,2013-03-25,762,15,27,Enacted,2013-06-03,70.0,0,1.4,Krishna Chatterjee,BJP,Uttar Pradesh
+483,"Wildlife Protection Bill, 2013",Constitutional Amendment Bill,Environment,2013-03-25,905,15,27,Pending,,,0,0.3,Vivek Patil,DMK,Uttarakhand
+465,"Electricity Amendment Bill, 2013",Ordinary Bill,Power,2013-03-26,537,15,27,Enacted,2013-04-29,34.0,0,3.3,Prakash Hegde,INC,West Bengal
+472,"National Security Bill, 2013",Money Bill,Home Affairs,2013-03-26,942,15,27,Enacted,2013-04-20,25.0,0,4.6,Amit Pillai,SHS,Uttar Pradesh
+481,"MGNREGA Amendment Bill, 2013",Constitutional Amendment Bill,Rural Development,2013-03-28,523,15,27,Pending,,,0,0.8,Satish Sharma,INC,Gujarat
+476,"Climate Action Bill, 2013",Ordinary Bill,Environment,2013-04-01,912,15,27,Enacted,2013-05-06,35.0,0,1.1,Jagdish Joshi,DMK,West Bengal
+467,"Arbitration Amendment Bill, 2013",Ordinance Replacement Bill,Law & Justice,2013-04-09,893,15,27,Enacted,2013-04-18,9.0,0,3.2,Kishore Joshi,JDU,Uttar Pradesh
+479,"Immigration Control Bill, 2013",Ordinary Bill,Home Affairs,2013-04-10,983,15,27,Pending,,,0,1.3,Lalu Deshmukh,TDP,Uttar Pradesh
+477,"Social Security Bill, 2013",Ordinance Replacement Bill,Labour & Employment,2013-04-11,879,15,27,Enacted,2013-05-04,23.0,0,3.2,Nitin Naidu,JDU,Tamil Nadu
+466,"Pollution Control Bill, 2013",Ordinary Bill,Environment,2013-04-13,568,15,27,Enacted,2013-06-03,51.0,0,4.7,Manoj Deshmukh,INC,Punjab
+474,"National Education Policy Bill, 2013",Ordinary Bill,Education,2013-04-13,822,15,27,Enacted,2013-05-23,40.0,0,5.9,Ravi Swamy,SP,Uttar Pradesh
+484,"National Education Policy Bill, 2013",Ordinary Bill,Education,2013-04-20,802,15,27,Pending,,,0,1.2,Deepak Choudhary,BJP,Bihar
+464,"Electricity Amendment Bill, 2013",Ordinary Bill,Power,2013-04-22,514,15,27,Enacted,2013-04-30,8.0,0,4.3,Naresh Thakur,INC,Odisha
+470,"Power Distribution Reform Bill, 2013",Ordinance Replacement Bill,Power,2013-04-29,902,15,27,Enacted,2013-05-25,26.0,1,1.4,Nand Iyer,DMK,West Bengal
+462,"Intellectual Property Bill, 2013",Ordinary Bill,Commerce & Industry,2013-05-01,736,15,27,Enacted,2013-05-22,21.0,0,5.0,Naveen Patil,BJP,West Bengal
+468,"Natural Gas Pricing Bill, 2013",Financial Bill,Petroleum & Natural Gas,2013-05-02,598,15,27,Enacted,2013-05-10,8.0,1,5.2,Brinda Shah,INC,Gujarat
+469,"Cybersecurity Bill, 2013",Money Bill,Electronics & IT,2013-05-03,500,15,27,Enacted,2013-07-03,61.0,0,5.1,Rajesh Rao,INC,Karnataka
+496,"Protection of Women Bill, 2013",Ordinary Bill,Women & Child Development,2013-08-06,700,15,28,Pending,,,0,0.5,Lalu Verma,BJP,Uttar Pradesh
+490,"Power Distribution Reform Bill, 2013",Ordinance Replacement Bill,Power,2013-08-12,851,15,28,Enacted,2013-09-06,25.0,0,3.3,Rajesh Gowda,BSP,Andhra Pradesh
+487,"Panchayat Empowerment Bill, 2013",Financial Bill,Rural Development,2013-08-15,931,15,28,Enacted,2013-08-30,15.0,0,1.2,Jagdish Saxena,NCP,Punjab
+489,"Criminal Law Amendment Bill, 2013",Money Bill,Home Affairs,2013-08-15,920,15,28,Enacted,2013-09-11,27.0,0,3.6,Ashok Tiwari,CPIM,Chhattisgarh
+494,"Cybersecurity Bill, 2013",Ordinary Bill,Electronics & IT,2013-08-15,579,15,28,Pending,,,0,1.2,Pawan Yadav,INC,Odisha
+492,"Anti-Terrorism Measures Bill, 2013",Money Bill,Home Affairs,2013-08-17,651,15,28,Pending,,,1,0.3,Jagdish Singh,INC,Tamil Nadu
+488,"Maternity Benefit Bill, 2013",Financial Bill,Women & Child Development,2013-08-21,598,15,28,Enacted,2013-09-21,31.0,0,0.6,Brinda Shah,INC,Gujarat
+495,"Medical Education Bill, 2013",Money Bill,Health & Family Welfare,2013-08-21,664,15,28,Lapsed,,,0,0.6,Naveen Shah,INC,Punjab
+486,"Insolvency Code Bill, 2013",Ordinance Replacement Bill,Finance,2013-08-28,805,15,28,Enacted,2013-09-02,5.0,0,7.7,Gopal Sharma,BJP,Odisha
+491,"Real Estate Regulation Bill, 2013",Financial Bill,Urban Development,2013-08-31,704,15,28,Enacted,2013-09-22,22.0,0,1.4,Pradeep Thakur,BJP,Haryana
+493,"Electricity Amendment Bill, 2013",Constitutional Amendment Bill,Power,2013-09-01,607,15,28,Pending,,,0,0.5,Tejashwi Rathore,INC,Tamil Nadu
+497,"Budget Finance Bill, 2013",Ordinary Bill,Finance,2013-12-05,711,15,29,Enacted,2013-12-13,8.0,0,2.3,Naresh Pillai,BJP,Telangana
+499,"Criminal Law Amendment Bill, 2013",Ordinance Replacement Bill,Home Affairs,2013-12-05,695,15,29,Enacted,2013-12-16,11.0,0,7.1,Nitin Gowda,INC,Tripura
+500,"Electricity Amendment Bill, 2013",Constitutional Amendment Bill,Power,2013-12-05,600,15,29,Pending,,,0,0.2,Dharmendra Sharma,INC,Karnataka
+498,"Maternity Benefit Bill, 2013",Ordinary Bill,Women & Child Development,2013-12-06,925,15,29,Enacted,2013-12-10,4.0,0,6.1,Hari Chauhan,CPIM,Tamil Nadu
+507,"Climate Action Bill, 2014",Money Bill,Environment,2014-02-05,781,15,30,Referred to Committee,,,1,2.1,Baldev Pillai,BJP,Himachal Pradesh
+502,"Atomic Energy Bill, 2014",Ordinary Bill,Science & Technology,2014-02-06,882,15,30,Enacted,2014-02-16,10.0,0,5.2,Sandeep Gupta,JDU,Bihar
+506,"MGNREGA Amendment Bill, 2014",Ordinary Bill,Rural Development,2014-02-08,833,15,30,Pending,,,1,1.1,Prakash Shah,SP,Madhya Pradesh
+501,"Defence Modernization Bill, 2014",Financial Bill,Defence,2014-02-09,752,15,30,Enacted,2014-02-17,8.0,0,3.2,Bhagwat Das,BJP,Bihar
+505,"Agricultural Marketing Bill, 2014",Ordinary Bill,Agriculture,2014-02-12,949,15,30,Enacted,2014-02-28,16.0,0,5.5,Vinod Srivastava,SHS,Uttar Pradesh
+504,"Goods and Services Tax Bill, 2014",Ordinary Bill,Finance,2014-02-13,891,15,30,Enacted,2014-02-16,3.0,0,6.5,Baldev Srivastava,JDU,Maharashtra
+503,"Biotechnology Regulation Bill, 2014",Ordinance Replacement Bill,Science & Technology,2014-02-14,640,15,30,Enacted,2014-02-20,6.0,0,7.9,Ramesh Srivastava,INC,Uttarakhand
+531,"Renewable Energy Bill, 2014",Ordinary Bill,Power,2014-06-11,1442,16,31,Pending,,,0,0.3,Ganesh Bose,TDP,Kerala
+523,"Agricultural Marketing Bill, 2014",Money Bill,Agriculture,2014-06-19,1205,16,31,Enacted,2014-07-24,35.0,0,6.8,Bhagwat Chauhan,BJP,Rajasthan
+509,"Rights of Persons with Disabilities Bill, 2014",Money Bill,Social Justice,2014-06-25,1320,16,31,Enacted,2014-08-18,54.0,0,6.2,Ramesh Yadav,INC,Bihar
+516,"Protection of Women Bill, 2014",Money Bill,Women & Child Development,2014-06-26,1371,16,31,Enacted,2014-07-26,30.0,0,2.8,Kavita Rao,TMC,Bihar
+529,"Railway Safety Bill, 2014",Ordinary Bill,Railways,2014-06-26,1329,16,31,Pending,,,0,1.3,Sunil Pandey,AIADMK,West Bengal
+513,"Panchayat Empowerment Bill, 2014",Money Bill,Rural Development,2014-06-28,1430,16,31,Enacted,2014-07-23,25.0,0,7.2,Ravi Ghosh,SHS,Maharashtra
+527,"Industrial Relations Bill, 2014",Ordinary Bill,Labour & Employment,2014-06-28,1025,16,31,Pending,,,0,1.5,Kamal Das,BJP,Maharashtra
+525,"Citizenship Amendment Bill, 2014",Ordinary Bill,Home Affairs,2014-07-02,1223,16,31,Enacted,2014-07-05,3.0,0,0.5,Navneet Menon,BJP,West Bengal
+512,"Climate Action Bill, 2014",Money Bill,Environment,2014-07-05,1011,16,31,Enacted,2014-07-26,21.0,0,3.0,Chirag Gowda,BJP,Tamil Nadu
+528,"Diplomatic Relations Bill, 2014",Ordinary Bill,External Affairs,2014-07-09,1378,16,31,Lapsed,,,1,1.3,Mukesh Mukherjee,TMC,Punjab
+518,"Atomic Energy Bill, 2014",Constitutional Amendment Bill,Science & Technology,2014-07-10,1455,16,31,Enacted,2014-07-13,3.0,0,7.2,Kishore Ghosh,TRS,Uttar Pradesh
+508,"Energy Security Bill, 2014",Ordinary Bill,Petroleum & Natural Gas,2014-07-11,1366,16,31,Enacted,2014-08-19,39.0,0,4.8,Pratibha Thakur,TMC,Andhra Pradesh
+524,"Atomic Energy Bill, 2014",Ordinary Bill,Science & Technology,2014-07-13,1438,16,31,Enacted,2014-09-19,68.0,0,2.5,Suresh Dutta,TDP,Maharashtra
+521,"Space Program Bill, 2014",Money Bill,Science & Technology,2014-07-18,1111,16,31,Enacted,2014-09-11,55.0,0,5.2,Vivek Pillai,BJP,Telangana
+520,"Right to Education Amendment Bill, 2014",Money Bill,Education,2014-07-19,1402,16,31,Enacted,2014-08-09,21.0,0,3.8,Ganesh Gowda,BJD,Kerala
+517,"Data Protection Bill, 2014",Ordinary Bill,Electronics & IT,2014-07-20,1337,16,31,Enacted,2014-08-23,34.0,0,7.2,Ramesh Naidu,AIADMK,Telangana
+530,"Maternity Benefit Bill, 2014",Ordinary Bill,Women & Child Development,2014-07-21,1227,16,31,Pending,,,0,0.1,Smriti Chauhan,BJP,Kerala
+510,"Maternity Benefit Bill, 2014",Money Bill,Women & Child Development,2014-07-22,1389,16,31,Enacted,2014-08-31,40.0,0,6.7,Vivek Kumar,TMC,Telangana
+526,"Renewable Energy Bill, 2014",Ordinance Replacement Bill,Power,2014-07-23,1391,16,31,Lapsed,,,0,0.3,Bhagwat Jha,TMC,Telangana
+522,"Anti-Terrorism Measures Bill, 2014",Ordinary Bill,Home Affairs,2014-07-28,1075,16,31,Enacted,2014-08-12,15.0,0,5.5,Suresh Hegde,BJP,Chhattisgarh
+514,"Digital India Bill, 2014",Constitutional Amendment Bill,Electronics & IT,2014-07-29,1029,16,31,Enacted,2014-09-21,54.0,0,4.7,Meenakshi Banerjee,BJP,Tamil Nadu
+519,"Defence Modernization Bill, 2014",Ordinance Replacement Bill,Defence,2014-07-29,1402,16,31,Enacted,2014-09-13,46.0,0,0.7,Ganesh Gowda,BJD,Kerala
+511,"Power Distribution Reform Bill, 2014",Financial Bill,Power,2014-08-01,1275,16,31,Enacted,2014-08-15,14.0,0,7.2,Nand Saxena,BJP,Rajasthan
+515,"Maternity Benefit Bill, 2014",Money Bill,Women & Child Development,2014-08-03,1392,16,31,Enacted,2014-08-25,22.0,0,3.5,Naveen Deshmukh,TMC,Uttar Pradesh
+551,"National Education Policy Bill, 2014",Ordinary Bill,Education,2014-11-24,1088,16,32,Referred to Committee,,,1,3.0,Tejashwi Yadav,BJP,West Bengal
+542,"Child Rights Bill, 2014",Ordinary Bill,Women & Child Development,2014-11-25,1426,16,32,Enacted,2014-12-05,10.0,0,3.9,Gopal Nair,SHS,Maharashtra
+544,"MGNREGA Amendment Bill, 2014",Ordinance Replacement Bill,Rural Development,2014-11-26,1450,16,32,Enacted,2014-11-29,3.0,0,6.8,Sonia Banerjee,TDP,Uttar Pradesh
+543,"Armed Forces Tribunal Bill, 2014",Ordinary Bill,Defence,2014-11-27,1256,16,32,Enacted,2014-12-04,7.0,0,7.3,Amit Mishra,BJP,Arunachal Pradesh
+532,"Maternity Benefit Bill, 2014",Ordinary Bill,Women & Child Development,2014-11-28,1382,16,32,Enacted,2014-12-12,14.0,0,0.6,Vivek Reddy,TMC,Rajasthan
+536,"Railway Budget Integration Bill, 2014",Financial Bill,Railways,2014-11-29,1056,16,32,Enacted,2014-12-08,9.0,0,3.1,Shyam Mukherjee,BJP,Jharkhand
+538,"National Health Mission Bill, 2014",Ordinary Bill,Health & Family Welfare,2014-11-29,1217,16,32,Enacted,2014-12-02,3.0,0,3.3,Akhilesh Swamy,BJP,Madhya Pradesh
+545,"Municipal Governance Bill, 2014",Ordinary Bill,Urban Development,2014-11-29,1477,16,32,Enacted,2014-12-05,6.0,0,5.2,Sachin Patil,NCP,Chandigarh
+535,"Judicial Appointments Bill, 2014",Ordinance Replacement Bill,Law & Justice,2014-11-30,1068,16,32,Enacted,2014-12-09,9.0,1,3.9,Vijay Deshmukh,BJP,Assam
+534,"Electricity Amendment Bill, 2014",Financial Bill,Power,2014-12-02,1274,16,32,Enacted,2014-12-05,3.0,0,3.5,Dinesh Swamy,BJP,Haryana
+546,"Protection of Women Bill, 2014",Money Bill,Women & Child Development,2014-12-04,1352,16,32,Enacted,2014-12-30,26.0,0,6.7,Mohan Mehta,AIADMK,Rajasthan
+541,"Drug Regulation Bill, 2014",Ordinary Bill,Health & Family Welfare,2014-12-06,1049,16,32,Enacted,2014-12-18,12.0,0,4.3,Nitin Mukherjee,BJP,Nagaland
+550,"Rights of Persons with Disabilities Bill, 2014",Financial Bill,Social Justice,2014-12-06,1414,16,32,Pending,,,0,1.4,Mahesh Joshi,BJD,Karnataka
+547,"Renewable Energy Bill, 2014",Ordinary Bill,Power,2014-12-07,1125,16,32,Enacted,2015-01-05,29.0,0,2.2,Vijay Singh,BJP,Maharashtra
+537,"Anti-Discrimination Bill, 2014",Ordinance Replacement Bill,Social Justice,2014-12-08,1465,16,32,Enacted,2014-12-11,3.0,0,2.0,Chirag Gowda,SP,Tamil Nadu
+533,"Municipal Governance Bill, 2014",Money Bill,Urban Development,2014-12-09,1290,16,32,Enacted,2014-12-24,15.0,0,7.4,Mohan Thakur,INC,Chhattisgarh
+539,"Digital India Bill, 2014",Ordinary Bill,Electronics & IT,2014-12-09,1063,16,32,Enacted,2014-12-29,20.0,0,4.8,Suresh Naidu,BJP,Uttar Pradesh
+549,"Police Reform Bill, 2014",Constitutional Amendment Bill,Home Affairs,2014-12-12,1061,16,32,Pending,,,0,0.7,Anil Shah,BJP,Bihar
+540,"Crop Insurance Bill, 2014",Ordinary Bill,Agriculture,2014-12-15,1026,16,32,Enacted,2015-01-04,20.0,0,2.7,Sachin Swamy,BJP,Kerala
+548,"Cantonment Management Bill, 2014",Ordinary Bill,Defence,2014-12-15,1231,16,32,Pending,,,0,0.6,Kishore Rathore,BJP,Chhattisgarh
+557,"Medical Education Bill, 2015",Ordinance Replacement Bill,Health & Family Welfare,2015-02-27,1355,16,33,Enacted,2015-04-13,45.0,0,6.5,Mahesh Dutta,AIADMK,Telangana
+579,"Rail Infrastructure Bill, 2015",Ordinary Bill,Railways,2015-02-27,1046,16,33,Lapsed,,,0,0.9,Ramesh Dubey,BJP,Uttar Pradesh
+555,"Natural Gas Pricing Bill, 2015",Ordinance Replacement Bill,Petroleum & Natural Gas,2015-02-28,1138,16,33,Enacted,2015-05-13,74.0,0,4.9,Vijay Chauhan,BJP,Punjab
+578,"Petroleum Regulation Bill, 2015",Ordinance Replacement Bill,Petroleum & Natural Gas,2015-03-09,1427,16,33,Pending,,,0,0.3,Prakash Das,SHS,Haryana
+570,"Competition Law Bill, 2015",Money Bill,Commerce & Industry,2015-03-12,1405,16,33,Enacted,2015-05-22,71.0,0,6.0,Anandiben Sharma,BJD,Haryana
+564,"Right to Education Amendment Bill, 2015",Ordinary Bill,Education,2015-03-14,1253,16,33,Enacted,2015-04-02,19.0,0,2.9,Ajay Sharma,BJP,Uttar Pradesh
+561,"Scheduled Castes Protection Bill, 2015",Ordinary Bill,Social Justice,2015-03-17,1200,16,33,Enacted,2015-04-19,33.0,0,7.2,Ajay Yadav,BJP,Madhya Pradesh
+568,"Drug Regulation Bill, 2015",Ordinance Replacement Bill,Health & Family Welfare,2015-03-17,1094,16,33,Enacted,2015-05-02,46.0,0,6.9,Poonam Dubey,BJP,Uttar Pradesh
+562,"Smart Cities Bill, 2015",Ordinary Bill,Urban Development,2015-03-18,1195,16,33,Enacted,2015-03-24,6.0,0,7.5,Ajay Menon,BJP,Karnataka
+571,"Industrial Relations Bill, 2015",Ordinance Replacement Bill,Labour & Employment,2015-03-19,1479,16,33,Enacted,2015-05-30,72.0,0,7.7,Lalu Mukherjee,CPIM,Maharashtra
+577,"Intellectual Property Bill, 2015",Ordinary Bill,Commerce & Industry,2015-03-19,1423,16,33,Pending,,,0,1.3,Vijay Saxena,SHS,Uttar Pradesh
+574,"Petroleum Regulation Bill, 2015",Ordinary Bill,Petroleum & Natural Gas,2015-03-23,1190,16,33,Pending,,,0,0.8,Kanimozhi Pillai,BJP,Karnataka
+558,"Cybersecurity Bill, 2015",Ordinance Replacement Bill,Electronics & IT,2015-03-27,1153,16,33,Enacted,2015-06-02,67.0,0,7.8,Shyam Banerjee,BJP,Punjab
+572,"Armed Forces Tribunal Bill, 2015",Ordinary Bill,Defence,2015-03-28,1096,16,33,Enacted,2015-04-10,13.0,0,5.6,Nand Shah,BJP,Karnataka
+566,"Digital India Bill, 2015",Ordinary Bill,Electronics & IT,2015-03-29,1387,16,33,Enacted,2015-04-04,6.0,0,5.5,Rahul Choudhary,TMC,Andhra Pradesh
+565,"Budget Finance Bill, 2015",Money Bill,Finance,2015-04-04,1350,16,33,Enacted,2015-06-13,70.0,0,0.5,Pappu Menon,AIADMK,Karnataka
+552,"Medical Education Bill, 2015",Money Bill,Health & Family Welfare,2015-04-05,1448,16,33,Enacted,2015-04-28,23.0,0,1.1,Vinod Patil,TDP,Madhya Pradesh
+567,"Occupational Safety Bill, 2015",Financial Bill,Labour & Employment,2015-04-06,1064,16,33,Enacted,2015-06-06,61.0,1,4.8,Mukesh Kumar,BJP,Uttar Pradesh
+576,"Municipal Governance Bill, 2015",Ordinary Bill,Urban Development,2015-04-13,1250,16,33,Pending,,,0,0.1,Prakash Iyer,BJP,Bihar
+569,"Panchayat Empowerment Bill, 2015",Ordinary Bill,Rural Development,2015-04-14,1314,16,33,Enacted,2015-05-12,28.0,0,1.6,Rajendra Ghosh,INC,Rajasthan
+563,"International Cooperation Bill, 2015",Ordinary Bill,External Affairs,2015-04-23,1278,16,33,Enacted,2015-06-28,66.0,0,5.1,Prakash Reddy,BJP,West Bengal
+573,"Space Program Bill, 2015",Financial Bill,Science & Technology,2015-04-25,1086,16,33,Enacted,2015-05-20,25.0,0,7.4,Mahesh Iyer,BJP,Madhya Pradesh
+560,"Climate Action Bill, 2015",Money Bill,Environment,2015-04-28,1019,16,33,Enacted,2015-06-28,61.0,0,7.7,Lalu Joshi,BJP,Uttar Pradesh
+575,"Defence Modernization Bill, 2015",Ordinance Replacement Bill,Defence,2015-04-28,1014,16,33,Lapsed,,,0,1.5,Sandeep Bose,BJP,Karnataka
+559,"Renewable Energy Bill, 2015",Constitutional Amendment Bill,Power,2015-04-29,1146,16,33,Enacted,2015-07-11,73.0,0,5.2,Ashok Naidu,BJP,Andhra Pradesh
+554,"Petroleum Regulation Bill, 2015",Financial Bill,Petroleum & Natural Gas,2015-04-30,1168,16,33,Enacted,2015-05-25,25.0,0,1.0,Ajay Das,BJP,Jammu & Kashmir
+553,"Forest Conservation Bill, 2015",Financial Bill,Environment,2015-05-03,1208,16,33,Enacted,2015-07-02,60.0,0,7.5,Naresh Patil,BJP,Andhra Pradesh
+556,"Cybersecurity Bill, 2015",Money Bill,Electronics & IT,2015-05-03,1488,16,33,Enacted,2015-06-11,39.0,0,6.4,Mulayam Das,JDU,Karnataka
+582,"Railway Safety Bill, 2015",Ordinary Bill,Railways,2015-07-29,1056,16,34,Enacted,2015-08-05,7.0,0,5.7,Shyam Mukherjee,BJP,Jharkhand
+587,"Anti-Discrimination Bill, 2015",Ordinary Bill,Social Justice,2015-07-30,1262,16,34,Referred to Committee,,,1,3.1,Rahul Hegde,BJP,Karnataka
+580,"Railway Budget Integration Bill, 2015",Ordinary Bill,Railways,2015-07-31,1089,16,34,Enacted,2015-08-13,13.0,0,2.0,Gopal Mehta,BJP,Madhya Pradesh
+583,"Foreign Trade Bill, 2015",Ordinary Bill,Commerce & Industry,2015-08-01,1486,16,34,Enacted,2015-08-09,8.0,0,3.9,Nitin Sharma,CPIM,Maharashtra
+586,"Rail Infrastructure Bill, 2015",Constitutional Amendment Bill,Railways,2015-08-03,1213,16,34,Pending,,,0,1.3,Suresh Iyer,BJP,West Bengal
+581,"Wildlife Protection Bill, 2015",Constitutional Amendment Bill,Environment,2015-08-05,1230,16,34,Enacted,2015-08-24,19.0,0,1.2,Sunil Gupta,BJP,Tamil Nadu
+584,"Cantonment Management Bill, 2015",Money Bill,Defence,2015-08-05,1004,16,34,Pending,,,0,1.3,Dinesh Yadav,BJP,Tamil Nadu
+585,"Court Administration Bill, 2015",Ordinary Bill,Law & Justice,2015-08-06,1071,16,34,Pending,,,0,0.6,Tejashwi Naidu,BJP,Maharashtra
+593,"Armed Forces Tribunal Bill, 2015",Ordinance Replacement Bill,Defence,2015-11-28,1018,16,35,Enacted,2015-12-07,9.0,0,0.5,Locket Das,BJP,Rajasthan
+599,"Crop Insurance Bill, 2015",Financial Bill,Agriculture,2015-11-29,1065,16,35,Enacted,2015-12-25,26.0,0,1.5,Anandiben Dutta,BJP,Punjab
+592,"Information Technology Amendment Bill, 2015",Ordinance Replacement Bill,Electronics & IT,2015-11-30,1424,16,35,Enacted,2015-12-23,23.0,0,7.1,Anil Saxena,SHS,Uttar Pradesh
+588,"Rail Infrastructure Bill, 2015",Ordinance Replacement Bill,Railways,2015-12-04,1217,16,35,Enacted,2015-12-24,20.0,0,5.2,Akhilesh Swamy,BJP,Madhya Pradesh
+591,"Criminal Law Amendment Bill, 2015",Ordinary Bill,Home Affairs,2015-12-05,1450,16,35,Enacted,2015-12-19,14.0,0,5.3,Sonia Banerjee,TDP,Uttar Pradesh
+598,"Rural Housing Bill, 2015",Financial Bill,Rural Development,2015-12-07,1270,16,35,Enacted,2015-12-19,12.0,0,2.1,Sushma Hegde,BJP,West Bengal
+594,"MGNREGA Amendment Bill, 2015",Money Bill,Rural Development,2015-12-09,1146,16,35,Enacted,2015-12-29,20.0,0,6.0,Ashok Naidu,BJP,Andhra Pradesh
+601,"Criminal Law Amendment Bill, 2015",Ordinary Bill,Home Affairs,2015-12-09,1238,16,35,Referred to Committee,,,1,3.2,Pappu Srivastava,BJP,Uttar Pradesh
+602,"Forest Conservation Bill, 2015",Ordinary Bill,Environment,2015-12-11,1093,16,35,Pending,,,0,1.0,Ashok Nair,BJP,Uttar Pradesh
+595,"Intellectual Property Bill, 2015",Ordinance Replacement Bill,Commerce & Industry,2015-12-12,1510,16,35,Enacted,2016-01-03,22.0,0,3.4,Amit Saxena,IND,Uttar Pradesh
+589,"Pollution Control Bill, 2015",Constitutional Amendment Bill,Environment,2015-12-15,1491,16,35,Enacted,2015-12-27,12.0,0,1.8,Sachin Ghosh,RJD,Assam
+597,"Anti-Discrimination Bill, 2015",Ordinance Replacement Bill,Social Justice,2015-12-16,1188,16,35,Enacted,2016-01-01,16.0,1,1.6,Deepak Singh,BJP,Uttar Pradesh
+600,"Crop Insurance Bill, 2015",Ordinance Replacement Bill,Agriculture,2015-12-16,1194,16,35,Lapsed,,,1,0.7,Sanjay Srivastava,BJP,Gujarat
+590,"Electricity Amendment Bill, 2015",Ordinance Replacement Bill,Power,2015-12-18,1478,16,35,Enacted,2016-01-03,16.0,1,7.9,Kishore Dutta,CPIM,Karnataka
+596,"Smart Cities Bill, 2015",Ordinary Bill,Urban Development,2015-12-18,1404,16,35,Enacted,2015-12-28,10.0,0,3.7,Kavita Bose,BJD,Bihar
+617,"MGNREGA Amendment Bill, 2016",Ordinary Bill,Rural Development,2016-02-26,1374,16,36,Enacted,2016-03-12,15.0,0,1.5,Sunil Naidu,TMC,Bihar
+624,"Energy Security Bill, 2016",Ordinary Bill,Petroleum & Natural Gas,2016-02-26,1445,16,36,Lapsed,,,0,0.6,Amit Menon,TDP,Kerala
+604,"Industrial Relations Bill, 2016",Ordinance Replacement Bill,Labour & Employment,2016-02-27,1419,16,36,Enacted,2016-04-11,44.0,1,1.6,Vivek Chatterjee,SHS,Maharashtra
+618,"Financial Institutions Bill, 2016",Ordinary Bill,Finance,2016-02-27,1311,16,36,Enacted,2016-03-06,8.0,0,2.5,Krishna Sharma,INC,Madhya Pradesh
+626,"Natural Gas Pricing Bill, 2016",Ordinary Bill,Petroleum & Natural Gas,2016-03-08,1078,16,36,Lapsed,,,0,0.3,Naveen Sharma,BJP,Telangana
+610,"Competition Law Bill, 2016",Money Bill,Commerce & Industry,2016-03-12,1187,16,36,Enacted,2016-04-14,33.0,0,7.2,Vijay Mukherjee,BJP,Chhattisgarh
+608,"National Security Bill, 2016",Ordinary Bill,Home Affairs,2016-03-13,1110,16,36,Enacted,2016-05-28,76.0,0,7.7,Ganesh Patel,BJP,Uttar Pradesh
+623,"Farmers Welfare Bill, 2016",Ordinary Bill,Agriculture,2016-03-13,1483,16,36,Referred to Committee,,,1,3.8,Akhilesh Rao,CPIM,Telangana
+625,"MGNREGA Amendment Bill, 2016",Ordinary Bill,Rural Development,2016-03-19,1352,16,36,Pending,,,1,1.5,Mohan Mehta,AIADMK,Rajasthan
+613,"Anti-Terrorism Measures Bill, 2016",Ordinary Bill,Home Affairs,2016-03-26,1313,16,36,Enacted,2016-06-10,76.0,0,6.6,Ashok Deshmukh,INC,Uttar Pradesh
+603,"Climate Action Bill, 2016",Ordinary Bill,Environment,2016-03-27,1070,16,36,Enacted,2016-05-15,49.0,0,4.7,Sonia Srivastava,BJP,Madhya Pradesh
+621,"Income Tax Amendment Bill, 2016",Ordinary Bill,Finance,2016-04-01,1418,16,36,Enacted,2016-05-04,33.0,0,7.4,Dinesh Dutta,SHS,Andhra Pradesh
+611,"Data Protection Bill, 2016",Ordinary Bill,Electronics & IT,2016-04-02,1331,16,36,Enacted,2016-05-09,37.0,0,3.6,Ajay Mishra,AIADMK,Madhya Pradesh
+616,"Municipal Governance Bill, 2016",Ordinance Replacement Bill,Urban Development,2016-04-04,1469,16,36,Enacted,2016-04-24,20.0,0,4.8,Nand Jha,SAD,Manipur
+628,"Treaties and Agreements Bill, 2016",Ordinary Bill,External Affairs,2016-04-14,1317,16,36,Lapsed,,,1,1.8,Satish Yadav,INC,Uttar Pradesh
+609,"Protection of Women Bill, 2016",Ordinance Replacement Bill,Women & Child Development,2016-04-17,1328,16,36,Enacted,2016-05-31,44.0,0,5.4,Tejashwi Reddy,AIADMK,Rajasthan
+614,"Defence Modernization Bill, 2016",Ordinance Replacement Bill,Defence,2016-04-19,1036,16,36,Enacted,2016-04-22,3.0,0,1.9,Ramesh Kumar,BJP,Bihar
+622,"Energy Security Bill, 2016",Ordinary Bill,Petroleum & Natural Gas,2016-04-21,1489,16,36,Enacted,2016-05-02,11.0,0,3.1,Tejashwi Sharma,RJD,Karnataka
+627,"Defence Modernization Bill, 2016",Ordinary Bill,Defence,2016-04-21,1395,16,36,Pending,,,0,0.3,Chirag Nair,TMC,Rajasthan
+615,"National Health Mission Bill, 2016",Ordinary Bill,Health & Family Welfare,2016-04-22,1110,16,36,Enacted,2016-07-01,70.0,0,7.3,Ganesh Patel,BJP,Uttar Pradesh
+606,"Mental Healthcare Bill, 2016",Ordinance Replacement Bill,Health & Family Welfare,2016-04-23,1102,16,36,Enacted,2016-05-18,25.0,0,1.0,Vivek Choudhary,BJP,Haryana
+612,"Anti-Discrimination Bill, 2016",Financial Bill,Social Justice,2016-04-26,1127,16,36,Enacted,2016-05-27,31.0,0,1.7,Dinesh Hegde,BJP,Telangana
+620,"Pollution Control Bill, 2016",Ordinary Bill,Environment,2016-05-01,1473,16,36,Enacted,2016-06-23,53.0,0,7.4,Rajesh Menon,NCP,Uttar Pradesh
+605,"Rights of Persons with Disabilities Bill, 2016",Ordinance Replacement Bill,Social Justice,2016-05-03,1282,16,36,Enacted,2016-06-05,33.0,0,6.0,Rajendra Dubey,BJP,West Bengal
+607,"Anti-Discrimination Bill, 2016",Financial Bill,Social Justice,2016-05-05,1475,16,36,Enacted,2016-07-21,77.0,0,7.7,Nitin Menon,NCP,Tamil Nadu
+619,"Anti-Discrimination Bill, 2016",Ordinary Bill,Social Justice,2016-05-05,1379,16,36,Enacted,2016-07-03,59.0,0,3.1,Vivek Singh,TMC,Bihar
+639,"National Security Bill, 2016",Ordinance Replacement Bill,Home Affairs,2016-07-22,1217,16,37,Lapsed,,,0,2.0,Akhilesh Swamy,BJP,Madhya Pradesh
+631,"Railway Safety Bill, 2016",Ordinary Bill,Railways,2016-07-23,1155,16,37,Enacted,2016-08-09,17.0,0,5.4,Vivek Das,BJP,Bihar
+630,"Data Protection Bill, 2016",Ordinance Replacement Bill,Electronics & IT,2016-07-24,1195,16,37,Enacted,2016-07-28,4.0,0,2.7,Ajay Menon,BJP,Karnataka
+637,"Smart Cities Bill, 2016",Financial Bill,Urban Development,2016-07-25,1218,16,37,Enacted,2016-08-11,17.0,0,1.4,Kamal Swamy,BJP,Bihar
+632,"MGNREGA Amendment Bill, 2016",Ordinary Bill,Rural Development,2016-07-27,1405,16,37,Enacted,2016-08-04,8.0,0,1.3,Anandiben Sharma,BJD,Haryana
+634,"Railway Safety Bill, 2016",Ordinary Bill,Railways,2016-07-27,1303,16,37,Enacted,2016-08-11,15.0,0,1.5,Jaskaur Ghosh,INC,Punjab
+629,"Insolvency Code Bill, 2016",Ordinary Bill,Finance,2016-07-28,1225,16,37,Enacted,2016-08-21,24.0,0,6.1,Mohan Banerjee,BJP,West Bengal
+635,"Agricultural Marketing Bill, 2016",Ordinance Replacement Bill,Agriculture,2016-07-29,1380,16,37,Enacted,2016-08-13,15.0,1,6.8,Dinesh Hegde,TMC,Gujarat
+638,"Pollution Control Bill, 2016",Ordinary Bill,Environment,2016-07-30,1434,16,37,Enacted,2016-08-11,12.0,0,6.2,Hari Iyer,SHS,Uttar Pradesh
+640,"Armed Forces Tribunal Bill, 2016",Money Bill,Defence,2016-08-02,1032,16,37,Pending,,,0,0.2,Sachin Reddy,BJP,Karnataka
+633,"Biotechnology Regulation Bill, 2016",Ordinary Bill,Science & Technology,2016-08-03,1296,16,37,Enacted,2016-08-10,7.0,0,7.4,Vijay Bose,INC,Gujarat
+636,"Citizenship Amendment Bill, 2016",Financial Bill,Home Affairs,2016-08-05,1299,16,37,Enacted,2016-08-27,22.0,0,3.1,Vivek Mishra,INC,Tamil Nadu
+649,"MGNREGA Amendment Bill, 2016",Ordinary Bill,Rural Development,2016-11-16,1284,16,38,Enacted,2016-12-14,28.0,0,7.3,Satish Sharma,INC,Kerala
+644,"Digital India Bill, 2016",Ordinary Bill,Electronics & IT,2016-11-17,1464,16,38,Enacted,2016-11-23,6.0,0,0.6,Sunil Yadav,SP,Karnataka
+641,"Anti-Discrimination Bill, 2016",Financial Bill,Social Justice,2016-11-18,1212,16,38,Enacted,2016-12-04,16.0,0,3.7,Pappu Joshi,BJP,Punjab
+648,"Legal Aid Bill, 2016",Ordinary Bill,Law & Justice,2016-11-19,1409,16,38,Enacted,2016-11-23,4.0,0,4.7,Pawan Saxena,BJD,Uttar Pradesh
+651,"Financial Institutions Bill, 2016",Ordinary Bill,Finance,2016-11-19,1016,16,38,Pending,,,0,0.7,Pradeep Das,BJP,Uttar Pradesh
+643,"Railway Budget Integration Bill, 2016",Ordinance Replacement Bill,Railways,2016-11-21,1004,16,38,Enacted,2016-12-20,29.0,0,7.1,Dinesh Yadav,BJP,Tamil Nadu
+654,"Panchayat Empowerment Bill, 2016",Ordinary Bill,Rural Development,2016-11-22,1013,16,38,Referred to Committee,,,1,3.1,Sachin Chatterjee,BJP,Rajasthan
+653,"Information Technology Amendment Bill, 2016",Ordinary Bill,Electronics & IT,2016-11-23,1497,16,38,Pending,,,0,1.2,Nitin Patel,YSRCP,Maharashtra
+647,"Protection of Women Bill, 2016",Ordinance Replacement Bill,Women & Child Development,2016-11-24,1415,16,38,Enacted,2016-12-12,18.0,0,6.8,Vijay Choudhary,BJD,Himachal Pradesh
+650,"Information Technology Amendment Bill, 2016",Ordinary Bill,Electronics & IT,2016-11-24,1265,16,38,Referred to Committee,,,1,1.5,Dinesh Gowda,BJP,Maharashtra
+642,"Data Protection Bill, 2016",Ordinary Bill,Electronics & IT,2016-11-25,1176,16,38,Enacted,2016-12-14,19.0,0,5.4,Pradeep Chauhan,BJP,Assam
+652,"Armed Forces Tribunal Bill, 2016",Financial Bill,Defence,2016-11-30,1053,16,38,Lapsed,,,0,1.1,Aparajita Mishra,BJP,Andhra Pradesh
+646,"Foreign Trade Bill, 2016",Ordinary Bill,Commerce & Industry,2016-12-04,1146,16,38,Enacted,2016-12-28,24.0,0,6.3,Ashok Naidu,BJP,Andhra Pradesh
+645,"Occupational Safety Bill, 2016",Money Bill,Labour & Employment,2016-12-10,1403,16,38,Enacted,2017-01-02,23.0,0,3.9,Priyanka Patil,BJD,Gujarat
+663,"Diplomatic Relations Bill, 2017",Constitutional Amendment Bill,External Affairs,2017-02-05,1414,16,39,Enacted,2017-03-12,35.0,0,5.1,Mahesh Joshi,BJD,Karnataka
+670,"National Education Policy Bill, 2017",Ordinary Bill,Education,2017-02-06,1433,16,39,Enacted,2017-04-15,68.0,0,4.0,Mulayam Kumar,SHS,Rajasthan
+671,"National Health Mission Bill, 2017",Ordinary Bill,Health & Family Welfare,2017-02-07,1323,16,39,Enacted,2017-03-02,23.0,0,5.5,Ganesh Pandey,INC,Delhi
+662,"Arbitration Amendment Bill, 2017",Ordinary Bill,Law & Justice,2017-02-08,1342,16,39,Enacted,2017-03-17,37.0,0,4.8,Ajay Patil,AIADMK,West Bengal
+669,"Renewable Energy Bill, 2017",Constitutional Amendment Bill,Power,2017-02-08,1506,16,39,Enacted,2017-03-16,36.0,0,1.7,Pappu Mishra,AAP,Tamil Nadu
+672,"Judicial Appointments Bill, 2017",Constitutional Amendment Bill,Law & Justice,2017-02-10,1315,16,39,Enacted,2017-03-15,33.0,0,3.3,Naresh Nair,INC,Maharashtra
+659,"International Cooperation Bill, 2017",Ordinary Bill,External Affairs,2017-02-17,1137,16,39,Enacted,2017-04-21,63.0,1,0.6,Manoj Dubey,BJP,Bihar
+657,"Railway Safety Bill, 2017",Ordinance Replacement Bill,Railways,2017-02-25,1481,16,39,Enacted,2017-04-20,54.0,0,1.7,Akhilesh Naidu,CPIM,Madhya Pradesh
+656,"Maternity Benefit Bill, 2017",Ordinary Bill,Women & Child Development,2017-03-04,1003,16,39,Enacted,2017-05-09,66.0,0,0.7,Manoj Rao,BJP,Tripura
+667,"Insolvency Code Bill, 2017",Ordinary Bill,Finance,2017-03-06,1166,16,39,Enacted,2017-04-09,34.0,0,2.2,Pawan Kumar,BJP,Maharashtra
+674,"Biotechnology Regulation Bill, 2017",Money Bill,Science & Technology,2017-03-09,1497,16,39,Pending,,,0,1.2,Nitin Patel,YSRCP,Maharashtra
+675,"Space Program Bill, 2017",Ordinance Replacement Bill,Science & Technology,2017-03-10,1485,16,39,Referred to Committee,,,1,1.4,Vijay Jha,CPIM,Uttar Pradesh
+660,"Occupational Safety Bill, 2017",Ordinary Bill,Labour & Employment,2017-03-11,1035,16,39,Enacted,2017-04-25,45.0,1,5.2,Manoj Patil,BJP,Karnataka
+655,"Anti-Terrorism Measures Bill, 2017",Ordinary Bill,Home Affairs,2017-03-16,1229,16,39,Enacted,2017-05-26,71.0,0,6.9,Dinesh Iyer,BJP,Uttarakhand
+666,"Foreign Trade Bill, 2017",Ordinary Bill,Commerce & Industry,2017-03-20,1488,16,39,Enacted,2017-04-04,15.0,0,1.6,Mulayam Das,JDU,Karnataka
+658,"Rights of Persons with Disabilities Bill, 2017",Constitutional Amendment Bill,Social Justice,2017-03-22,1300,16,39,Enacted,2017-05-19,58.0,1,6.7,Ramesh Shah,INC,Tamil Nadu
+665,"Information Technology Amendment Bill, 2017",Ordinary Bill,Electronics & IT,2017-03-28,1285,16,39,Enacted,2017-04-15,18.0,0,6.6,Renu Joshi,INC,Karnataka
+676,"Wildlife Protection Bill, 2017",Money Bill,Environment,2017-03-28,1032,16,39,Pending,,,0,1.4,Sachin Reddy,BJP,Karnataka
+673,"Energy Security Bill, 2017",Money Bill,Petroleum & Natural Gas,2017-03-29,1012,16,39,Pending,,,0,0.2,Sushma Ghosh,BJP,West Bengal
+661,"Defence Modernization Bill, 2017",Ordinary Bill,Defence,2017-04-03,1011,16,39,Enacted,2017-06-04,62.0,0,1.4,Chirag Gowda,BJP,Tamil Nadu
+664,"Natural Gas Pricing Bill, 2017",Money Bill,Petroleum & Natural Gas,2017-04-04,1253,16,39,Enacted,2017-05-27,53.0,0,6.4,Ajay Sharma,BJP,Uttar Pradesh
+668,"Protection of Women Bill, 2017",Ordinary Bill,Women & Child Development,2017-04-06,1510,16,39,Enacted,2017-05-16,40.0,0,4.9,Amit Saxena,IND,Uttar Pradesh
+685,"Industrial Relations Bill, 2017",Ordinary Bill,Labour & Employment,2017-07-18,1145,16,40,Enacted,2017-08-09,22.0,0,7.4,Sonia Singh,BJP,Maharashtra
+678,"Medical Education Bill, 2017",Ordinary Bill,Health & Family Welfare,2017-07-19,1332,16,40,Enacted,2017-07-31,12.0,1,5.0,Kamal Hegde,AIADMK,Haryana
+687,"Anti-Discrimination Bill, 2017",Ordinary Bill,Social Justice,2017-07-19,1053,16,40,Enacted,2017-08-05,17.0,0,0.6,Aparajita Mishra,BJP,Andhra Pradesh
+686,"Renewable Energy Bill, 2017",Ordinary Bill,Power,2017-07-24,1137,16,40,Enacted,2017-08-04,11.0,0,7.5,Manoj Dubey,BJP,Bihar
+681,"Municipal Governance Bill, 2017",Money Bill,Urban Development,2017-07-25,1061,16,40,Enacted,2017-07-29,4.0,0,4.9,Anil Shah,BJP,Bihar
+688,"Industrial Relations Bill, 2017",Ordinary Bill,Labour & Employment,2017-07-28,1209,16,40,Enacted,2017-08-18,21.0,0,6.2,Sachin Yadav,BJP,Rajasthan
+684,"Atomic Energy Bill, 2017",Ordinary Bill,Science & Technology,2017-07-29,1298,16,40,Enacted,2017-08-12,14.0,0,1.3,Akhilesh Thakur,INC,Uttar Pradesh
+677,"National Security Bill, 2017",Ordinary Bill,Home Affairs,2017-07-30,1425,16,40,Enacted,2017-08-17,18.0,0,2.9,Naveen Dutta,SHS,Gujarat
+682,"Judicial Appointments Bill, 2017",Constitutional Amendment Bill,Law & Justice,2017-07-30,1461,16,40,Enacted,2017-08-05,6.0,1,3.2,Raghav Tiwari,TRS,Punjab
+690,"MGNREGA Amendment Bill, 2017",Money Bill,Rural Development,2017-07-30,1508,16,40,Lapsed,,,0,0.7,Sandeep Patil,IND,Telangana
+679,"Treaties and Agreements Bill, 2017",Ordinary Bill,External Affairs,2017-08-01,1085,16,40,Enacted,2017-08-25,24.0,0,6.6,Brij Joshi,BJP,Odisha
+683,"Biotechnology Regulation Bill, 2017",Ordinary Bill,Science & Technology,2017-08-01,1284,16,40,Enacted,2017-08-13,12.0,0,5.6,Satish Sharma,INC,Kerala
+680,"Power Distribution Reform Bill, 2017",Ordinary Bill,Power,2017-08-02,1297,16,40,Enacted,2017-08-09,7.0,0,4.0,Dharmendra Mukherjee,INC,Gujarat
+689,"Arbitration Amendment Bill, 2017",Ordinary Bill,Law & Justice,2017-08-04,1357,16,40,Pending,,,0,0.5,Rajesh Deshmukh,AIADMK,Jharkhand
+695,"Armed Forces Tribunal Bill, 2017",Ordinary Bill,Defence,2017-12-15,1385,16,41,Enacted,2017-12-23,8.0,0,3.2,Nitin Pandey,TMC,Madhya Pradesh
+699,"Biotechnology Regulation Bill, 2017",Ordinary Bill,Science & Technology,2017-12-15,1041,16,41,Pending,,,1,0.9,Gopal Srivastava,BJP,Assam
+691,"Panchayat Empowerment Bill, 2017",Money Bill,Rural Development,2017-12-17,1046,16,41,Enacted,2018-01-02,16.0,0,0.7,Ramesh Dubey,BJP,Uttar Pradesh
+692,"Foreign Trade Bill, 2017",Ordinary Bill,Commerce & Industry,2017-12-18,1128,16,41,Enacted,2018-01-08,21.0,0,7.2,Sandeep Mehta,BJP,Odisha
+696,"Special Economic Zones Bill, 2017",Ordinary Bill,Commerce & Industry,2017-12-18,1447,16,41,Enacted,2017-12-24,6.0,0,3.7,Ramesh Das,TDP,Bihar
+700,"Rights of Persons with Disabilities Bill, 2017",Ordinary Bill,Social Justice,2017-12-18,1321,16,41,Pending,,,0,1.0,Nand Iyer,INC,Andhra Pradesh
+693,"Wildlife Protection Bill, 2017",Ordinance Replacement Bill,Environment,2017-12-21,1369,16,41,Enacted,2018-01-06,16.0,0,1.3,Ramesh Ghosh,TMC,Delhi
+694,"Protection of Women Bill, 2017",Ordinary Bill,Women & Child Development,2017-12-22,1262,16,41,Enacted,2017-12-26,4.0,0,7.4,Rahul Hegde,BJP,Karnataka
+701,"Social Security Bill, 2017",Ordinary Bill,Labour & Employment,2017-12-22,1160,16,41,Pending,,,0,1.1,Deepak Gowda,BJP,Tamil Nadu
+697,"Agricultural Marketing Bill, 2017",Ordinary Bill,Agriculture,2017-12-28,1380,16,41,Enacted,2018-01-12,15.0,0,6.8,Dinesh Hegde,TMC,Gujarat
+698,"Municipal Governance Bill, 2017",Ordinary Bill,Urban Development,2017-12-31,1294,16,41,Enacted,2018-01-07,7.0,0,5.8,Kishore Tiwari,INC,Gujarat
+716,"Wildlife Protection Bill, 2018",Ordinance Replacement Bill,Environment,2018-01-29,1090,16,42,Pending,,,0,0.3,Naveen Iyer,BJP,West Bengal
+712,"Rights of Persons with Disabilities Bill, 2018",Ordinary Bill,Social Justice,2018-01-30,1164,16,42,Enacted,2018-03-31,60.0,0,6.4,Sandeep Kumar,BJP,Delhi
+715,"Child Rights Bill, 2018",Financial Bill,Women & Child Development,2018-02-01,1312,16,42,Enacted,2018-02-17,16.0,0,3.5,Kamal Deshmukh,INC,Goa
+703,"Rail Infrastructure Bill, 2018",Ordinary Bill,Railways,2018-02-05,1030,16,42,Enacted,2018-02-25,20.0,0,5.9,Sanjay Patel,BJP,Uttar Pradesh
+709,"Natural Gas Pricing Bill, 2018",Ordinary Bill,Petroleum & Natural Gas,2018-02-16,1141,16,42,Enacted,2018-04-08,51.0,0,8.0,Lalu Menon,BJP,Himachal Pradesh
+706,"Space Program Bill, 2018",Ordinary Bill,Science & Technology,2018-02-18,1065,16,42,Enacted,2018-03-24,34.0,0,3.6,Anandiben Dutta,BJP,Punjab
+707,"Cantonment Management Bill, 2018",Money Bill,Defence,2018-02-18,1004,16,42,Enacted,2018-04-09,50.0,0,5.0,Dinesh Yadav,BJP,Tamil Nadu
+718,"Special Economic Zones Bill, 2018",Ordinary Bill,Commerce & Industry,2018-02-18,1364,16,42,Pending,,,0,0.2,Bhagwat Sharma,TMC,Maharashtra
+710,"Biotechnology Regulation Bill, 2018",Ordinary Bill,Science & Technology,2018-03-01,1135,16,42,Enacted,2018-04-25,55.0,0,0.9,Ramesh Mukherjee,BJP,Odisha
+721,"Occupational Safety Bill, 2018",Financial Bill,Labour & Employment,2018-03-05,1305,16,42,Lapsed,,,0,1.8,Nitin Srivastava,INC,Assam
+708,"Goods and Services Tax Bill, 2018",Money Bill,Finance,2018-03-11,1498,16,42,Enacted,2018-04-21,41.0,0,6.6,Pawan Menon,YSRCP,Gujarat
+705,"Diplomatic Relations Bill, 2018",Ordinary Bill,External Affairs,2018-03-13,1386,16,42,Enacted,2018-03-23,10.0,0,2.2,Manoj Patil,TMC,Chhattisgarh
+702,"Panchayat Empowerment Bill, 2018",Money Bill,Rural Development,2018-03-14,1502,16,42,Enacted,2018-03-28,14.0,0,3.0,Vinod Chatterjee,JMM,Bihar
+717,"Technical Education Bill, 2018",Ordinary Bill,Education,2018-03-18,1243,16,42,Pending,,,0,1.3,Lalu Das,BJP,Maharashtra
+713,"Data Protection Bill, 2018",Constitutional Amendment Bill,Electronics & IT,2018-03-21,1401,16,42,Enacted,2018-03-27,6.0,0,3.7,Amit Verma,BJD,Kerala
+714,"Pollution Control Bill, 2018",Constitutional Amendment Bill,Environment,2018-03-26,1095,16,42,Enacted,2018-05-16,51.0,0,6.4,Hari Tiwari,BJP,West Bengal
+720,"Labour Code Bill, 2018",Ordinary Bill,Labour & Employment,2018-03-27,1265,16,42,Referred to Committee,,,1,2.4,Dinesh Gowda,BJP,Maharashtra
+704,"Real Estate Regulation Bill, 2018",Ordinary Bill,Urban Development,2018-03-29,1059,16,42,Enacted,2018-05-19,51.0,1,7.2,Rahul Rathore,BJP,Uttar Pradesh
+711,"National Health Mission Bill, 2018",Constitutional Amendment Bill,Health & Family Welfare,2018-03-29,1251,16,42,Enacted,2018-05-10,42.0,0,2.9,Ravi Pillai,BJP,Jammu & Kashmir
+719,"Defence Modernization Bill, 2018",Ordinary Bill,Defence,2018-04-01,1328,16,42,Pending,,,0,0.5,Tejashwi Reddy,AIADMK,Rajasthan
+722,"Climate Action Bill, 2018",Ordinance Replacement Bill,Environment,2018-07-18,1210,16,43,Enacted,2018-07-29,11.0,0,3.8,Ganesh Gupta,BJP,Maharashtra
+729,"Farmers Welfare Bill, 2018",Ordinary Bill,Agriculture,2018-07-24,1147,16,43,Enacted,2018-07-31,7.0,0,7.5,Prakash Nair,BJP,Uttar Pradesh
+724,"Income Tax Amendment Bill, 2018",Ordinary Bill,Finance,2018-07-25,1357,16,43,Enacted,2018-08-12,18.0,0,3.1,Rajesh Deshmukh,AIADMK,Jharkhand
+731,"Rights of Persons with Disabilities Bill, 2018",Financial Bill,Social Justice,2018-07-25,1086,16,43,Enacted,2018-08-06,12.0,0,5.3,Mahesh Iyer,BJP,Madhya Pradesh
+734,"Industrial Relations Bill, 2018",Constitutional Amendment Bill,Labour & Employment,2018-07-26,1406,16,43,Pending,,,0,0.1,Naveen Hegde,BJD,Maharashtra
+728,"Court Administration Bill, 2018",Money Bill,Law & Justice,2018-07-27,1446,16,43,Enacted,2018-08-19,23.0,0,4.0,Mahua Saxena,TDP,Tamil Nadu
+727,"Digital India Bill, 2018",Ordinance Replacement Bill,Electronics & IT,2018-07-29,1220,16,43,Enacted,2018-08-09,11.0,0,0.9,Krishna Nair,BJP,Madhya Pradesh
+723,"Arbitration Amendment Bill, 2018",Money Bill,Law & Justice,2018-07-31,1085,16,43,Enacted,2018-08-05,5.0,0,1.6,Brij Joshi,BJP,Odisha
+730,"Biotechnology Regulation Bill, 2018",Financial Bill,Science & Technology,2018-08-02,1231,16,43,Enacted,2018-08-24,22.0,0,6.0,Kishore Rathore,BJP,Chhattisgarh
+726,"Drug Regulation Bill, 2018",Ordinance Replacement Bill,Health & Family Welfare,2018-08-03,1286,16,43,Enacted,2018-08-11,8.0,0,2.8,Ramesh Singh,INC,Odisha
+735,"Digital India Bill, 2018",Financial Bill,Electronics & IT,2018-08-03,1118,16,43,Pending,,,0,1.4,Gopal Das,BJP,West Bengal
+725,"Energy Security Bill, 2018",Ordinary Bill,Petroleum & Natural Gas,2018-08-04,1420,16,43,Enacted,2018-08-08,4.0,0,4.0,Pappu Nair,SHS,West Bengal
+732,"Smart Cities Bill, 2018",Ordinary Bill,Urban Development,2018-08-04,1038,16,43,Enacted,2018-08-24,20.0,0,3.3,Nitin Das,BJP,Andhra Pradesh
+733,"Real Estate Regulation Bill, 2018",Financial Bill,Urban Development,2018-08-04,1402,16,43,Enacted,2018-08-08,4.0,1,6.5,Ganesh Gowda,BJD,Kerala
+740,"Anti-Discrimination Bill, 2018",Constitutional Amendment Bill,Social Justice,2018-12-14,1467,16,44,Enacted,2018-12-17,3.0,0,5.3,Mukesh Gupta,SP,Assam
+741,"Railway Safety Bill, 2018",Money Bill,Railways,2018-12-14,1263,16,44,Enacted,2018-12-21,7.0,0,4.5,Manoj Nair,BJP,Uttar Pradesh
+737,"Occupational Safety Bill, 2018",Ordinary Bill,Labour & Employment,2018-12-20,1177,16,44,Enacted,2019-01-08,19.0,0,7.3,Suresh Joshi,BJP,Karnataka
+743,"National Education Policy Bill, 2018",Ordinary Bill,Education,2018-12-21,1246,16,44,Enacted,2019-01-08,18.0,0,4.8,Akhilesh Choudhary,BJP,Maharashtra
+739,"Atomic Energy Bill, 2018",Constitutional Amendment Bill,Science & Technology,2018-12-22,1112,16,44,Enacted,2019-01-16,25.0,0,1.0,Locket Kumar,BJP,Maharashtra
+745,"International Cooperation Bill, 2018",Ordinance Replacement Bill,External Affairs,2018-12-28,1090,16,44,Enacted,2019-01-23,26.0,0,7.7,Naveen Iyer,BJP,West Bengal
+746,"Arbitration Amendment Bill, 2018",Ordinance Replacement Bill,Law & Justice,2018-12-28,1291,16,44,Pending,,,0,0.3,Shyam Rathore,INC,Rajasthan
+742,"Legal Aid Bill, 2018",Constitutional Amendment Bill,Law & Justice,2018-12-29,1264,16,44,Enacted,2019-01-19,21.0,0,3.7,Mulayam Reddy,BJP,Andhra Pradesh
+747,"Defence Modernization Bill, 2018",Ordinance Replacement Bill,Defence,2018-12-31,1484,16,44,Pending,,,0,0.6,Pradeep Srivastava,CPIM,Tamil Nadu
+738,"Drug Regulation Bill, 2018",Ordinary Bill,Health & Family Welfare,2019-01-01,1423,16,44,Enacted,2019-01-15,14.0,0,2.5,Vijay Saxena,SHS,Uttar Pradesh
+744,"Armed Forces Tribunal Bill, 2018",Constitutional Amendment Bill,Defence,2019-01-01,1415,16,44,Enacted,2019-01-08,7.0,0,2.4,Vijay Choudhary,BJD,Himachal Pradesh
+736,"Foreign Trade Bill, 2018",Ordinary Bill,Commerce & Industry,2019-01-02,1036,16,44,Enacted,2019-01-30,28.0,0,5.3,Ramesh Kumar,BJP,Bihar
+748,"Petroleum Regulation Bill, 2019",Ordinance Replacement Bill,Petroleum & Natural Gas,2019-02-01,1075,16,45,Enacted,2019-02-13,12.0,0,4.7,Suresh Hegde,BJP,Chhattisgarh
+749,"Defence Modernization Bill, 2019",Constitutional Amendment Bill,Defence,2019-02-01,1009,16,45,Enacted,2019-02-06,5.0,0,2.2,Prakash Verma,BJP,Meghalaya
+755,"Defence Modernization Bill, 2019",Ordinary Bill,Defence,2019-02-01,1419,16,45,Pending,,,1,1.4,Vivek Chatterjee,SHS,Maharashtra
+752,"Competition Law Bill, 2019",Ordinary Bill,Commerce & Industry,2019-02-02,1460,16,45,Enacted,2019-02-09,7.0,0,1.0,Kishore Jha,TRS,Uttar Pradesh
+754,"Real Estate Regulation Bill, 2019",Ordinary Bill,Urban Development,2019-02-03,1427,16,45,Pending,,,0,1.3,Prakash Das,SHS,Haryana
+753,"Space Program Bill, 2019",Ordinance Replacement Bill,Science & Technology,2019-02-04,1403,16,45,Enacted,2019-02-08,4.0,0,4.9,Priyanka Patil,BJD,Gujarat
+750,"International Cooperation Bill, 2019",Ordinary Bill,External Affairs,2019-02-08,1016,16,45,Enacted,2019-02-17,9.0,1,3.3,Pradeep Das,BJP,Uttar Pradesh
+751,"Rural Housing Bill, 2019",Money Bill,Rural Development,2019-02-08,1419,16,45,Enacted,2019-02-17,9.0,0,1.4,Vivek Chatterjee,SHS,Maharashtra
+762,"Mental Healthcare Bill, 2019",Money Bill,Health & Family Welfare,2019-06-17,1632,17,46,Enacted,2019-07-23,36.0,0,2.3,Dinesh Dubey,BJP,Haryana
+782,"Treaties and Agreements Bill, 2019",Money Bill,External Affairs,2019-06-17,1622,17,46,Enacted,2019-07-29,42.0,0,1.8,Kishore Sharma,BJP,Gujarat
+785,"Natural Gas Pricing Bill, 2019",Money Bill,Petroleum & Natural Gas,2019-06-17,1599,17,46,Pending,,,0,1.1,Hari Deshmukh,BJP,Karnataka
+774,"Climate Action Bill, 2019",Constitutional Amendment Bill,Environment,2019-06-19,1513,17,46,Enacted,2019-07-12,23.0,0,3.8,Tejashwi Dutta,BJP,Odisha
+781,"Space Program Bill, 2019",Ordinary Bill,Science & Technology,2019-06-21,1571,17,46,Enacted,2019-06-27,6.0,0,6.4,Pradeep Deshmukh,BJP,Chhattisgarh
+758,"Social Security Bill, 2019",Ordinary Bill,Labour & Employment,2019-06-22,1741,17,46,Enacted,2019-08-09,48.0,0,1.2,Tejashwi Chatterjee,BJP,Andhra Pradesh
+767,"Labour Code Bill, 2019",Ordinary Bill,Labour & Employment,2019-06-22,1888,17,46,Enacted,2019-07-30,38.0,0,6.9,Prakash Joshi,DMK,Gujarat
+783,"Diplomatic Relations Bill, 2019",Ordinary Bill,External Affairs,2019-06-22,1743,17,46,Enacted,2019-08-11,50.0,0,7.1,Mahesh Choudhary,BJP,Kerala
+770,"Industrial Relations Bill, 2019",Constitutional Amendment Bill,Labour & Employment,2019-06-23,1659,17,46,Enacted,2019-07-30,37.0,0,5.5,Ashok Choudhary,BJP,Bihar
+773,"Court Administration Bill, 2019",Ordinary Bill,Law & Justice,2019-06-25,1811,17,46,Enacted,2019-07-04,9.0,0,6.7,Smriti Thakur,BJP,Maharashtra
+777,"Scheduled Castes Protection Bill, 2019",Ordinary Bill,Social Justice,2019-06-25,1692,17,46,Enacted,2019-07-15,20.0,0,6.9,Ganesh Deshmukh,BJP,Tamil Nadu
+784,"Scheduled Castes Protection Bill, 2019",Constitutional Amendment Bill,Social Justice,2019-06-25,1951,17,46,Referred to Committee,,,1,1.2,Supriya Pandey,JDU,Andhra Pradesh
+787,"Maternity Benefit Bill, 2019",Money Bill,Women & Child Development,2019-06-30,1994,17,46,Pending,,,0,0.3,Dimple Pillai,TRS,West Bengal
+776,"Goods and Services Tax Bill, 2019",Money Bill,Finance,2019-07-01,1565,17,46,Enacted,2019-08-18,48.0,0,7.2,Pappu Rathore,BJP,Odisha
+765,"Labour Code Bill, 2019",Money Bill,Labour & Employment,2019-07-02,1952,17,46,Enacted,2019-07-13,11.0,1,0.7,Kishore Deshmukh,JDU,Himachal Pradesh
+780,"Drug Regulation Bill, 2019",Financial Bill,Health & Family Welfare,2019-07-02,1909,17,46,Enacted,2019-07-10,8.0,0,1.5,Satish Choudhary,TMC,Kerala
+761,"Child Rights Bill, 2019",Ordinary Bill,Women & Child Development,2019-07-05,1925,17,46,Enacted,2019-08-12,38.0,0,1.6,Diya Dubey,YSRCP,Tamil Nadu
+768,"National Education Policy Bill, 2019",Constitutional Amendment Bill,Education,2019-07-10,1631,17,46,Enacted,2019-08-03,24.0,0,4.3,Naresh Shah,BJP,Uttar Pradesh
+775,"Petroleum Regulation Bill, 2019",Ordinary Bill,Petroleum & Natural Gas,2019-07-10,1529,17,46,Enacted,2019-08-13,34.0,0,6.7,Mohan Shah,BJP,Maharashtra
+764,"National Security Bill, 2019",Constitutional Amendment Bill,Home Affairs,2019-07-14,1976,17,46,Enacted,2019-07-28,14.0,0,3.2,Renu Verma,BJD,Tamil Nadu
+772,"Medical Education Bill, 2019",Money Bill,Health & Family Welfare,2019-07-17,1565,17,46,Enacted,2019-08-10,24.0,1,4.3,Pappu Rathore,BJP,Odisha
+779,"Criminal Law Amendment Bill, 2019",Ordinary Bill,Home Affairs,2019-07-20,1698,17,46,Enacted,2019-09-02,44.0,0,7.6,Ajay Chauhan,BJP,Tamil Nadu
+759,"Foreign Trade Bill, 2019",Constitutional Amendment Bill,Commerce & Industry,2019-07-21,1786,17,46,Enacted,2019-08-13,23.0,0,1.3,Mulayam Naidu,BJP,Tamil Nadu
+786,"Rural Housing Bill, 2019",Constitutional Amendment Bill,Rural Development,2019-07-22,1990,17,46,Pending,,,0,0.4,Rama Dubey,SP,Tamil Nadu
+756,"Court Administration Bill, 2019",Ordinance Replacement Bill,Law & Justice,2019-07-24,1531,17,46,Enacted,2019-08-20,27.0,1,3.8,Vijay Banerjee,BJP,Odisha
+771,"Judicial Appointments Bill, 2019",Money Bill,Law & Justice,2019-07-24,1692,17,46,Enacted,2019-08-21,28.0,0,7.5,Ganesh Deshmukh,BJP,Tamil Nadu
+760,"Renewable Energy Bill, 2019",Ordinary Bill,Power,2019-07-26,1710,17,46,Enacted,2019-07-29,3.0,0,3.3,Vivek Srivastava,BJP,Tamil Nadu
+778,"MGNREGA Amendment Bill, 2019",Ordinance Replacement Bill,Rural Development,2019-07-26,1797,17,46,Enacted,2019-08-18,23.0,0,7.2,Aparajita Swamy,BJP,Bihar
+766,"Climate Action Bill, 2019",Constitutional Amendment Bill,Environment,2019-07-27,1702,17,46,Enacted,2019-09-01,36.0,0,4.8,Sandeep Mukherjee,BJP,Jammu & Kashmir
+757,"Insolvency Code Bill, 2019",Ordinary Bill,Finance,2019-07-29,1524,17,46,Enacted,2019-08-25,27.0,1,3.7,Gopal Jha,BJP,Uttar Pradesh
+763,"Municipal Governance Bill, 2019",Ordinance Replacement Bill,Urban Development,2019-07-29,1883,17,46,Enacted,2019-09-11,44.0,0,4.1,Deepak Mishra,DMK,Uttar Pradesh
+769,"Rights of Persons with Disabilities Bill, 2019",Ordinary Bill,Social Justice,2019-08-01,1814,17,46,Enacted,2019-08-09,8.0,0,5.5,Ravi Mishra,INC,Bihar
+801,"Special Economic Zones Bill, 2019",Money Bill,Commerce & Industry,2019-11-19,1535,17,47,Enacted,2019-12-13,24.0,0,5.8,Gopal Deshmukh,BJP,Uttar Pradesh
+788,"Armed Forces Tribunal Bill, 2019",Constitutional Amendment Bill,Defence,2019-11-20,1655,17,47,Enacted,2019-12-12,22.0,0,6.4,Tejashwi Choudhary,BJP,Gujarat
+799,"Immigration Control Bill, 2019",Ordinance Replacement Bill,Home Affairs,2019-11-21,1613,17,47,Enacted,2019-12-01,10.0,1,1.2,Bhagwat Patil,BJP,Andhra Pradesh
+800,"Anti-Discrimination Bill, 2019",Ordinance Replacement Bill,Social Justice,2019-11-21,1847,17,47,Enacted,2019-12-13,22.0,1,7.9,Prakash Menon,INC,Tripura
+790,"Banking Regulation Bill, 2019",Ordinary Bill,Finance,2019-11-22,1923,17,47,Enacted,2019-12-06,14.0,0,6.3,Nand Ghosh,YSRCP,Uttar Pradesh
+803,"Criminal Law Amendment Bill, 2019",Money Bill,Home Affairs,2019-11-23,1571,17,47,Pending,,,0,1.2,Pradeep Deshmukh,BJP,Chhattisgarh
+792,"Rights of Persons with Disabilities Bill, 2019",Ordinary Bill,Social Justice,2019-11-25,1572,17,47,Enacted,2019-12-08,13.0,0,7.0,Hari Pillai,BJP,Arunachal Pradesh
+791,"Data Protection Bill, 2019",Ordinary Bill,Electronics & IT,2019-11-27,1879,17,47,Enacted,2019-12-06,9.0,0,7.8,Mahesh Reddy,DMK,Kerala
+798,"Electricity Amendment Bill, 2019",Ordinary Bill,Power,2019-11-28,1827,17,47,Enacted,2019-12-11,13.0,0,1.3,Manoj Verma,INC,Odisha
+802,"Social Security Bill, 2019",Ordinance Replacement Bill,Labour & Employment,2019-11-28,1692,17,47,Pending,,,1,1.1,Ganesh Deshmukh,BJP,Tamil Nadu
+797,"Renewable Energy Bill, 2019",Ordinary Bill,Power,2019-11-29,1520,17,47,Enacted,2019-12-14,15.0,0,1.7,Kirron Sharma,BJP,Bihar
+793,"Social Security Bill, 2019",Ordinance Replacement Bill,Labour & Employment,2019-12-01,1735,17,47,Enacted,2019-12-05,4.0,0,6.1,Mukesh Bose,BJP,Karnataka
+796,"Railway Budget Integration Bill, 2019",Ordinary Bill,Railways,2019-12-02,1970,17,47,Enacted,2019-12-13,11.0,0,5.8,Brij Banerjee,BJD,West Bengal
+794,"Court Administration Bill, 2019",Ordinance Replacement Bill,Law & Justice,2019-12-04,1836,17,47,Enacted,2019-12-13,9.0,0,4.6,Rahul Dutta,INC,West Bengal
+789,"Smart Cities Bill, 2019",Constitutional Amendment Bill,Urban Development,2019-12-05,1583,17,47,Enacted,2019-12-10,5.0,0,2.1,Suresh Yadav,BJP,West Bengal
+795,"Cybersecurity Bill, 2019",Ordinance Replacement Bill,Electronics & IT,2019-12-08,1559,17,47,Enacted,2019-12-20,12.0,0,3.5,Pradeep Chatterjee,BJP,Bihar
+813,"Climate Action Bill, 2020",Ordinary Bill,Environment,2020-02-03,1524,17,48,Enacted,2020-03-03,29.0,0,7.7,Gopal Jha,BJP,Uttar Pradesh
+811,"Space Program Bill, 2020",Money Bill,Science & Technology,2020-02-06,1689,17,48,Enacted,2020-02-23,17.0,0,7.9,Dinesh Pandey,BJP,West Bengal
+819,"Land Reform Bill, 2020",Ordinary Bill,Agriculture,2020-02-08,1771,17,48,Enacted,2020-03-07,28.0,0,1.9,Sandeep Joshi,BJP,Uttar Pradesh
+818,"Railway Budget Integration Bill, 2020",Ordinary Bill,Railways,2020-02-10,2016,17,48,Enacted,2020-03-24,43.0,1,3.1,Vijay Patel,TDP,Jharkhand
+823,"Diplomatic Relations Bill, 2020",Ordinary Bill,External Affairs,2020-02-14,1853,17,48,Pending,,,0,0.1,Priyanka Menon,INC,Telangana
+812,"Space Program Bill, 2020",Ordinary Bill,Science & Technology,2020-02-15,1557,17,48,Enacted,2020-03-12,26.0,0,5.6,Krishna Ghosh,BJP,Tamil Nadu
+816,"Crop Insurance Bill, 2020",Money Bill,Agriculture,2020-02-18,1894,17,48,Enacted,2020-03-11,22.0,0,4.9,Akhilesh Gupta,TMC,Tamil Nadu
+807,"Anti-Discrimination Bill, 2020",Money Bill,Social Justice,2020-02-22,1539,17,48,Enacted,2020-04-10,48.0,0,6.1,Baldev Sharma,BJP,Odisha
+808,"Information Technology Amendment Bill, 2020",Ordinary Bill,Electronics & IT,2020-02-25,1822,17,48,Enacted,2020-03-17,21.0,0,7.7,Shyam Shah,INC,Odisha
+806,"Insolvency Code Bill, 2020",Ordinary Bill,Finance,2020-03-02,1643,17,48,Enacted,2020-03-11,9.0,0,6.2,Jagdish Mishra,BJP,Uttar Pradesh
+817,"Information Technology Amendment Bill, 2020",Ordinary Bill,Electronics & IT,2020-03-02,1671,17,48,Enacted,2020-04-03,32.0,0,3.3,Pappu Dutta,BJP,Tamil Nadu
+822,"Wildlife Protection Bill, 2020",Ordinary Bill,Environment,2020-03-05,1630,17,48,Pending,,,1,0.5,Sushma Shah,BJP,Uttarakhand
+814,"Police Reform Bill, 2020",Money Bill,Home Affairs,2020-03-06,1960,17,48,Enacted,2020-03-12,6.0,0,1.1,Amit Thakur,JDU,Karnataka
+809,"Citizenship Amendment Bill, 2020",Money Bill,Home Affairs,2020-03-08,1543,17,48,Enacted,2020-03-18,10.0,0,0.5,Kamal Rathore,BJP,Jharkhand
+810,"Land Reform Bill, 2020",Ordinary Bill,Agriculture,2020-03-10,1584,17,48,Enacted,2020-04-26,47.0,0,7.8,Mohan Rao,BJP,Bihar
+805,"Drug Regulation Bill, 2020",Ordinance Replacement Bill,Health & Family Welfare,2020-03-12,1858,17,48,Enacted,2020-04-27,46.0,0,5.6,Nitin Chatterjee,INC,Maharashtra
+820,"National Health Mission Bill, 2020",Money Bill,Health & Family Welfare,2020-03-13,1826,17,48,Pending,,,0,0.3,Sonia Tiwari,INC,Telangana
+804,"Citizenship Amendment Bill, 2020",Ordinance Replacement Bill,Home Affairs,2020-03-15,1730,17,48,Enacted,2020-03-21,6.0,0,1.1,Sachin Patel,BJP,Maharashtra
+815,"Real Estate Regulation Bill, 2020",Ordinary Bill,Urban Development,2020-03-15,1639,17,48,Enacted,2020-04-02,18.0,0,8.0,Sandeep Saxena,BJP,West Bengal
+821,"Railway Safety Bill, 2020",Ordinary Bill,Railways,2020-03-18,1558,17,48,Pending,,,0,1.0,Brij Joshi,BJP,Rajasthan
+828,"Immigration Control Bill, 2020",Money Bill,Home Affairs,2020-09-14,1676,17,49,Enacted,2020-09-20,6.0,0,1.4,Pradeep Dutta,BJP,Uttar Pradesh
+831,"Immigration Control Bill, 2020",Ordinary Bill,Home Affairs,2020-09-14,1958,17,49,Enacted,2020-09-20,6.0,0,1.3,Krishna Nair,JDU,Jharkhand
+833,"Smart Cities Bill, 2020",Financial Bill,Urban Development,2020-09-14,1562,17,49,Enacted,2020-09-20,6.0,1,4.7,Pradeep Chauhan,BJP,Uttar Pradesh
+836,"Railway Budget Integration Bill, 2020",Ordinance Replacement Bill,Railways,2020-09-14,1999,17,49,Enacted,2020-09-21,7.0,0,1.5,Naresh Gupta,TRS,Delhi
+838,"University Grants Bill, 2020",Ordinary Bill,Education,2020-09-14,1727,17,49,Enacted,2020-09-19,5.0,0,2.6,Shyam Mukherjee,BJP,Jharkhand
+826,"Labour Code Bill, 2020",Ordinary Bill,Labour & Employment,2020-09-15,1519,17,49,Enacted,2020-09-21,6.0,0,5.5,Ramesh Iyer,BJP,Kerala
+840,"National Education Policy Bill, 2020",Ordinary Bill,Education,2020-09-15,1645,17,49,Pending,,,0,1.1,Mulayam Mishra,BJP,Telangana
+841,"Right to Education Amendment Bill, 2020",Ordinary Bill,Education,2020-09-15,1709,17,49,Referred to Committee,,,1,2.1,Deepak Rao,BJP,Kerala
+839,"National Education Policy Bill, 2020",Ordinary Bill,Education,2020-09-16,1521,17,49,Enacted,2020-09-23,7.0,0,5.0,Prakash Srivastava,BJP,Tamil Nadu
+829,"Information Technology Amendment Bill, 2020",Ordinary Bill,Electronics & IT,2020-09-17,1686,17,49,Enacted,2020-09-25,8.0,1,7.7,Naresh Patel,BJP,Kerala
+824,"Rights of Persons with Disabilities Bill, 2020",Financial Bill,Social Justice,2020-09-18,1842,17,49,Enacted,2020-09-25,7.0,0,6.4,Ramesh Mishra,INC,Andhra Pradesh
+825,"Petroleum Regulation Bill, 2020",Ordinary Bill,Petroleum & Natural Gas,2020-09-18,1682,17,49,Enacted,2020-09-26,8.0,0,5.0,Bhagwat Mukherjee,BJP,Uttar Pradesh
+827,"Right to Education Amendment Bill, 2020",Ordinary Bill,Education,2020-09-18,1985,17,49,Enacted,2020-09-22,4.0,0,1.1,Suresh Srivastava,BSP,Maharashtra
+830,"Diplomatic Relations Bill, 2020",Ordinance Replacement Bill,External Affairs,2020-09-18,2011,17,49,Enacted,2020-09-27,9.0,0,1.4,Rajesh Reddy,AIADMK,Mizoram
+832,"Agricultural Marketing Bill, 2020",Ordinary Bill,Agriculture,2020-09-18,1985,17,49,Enacted,2020-09-21,3.0,0,6.0,Suresh Srivastava,BSP,Maharashtra
+834,"Railway Safety Bill, 2020",Ordinary Bill,Railways,2020-09-18,1895,17,49,Enacted,2020-09-27,9.0,0,2.1,Sonia Patel,TMC,Uttar Pradesh
+835,"Electricity Amendment Bill, 2020",Ordinary Bill,Power,2020-09-18,1793,17,49,Enacted,2020-09-24,6.0,0,7.2,Pradeep Pillai,BJP,Tamil Nadu
+837,"National Health Mission Bill, 2020",Ordinary Bill,Health & Family Welfare,2020-09-18,1745,17,49,Enacted,2020-09-22,4.0,0,5.1,Nitin Choudhary,BJP,Uttar Pradesh
+850,"Occupational Safety Bill, 2021",Ordinance Replacement Bill,Labour & Employment,2021-01-31,1667,17,50,Enacted,2021-02-27,27.0,0,2.3,Dinesh Banerjee,BJP,Uttar Pradesh
+848,"Industrial Relations Bill, 2021",Ordinary Bill,Labour & Employment,2021-02-03,1940,17,50,Enacted,2021-03-29,54.0,0,7.0,Sanjay Deshmukh,SHS,Jammu & Kashmir
+845,"International Cooperation Bill, 2021",Ordinary Bill,External Affairs,2021-02-08,1586,17,50,Enacted,2021-03-21,41.0,0,1.2,Meira Singh,BJP,Telangana
+854,"Mental Healthcare Bill, 2021",Ordinary Bill,Health & Family Welfare,2021-02-08,1631,17,50,Enacted,2021-03-07,27.0,0,1.5,Naresh Shah,BJP,Uttar Pradesh
+861,"Farmers Welfare Bill, 2021",Constitutional Amendment Bill,Agriculture,2021-02-13,2022,17,50,Lapsed,,,0,1.5,Vivek Mehta,IND,West Bengal
+855,"Diplomatic Relations Bill, 2021",Ordinance Replacement Bill,External Affairs,2021-02-14,1862,17,50,Enacted,2021-03-02,16.0,0,6.4,Manoj Kumar,INC,Assam
+859,"Arbitration Amendment Bill, 2021",Ordinary Bill,Law & Justice,2021-02-19,1799,17,50,Enacted,2021-04-14,54.0,0,2.3,Gopal Bose,BJP,Rajasthan
+849,"Smart Cities Bill, 2021",Ordinary Bill,Urban Development,2021-02-21,1938,17,50,Enacted,2021-03-21,28.0,0,4.7,Vivek Kumar,SHS,Uttar Pradesh
+844,"Rights of Persons with Disabilities Bill, 2021",Ordinary Bill,Social Justice,2021-02-23,1646,17,50,Enacted,2021-04-04,40.0,0,1.2,Brij Tiwari,BJP,Maharashtra
+851,"International Cooperation Bill, 2021",Ordinary Bill,External Affairs,2021-02-23,1804,17,50,Enacted,2021-03-21,26.0,0,3.2,Gopal Srivastava,BJP,Kerala
+863,"Real Estate Regulation Bill, 2021",Constitutional Amendment Bill,Urban Development,2021-02-23,1854,17,50,Pending,,,0,1.2,Bhagwat Naidu,INC,Tamil Nadu
+852,"Court Administration Bill, 2021",Money Bill,Law & Justice,2021-02-26,1824,17,50,Enacted,2021-03-28,30.0,0,3.4,Vinod Pandey,INC,West Bengal
+842,"Budget Finance Bill, 2021",Financial Bill,Finance,2021-03-02,1927,17,50,Enacted,2021-03-10,8.0,0,3.6,Sunil Rathore,YSRCP,Maharashtra
+853,"Electricity Amendment Bill, 2021",Financial Bill,Power,2021-03-06,1896,17,50,Enacted,2021-04-04,29.0,0,3.1,Kishore Mishra,TMC,Tamil Nadu
+846,"Real Estate Regulation Bill, 2021",Ordinary Bill,Urban Development,2021-03-08,1734,17,50,Enacted,2021-03-13,5.0,0,7.0,Ramesh Menon,BJP,Uttar Pradesh
+857,"Biotechnology Regulation Bill, 2021",Ordinary Bill,Science & Technology,2021-03-08,1928,17,50,Enacted,2021-04-23,46.0,0,5.1,Rahul Thakur,YSRCP,Maharashtra
+860,"Scheduled Castes Protection Bill, 2021",Ordinance Replacement Bill,Social Justice,2021-03-12,1777,17,50,Lapsed,,,0,1.2,Pradeep Thakur,BJP,Maharashtra
+843,"Legal Aid Bill, 2021",Ordinary Bill,Law & Justice,2021-03-13,1747,17,50,Enacted,2021-05-07,55.0,0,0.9,Hari Srivastava,BJP,Jharkhand
+856,"Biotechnology Regulation Bill, 2021",Ordinary Bill,Science & Technology,2021-03-13,1551,17,50,Enacted,2021-03-25,12.0,0,1.3,Amit Nair,BJP,Kerala
+858,"University Grants Bill, 2021",Financial Bill,Education,2021-03-15,1900,17,50,Enacted,2021-03-23,8.0,0,5.4,Prakash Mukherjee,TMC,Tamil Nadu
+862,"Labour Code Bill, 2021",Ordinary Bill,Labour & Employment,2021-03-16,1786,17,50,Pending,,,0,1.2,Mulayam Naidu,BJP,Tamil Nadu
+847,"Defence Modernization Bill, 2021",Ordinary Bill,Defence,2021-03-17,1907,17,50,Enacted,2021-04-23,37.0,1,6.7,Pradeep Rao,TMC,Karnataka
+871,"Data Protection Bill, 2021",Ordinance Replacement Bill,Electronics & IT,2021-07-22,1568,17,51,Pending,,,0,0.5,Sanjay Joshi,BJP,Telangana
+873,"Municipal Governance Bill, 2021",Constitutional Amendment Bill,Urban Development,2021-07-24,1968,17,51,Lapsed,,,0,0.4,Ajay Banerjee,BJD,Chhattisgarh
+869,"Police Reform Bill, 2021",Ordinance Replacement Bill,Home Affairs,2021-07-27,1632,17,51,Lapsed,,,0,0.9,Dinesh Dubey,BJP,Haryana
+867,"Natural Gas Pricing Bill, 2021",Ordinance Replacement Bill,Petroleum & Natural Gas,2021-07-28,1919,17,51,Enacted,2021-08-16,19.0,0,1.2,Jagdish Rathore,YSRCP,West Bengal
+870,"Arbitration Amendment Bill, 2021",Ordinary Bill,Law & Justice,2021-07-28,1711,17,51,Lapsed,,,0,1.4,Mohan Menon,BJP,Uttarakhand
+866,"Arbitration Amendment Bill, 2021",Ordinary Bill,Law & Justice,2021-07-29,1519,17,51,Enacted,2021-08-10,12.0,0,3.3,Ramesh Iyer,BJP,Kerala
+868,"Electricity Amendment Bill, 2021",Ordinary Bill,Power,2021-07-30,1756,17,51,Pending,,,0,1.3,Krishna Swamy,BJP,Madhya Pradesh
+864,"Agricultural Marketing Bill, 2021",Ordinance Replacement Bill,Agriculture,2021-08-01,1788,17,51,Enacted,2021-08-15,14.0,0,4.7,Vivek Hegde,BJP,Andhra Pradesh
+872,"Anti-Discrimination Bill, 2021",Ordinary Bill,Social Justice,2021-08-02,1635,17,51,Pending,,,1,1.1,Dinesh Iyer,BJP,Assam
+865,"Occupational Safety Bill, 2021",Ordinance Replacement Bill,Labour & Employment,2021-08-04,1724,17,51,Enacted,2021-08-19,15.0,1,7.7,Locket Rao,BJP,Maharashtra
+874,"International Cooperation Bill, 2021",Ordinary Bill,External Affairs,2021-12-04,1797,17,52,Enacted,2021-12-13,9.0,0,3.2,Aparajita Swamy,BJP,Bihar
+876,"Goods and Services Tax Bill, 2021",Ordinary Bill,Finance,2021-12-04,1931,17,52,Enacted,2021-12-27,23.0,0,7.5,Kamal Srivastava,YSRCP,Karnataka
+881,"Medical Education Bill, 2021",Ordinary Bill,Health & Family Welfare,2021-12-04,1710,17,52,Enacted,2021-12-17,13.0,0,4.0,Vivek Srivastava,BJP,Tamil Nadu
+883,"Labour Code Bill, 2021",Ordinary Bill,Labour & Employment,2021-12-04,1865,17,52,Referred to Committee,,,1,1.6,Jagdish Jha,INC,Assam
+878,"Social Security Bill, 2021",Ordinary Bill,Labour & Employment,2021-12-05,1574,17,52,Enacted,2021-12-22,17.0,0,0.5,Smriti Gupta,BJP,Uttar Pradesh
+877,"Rail Infrastructure Bill, 2021",Constitutional Amendment Bill,Railways,2021-12-06,1951,17,52,Enacted,2021-12-23,17.0,0,4.0,Supriya Pandey,JDU,Andhra Pradesh
+882,"Armed Forces Tribunal Bill, 2021",Ordinary Bill,Defence,2021-12-08,1733,17,52,Pending,,,0,1.2,Shyam Nair,BJP,Gujarat
+879,"Budget Finance Bill, 2021",Money Bill,Finance,2021-12-10,1575,17,52,Enacted,2021-12-17,7.0,0,6.6,Nand Srivastava,BJP,Chhattisgarh
+885,"Digital India Bill, 2021",Ordinary Bill,Electronics & IT,2021-12-10,1729,17,52,Pending,,,0,1.4,Suresh Kumar,BJP,Madhya Pradesh
+884,"Wildlife Protection Bill, 2021",Ordinary Bill,Environment,2021-12-11,2007,17,52,Pending,,,0,0.9,Bhagwat Pandey,NCP,Maharashtra
+875,"Mental Healthcare Bill, 2021",Ordinance Replacement Bill,Health & Family Welfare,2021-12-15,2021,17,52,Enacted,2022-01-01,17.0,0,2.4,Amit Srivastava,IND,Tamil Nadu
+880,"National Security Bill, 2021",Ordinary Bill,Home Affairs,2021-12-15,2006,17,52,Enacted,2021-12-19,4.0,0,0.8,Renu Patil,NCP,Bihar
+899,"Judicial Appointments Bill, 2022",Constitutional Amendment Bill,Law & Justice,2022-01-31,1823,17,53,Enacted,2022-04-06,65.0,0,5.5,Naveen Swamy,INC,Uttar Pradesh
+898,"Information Technology Amendment Bill, 2022",Ordinance Replacement Bill,Electronics & IT,2022-02-07,2014,17,53,Enacted,2022-02-17,10.0,0,2.5,Pappu Kumar,SAD,Bihar
+900,"Cantonment Management Bill, 2022",Money Bill,Defence,2022-02-09,1905,17,53,Lapsed,,,0,1.4,Kavita Pandey,TMC,Assam
+889,"Space Program Bill, 2022",Ordinary Bill,Science & Technology,2022-02-11,1634,17,53,Enacted,2022-04-04,52.0,0,5.1,Rahul Deshmukh,BJP,Bihar
+890,"MGNREGA Amendment Bill, 2022",Constitutional Amendment Bill,Rural Development,2022-02-12,1638,17,53,Enacted,2022-04-04,51.0,1,0.8,Vijay Choudhary,BJP,Gujarat
+888,"Child Rights Bill, 2022",Ordinary Bill,Women & Child Development,2022-02-22,1561,17,53,Enacted,2022-03-01,7.0,1,4.0,Kirron Mukherjee,BJP,Lakshadweep
+896,"Drug Regulation Bill, 2022",Ordinary Bill,Health & Family Welfare,2022-02-24,1856,17,53,Enacted,2022-03-22,26.0,0,6.7,Dinesh Saxena,INC,Uttar Pradesh
+903,"National Health Mission Bill, 2022",Ordinary Bill,Health & Family Welfare,2022-02-27,1861,17,53,Pending,,,0,0.2,Sushma Jha,INC,Uttar Pradesh
+893,"Occupational Safety Bill, 2022",Ordinary Bill,Labour & Employment,2022-02-28,1732,17,53,Enacted,2022-04-05,36.0,0,1.5,Shyam Kumar,BJP,Gujarat
+887,"National Security Bill, 2022",Ordinary Bill,Home Affairs,2022-03-02,1743,17,53,Enacted,2022-04-02,31.0,0,6.4,Mahesh Choudhary,BJP,Kerala
+901,"Mental Healthcare Bill, 2022",Money Bill,Health & Family Welfare,2022-03-04,1995,17,53,Pending,,,0,0.4,Kishore Singh,TRS,Bihar
+886,"Data Protection Bill, 2022",Ordinary Bill,Electronics & IT,2022-03-12,1689,17,53,Enacted,2022-05-10,59.0,0,2.2,Dinesh Pandey,BJP,West Bengal
+891,"Right to Education Amendment Bill, 2022",Ordinary Bill,Education,2022-03-13,1698,17,53,Enacted,2022-04-13,31.0,0,7.2,Ajay Chauhan,BJP,Tamil Nadu
+895,"Arbitration Amendment Bill, 2022",Ordinary Bill,Law & Justice,2022-03-14,1699,17,53,Enacted,2022-04-05,22.0,0,5.9,Jagdish Patil,BJP,Maharashtra
+902,"Climate Action Bill, 2022",Ordinary Bill,Environment,2022-03-18,1585,17,53,Pending,,,0,0.6,Rahul Patil,BJP,Karnataka
+892,"Diplomatic Relations Bill, 2022",Money Bill,External Affairs,2022-03-25,1775,17,53,Enacted,2022-05-22,58.0,0,7.4,Jagdish Thakur,BJP,Bihar
+897,"Agricultural Marketing Bill, 2022",Money Bill,Agriculture,2022-03-29,2001,17,53,Enacted,2022-05-20,52.0,0,2.3,Sachin Pillai,TRS,Haryana
+894,"University Grants Bill, 2022",Ordinance Replacement Bill,Education,2022-03-30,1810,17,53,Enacted,2022-04-04,5.0,0,5.3,Nand Kumar,BJP,West Bengal
+910,"Right to Education Amendment Bill, 2022",Money Bill,Education,2022-07-18,1997,17,54,Pending,,,0,0.9,Dharmendra Joshi,TRS,Uttar Pradesh
+913,"Medical Education Bill, 2022",Ordinary Bill,Health & Family Welfare,2022-07-19,1868,17,54,Pending,,,1,0.6,Mahesh Chauhan,DMK,Goa
+904,"Railway Budget Integration Bill, 2022",Ordinary Bill,Railways,2022-07-20,1727,17,54,Enacted,2022-08-10,21.0,0,5.9,Shyam Mukherjee,BJP,Jharkhand
+907,"Defence Modernization Bill, 2022",Financial Bill,Defence,2022-07-20,1760,17,54,Enacted,2022-07-27,7.0,0,2.8,Raghav Pillai,BJP,Madhya Pradesh
+911,"Space Program Bill, 2022",Ordinary Bill,Science & Technology,2022-07-24,1827,17,54,Pending,,,0,1.4,Manoj Verma,INC,Odisha
+912,"Farmers Welfare Bill, 2022",Money Bill,Agriculture,2022-07-30,1853,17,54,Referred to Committee,,,1,3.9,Priyanka Menon,INC,Telangana
+906,"National Education Policy Bill, 2022",Ordinary Bill,Education,2022-07-31,2019,17,54,Enacted,2022-08-08,8.0,1,5.5,Chirag Reddy,IND,Gujarat
+908,"Maternity Benefit Bill, 2022",Ordinary Bill,Women & Child Development,2022-08-01,1996,17,54,Enacted,2022-08-16,15.0,0,0.8,Raksha Kumar,TRS,West Bengal
+905,"Natural Gas Pricing Bill, 2022",Ordinary Bill,Petroleum & Natural Gas,2022-08-02,1511,17,54,Enacted,2022-08-16,14.0,1,6.5,Mukesh Jha,BJP,Andhra Pradesh
+909,"Farmers Welfare Bill, 2022",Ordinary Bill,Agriculture,2022-08-02,1700,17,54,Enacted,2022-08-20,18.0,0,2.2,Pappu Gowda,BJP,West Bengal
+915,"Smart Cities Bill, 2022",Financial Bill,Urban Development,2022-12-07,1916,17,55,Enacted,2022-12-12,5.0,0,3.7,Jaya Choudhary,YSRCP,Odisha
+917,"Foreign Trade Bill, 2022",Ordinary Bill,Commerce & Industry,2022-12-10,1545,17,55,Enacted,2022-12-19,9.0,0,7.2,Rama Kumar,BJP,Maharashtra
+914,"Real Estate Regulation Bill, 2022",Ordinary Bill,Urban Development,2022-12-11,1801,17,55,Enacted,2022-12-23,12.0,0,5.3,Lalu Dubey,BJP,Karnataka
+916,"Intellectual Property Bill, 2022",Ordinary Bill,Commerce & Industry,2022-12-13,1971,17,55,Enacted,2022-12-23,10.0,0,3.5,Raghav Thakur,BJD,Maharashtra
+918,"Court Administration Bill, 2022",Ordinary Bill,Law & Justice,2022-12-13,1992,17,55,Enacted,2022-12-19,6.0,0,3.1,Naresh Jha,SP,Bihar
+919,"Farmers Welfare Bill, 2022",Money Bill,Agriculture,2022-12-13,1986,17,55,Enacted,2022-12-20,7.0,0,4.7,Vijay Thakur,BSP,Uttar Pradesh
+921,"Farmers Welfare Bill, 2022",Money Bill,Agriculture,2022-12-16,1623,17,55,Referred to Committee,,,1,2.1,Nirmala Pandey,BJP,Dadra & Nagar Haveli and Daman & Diu
+920,"Scheduled Castes Protection Bill, 2022",Ordinary Bill,Social Justice,2022-12-17,1839,17,55,Pending,,,0,0.9,Baldev Naidu,INC,Jammu & Kashmir
+931,"Defence Modernization Bill, 2023",Ordinary Bill,Defence,2023-01-31,1573,17,56,Enacted,2023-04-01,60.0,0,6.2,Lalu Naidu,BJP,Nagaland
+934,"National Education Policy Bill, 2023",Ordinary Bill,Education,2023-02-02,1822,17,56,Enacted,2023-02-24,22.0,0,2.6,Shyam Shah,INC,Odisha
+938,"Space Program Bill, 2023",Ordinance Replacement Bill,Science & Technology,2023-02-05,1880,17,56,Pending,,,0,1.4,Pappu Bose,DMK,Rajasthan
+936,"Forest Conservation Bill, 2023",Ordinary Bill,Environment,2023-02-07,1913,17,56,Enacted,2023-02-23,16.0,0,6.0,Vijay Mukherjee,YSRCP,Andhra Pradesh
+940,"Income Tax Amendment Bill, 2023",Ordinary Bill,Finance,2023-02-11,1545,17,56,Pending,,,0,1.4,Rama Kumar,BJP,Maharashtra
+924,"Renewable Energy Bill, 2023",Ordinary Bill,Power,2023-02-18,1849,17,56,Enacted,2023-03-19,29.0,0,5.4,Mulayam Chatterjee,INC,Maharashtra
+927,"Court Administration Bill, 2023",Money Bill,Law & Justice,2023-02-18,1930,17,56,Enacted,2023-03-07,17.0,0,4.8,Mohan Menon,YSRCP,Rajasthan
+941,"Data Protection Bill, 2023",Ordinary Bill,Electronics & IT,2023-02-18,1748,17,56,Pending,,,1,1.0,Pradeep Gowda,BJP,Punjab
+925,"Court Administration Bill, 2023",Financial Bill,Law & Justice,2023-02-19,1823,17,56,Enacted,2023-04-08,48.0,1,2.4,Naveen Swamy,INC,Uttar Pradesh
+929,"Information Technology Amendment Bill, 2023",Money Bill,Electronics & IT,2023-03-04,1734,17,56,Enacted,2023-04-02,29.0,0,1.5,Ramesh Menon,BJP,Uttar Pradesh
+923,"Rail Infrastructure Bill, 2023",Ordinary Bill,Railways,2023-03-05,1854,17,56,Enacted,2023-04-16,42.0,0,6.9,Bhagwat Naidu,INC,Tamil Nadu
+937,"Climate Action Bill, 2023",Ordinary Bill,Environment,2023-03-09,1513,17,56,Enacted,2023-04-02,24.0,0,5.2,Tejashwi Dutta,BJP,Odisha
+935,"Labour Code Bill, 2023",Ordinary Bill,Labour & Employment,2023-03-11,1655,17,56,Enacted,2023-03-28,17.0,0,4.7,Tejashwi Choudhary,BJP,Gujarat
+930,"Energy Security Bill, 2023",Constitutional Amendment Bill,Petroleum & Natural Gas,2023-03-13,1787,17,56,Enacted,2023-05-04,52.0,0,7.1,Vijay Choudhary,BJP,Maharashtra
+922,"Medical Education Bill, 2023",Ordinary Bill,Health & Family Welfare,2023-03-15,1591,17,56,Enacted,2023-03-31,16.0,0,3.7,Vinod Iyer,BJP,Jharkhand
+928,"Judicial Appointments Bill, 2023",Ordinary Bill,Law & Justice,2023-03-15,1660,17,56,Enacted,2023-05-10,56.0,0,5.4,Mukesh Thakur,BJP,Uttar Pradesh
+939,"Space Program Bill, 2023",Ordinary Bill,Science & Technology,2023-03-16,1890,17,56,Pending,,,0,0.2,Nand Mishra,TMC,Uttar Pradesh
+932,"National Health Mission Bill, 2023",Ordinance Replacement Bill,Health & Family Welfare,2023-03-20,1867,17,56,Enacted,2023-03-25,5.0,0,4.1,Naresh Yadav,DMK,Bihar
+933,"Agricultural Marketing Bill, 2023",Money Bill,Agriculture,2023-03-22,1646,17,56,Enacted,2023-04-20,29.0,0,3.3,Brij Tiwari,BJP,Maharashtra
+926,"Electricity Amendment Bill, 2023",Ordinary Bill,Power,2023-03-31,1759,17,56,Enacted,2023-05-11,41.0,0,4.9,Gopal Chatterjee,BJP,Uttar Pradesh
+948,"Railway Budget Integration Bill, 2023",Money Bill,Railways,2023-07-23,1770,17,57,Pending,,,0,0.4,Dharmendra Patel,BJP,Chhattisgarh
+949,"Child Rights Bill, 2023",Ordinary Bill,Women & Child Development,2023-07-23,1521,17,57,Pending,,,0,0.7,Prakash Srivastava,BJP,Tamil Nadu
+943,"Financial Institutions Bill, 2023",Constitutional Amendment Bill,Finance,2023-07-30,1562,17,57,Enacted,2023-08-06,7.0,0,4.8,Pradeep Chauhan,BJP,Uttar Pradesh
+945,"Farmers Welfare Bill, 2023",Ordinary Bill,Agriculture,2023-07-30,1886,17,57,Enacted,2023-08-03,4.0,0,1.7,Chirag Rathore,DMK,Rajasthan
+944,"National Education Policy Bill, 2023",Money Bill,Education,2023-08-04,1780,17,57,Enacted,2023-08-21,17.0,1,7.2,Bhagwat Choudhary,BJP,West Bengal
+942,"Anti-Discrimination Bill, 2023",Money Bill,Social Justice,2023-08-05,1539,17,57,Enacted,2023-08-20,15.0,0,6.4,Baldev Sharma,BJP,Odisha
+947,"Medical Education Bill, 2023",Ordinary Bill,Health & Family Welfare,2023-08-05,1648,17,57,Pending,,,0,0.4,Mohan Jha,BJP,Jharkhand
+946,"Income Tax Amendment Bill, 2023",Ordinary Bill,Finance,2023-08-06,1855,17,57,Pending,,,0,0.6,Raghav Iyer,INC,Andhra Pradesh
+952,"Digital India Bill, 2023",Constitutional Amendment Bill,Electronics & IT,2023-12-06,1645,17,58,Enacted,2023-12-12,6.0,0,0.7,Mulayam Mishra,BJP,Telangana
+954,"Diplomatic Relations Bill, 2023",Financial Bill,External Affairs,2023-12-06,1893,17,58,Referred to Committee,,,1,1.2,Dharmendra Chatterjee,TMC,Odisha
+950,"Rights of Persons with Disabilities Bill, 2023",Ordinary Bill,Social Justice,2023-12-11,1833,17,58,Enacted,2023-12-23,12.0,0,5.1,Jaskaur Chauhan,INC,Punjab
+953,"Income Tax Amendment Bill, 2023",Ordinary Bill,Finance,2023-12-11,1527,17,58,Enacted,2023-12-15,4.0,0,7.6,Rahul Saxena,BJP,Assam
+951,"Information Technology Amendment Bill, 2023",Ordinary Bill,Electronics & IT,2023-12-14,1688,17,58,Enacted,2023-12-22,8.0,1,2.1,Nitin Yadav,BJP,Ladakh
+955,"Insolvency Code Bill, 2023",Constitutional Amendment Bill,Finance,2023-12-15,1615,17,58,Pending,,,0,1.0,Kishore Ghosh,BJP,Uttar Pradesh
+961,"National Health Mission Bill, 2024",Ordinary Bill,Health & Family Welfare,2024-02-01,1553,17,59,Referred to Committee,,,1,2.4,Deepak Rathore,BJP,Gujarat
+956,"Municipal Governance Bill, 2024",Money Bill,Urban Development,2024-02-04,1698,17,59,Enacted,2024-02-09,5.0,0,6.7,Ajay Chauhan,BJP,Tamil Nadu
+960,"Arbitration Amendment Bill, 2024",Ordinance Replacement Bill,Law & Justice,2024-02-04,1589,17,59,Referred to Committee,,,1,2.7,Pradeep Reddy,BJP,Maharashtra
+957,"Judicial Appointments Bill, 2024",Ordinary Bill,Law & Justice,2024-02-05,1668,17,59,Enacted,2024-02-09,4.0,0,4.5,Hema Shah,BJP,Andhra Pradesh
+958,"Municipal Governance Bill, 2024",Ordinary Bill,Urban Development,2024-02-05,1835,17,59,Enacted,2024-02-14,9.0,0,7.5,Smriti Patil,INC,Uttar Pradesh
+959,"Electricity Amendment Bill, 2024",Constitutional Amendment Bill,Power,2024-02-05,1799,17,59,Enacted,2024-02-14,9.0,0,5.7,Gopal Bose,BJP,Rajasthan
