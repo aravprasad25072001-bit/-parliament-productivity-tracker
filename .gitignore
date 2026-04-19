@@ -27,3 +27,4 @@ htmlcov/
 # Exclude presentation and walkthrough from repo
 presentation.html
 code-walkthrough.html
+.github/workflows/
